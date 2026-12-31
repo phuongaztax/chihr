@@ -52,3 +52,10 @@
 - Mô tả: Chị HR không có giấy phép và không cung cấp dịch vụ cho thuê lại lao động. Còn 7 nhóm dịch vụ.
 - Hoàn thành khi: Không trang nào còn giới thiệu dịch vụ này; đường dẫn cũ báo 404.
 - Ghi chú: Không viết nội dung nói Chị HR cho thuê lại, phái cử hay cung ứng lao động.
+
+## YC-009: Đưa web lên mạng
+- Trạng thái: Đang làm
+- Phạm vi: GitHub, VPS, tên miền `chihr.vn`
+- Mô tả: Đưa mã nguồn lên GitHub và chạy web thật trên VPS.
+- Hoàn thành khi: `https://chihr.vn` mở được, form và trang quản trị hoạt động.
+- Ghi chú: Cách triển khai ở `deploy/HUONG-DAN.md`. Không xóa dữ liệu, không đụng web khác trên VPS.

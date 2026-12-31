@@ -1,0 +1,6 @@
+
+# Chị HR – /opt/chihr, container chihr-web (127.0.0.1:__PORT__)
+chihr.vn {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:__PORT__
+}
