@@ -1,0 +1,22 @@
+# Nhật ký thay đổi
+
+| Ngày | Mã | Thay đổi |
+|---|---|---|
+| 2027-01-01 | YC-008 | Xong: gỡ dịch vụ cho thuê lại lao động, còn 7 nhóm dịch vụ |
+| 2027-01-01 | YC-008 | Thêm: không có giấy phép, bỏ dịch vụ cho thuê lại lao động |
+| 2027-01-01 | YC-007 | Xong: bỏ MST, số giấy phép, địa chỉ văn phòng; đổi hotline và email |
+| 2027-01-01 | YC-007 | Thêm: đổi thông tin liên hệ, bỏ thông tin pháp lý |
+| 2027-01-01 | YC-006 | Xong: toàn web dùng Be Vietnam Pro, bỏ Playfair Display; tăng cỡ chữ nhỏ; sửa form cột bên và đầu trang chủ |
+| 2027-01-01 | YC-006 | Thêm: đổi font chữ cho dễ đọc |
+| 2027-01-01 | YC-005 | Xong: đổi màu toàn bộ web, logo và ảnh chia sẻ; logo gốc xanh lá – vàng lưu ở `tools/logo-goc/` |
+| 2027-01-01 | YC-005 | Thêm: đổi màu web sang đen, xanh dương, hồng |
+| 2027-01-01 | YC-004 | Xong: trang quản trị `/admin` |
+| 2027-01-01 | YC-003 | Xong: trợ cấp thôi việc trừ thời gian đóng BHTN |
+| 2027-01-01 | YC-004 | Thêm: trang quản trị để sửa lỗi nhỏ |
+| 2027-01-01 | YC-003 | Thêm: tính lại trợ cấp thôi việc, trừ thời gian đóng BHTN |
+| 2027-01-01 | YC-002 | Sửa: bỏ qua mã số thuế và thời gian phản hồi, tạm giữ số liệu quảng bá |
+| 2027-01-01 | YC-001 | Sửa: tên pháp lý là "Dịch vụ nhân sự Chị HR", tên miền `chihr.vn` |
+| 2027-01-01 | YC-002 | Xong: sửa build, lint, 404, lỗi hiển thị, máy tính lương, bảo vệ API seed |
+| 2027-01-01 | YC-001 | Xong: đổi tên trên toàn bộ website, mã yêu cầu tư vấn đổi từ NT- sang CHR- |
+| 2027-01-01 | YC-002 | Thêm: hoàn thiện web |
+| 2027-01-01 | YC-001 | Thêm: đổi tên thương hiệu thành Chị HR |

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Chị HR">
+<defs>
+<linearGradient id="i-bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#3f62d4"/><stop offset="0.5" stop-color="#1539b0"/><stop offset="1" stop-color="#0a2580"/>
+</linearGradient>
+<linearGradient id="i-check" gradientUnits="userSpaceOnUse" x1="13" y1="46" x2="53" y2="18">
+<stop offset="0" stop-color="#c91c78"/><stop offset="0.5" stop-color="#f155a8"/><stop offset="1" stop-color="#fabdde"/>
+</linearGradient>
+</defs>
+<rect width="64" height="64" rx="15" fill="url(#i-bg)"/>
+<path d="M11 35Q12.5 31 15.5 29L26.5 37.5L53 18Q42.5 34.5 28 47Z" fill="url(#i-check)" stroke="#8e0b51" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M51.5 9Q52.5 16.5 59.5 17.5Q52.5 18.5 51.5 26Q50.5 18.5 43.5 17.5Q50.5 16.5 51.5 9Z" fill="#fef1f8"/>
+</svg>

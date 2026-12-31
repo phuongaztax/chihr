@@ -1,0 +1,432 @@
+/* Chỉ quét src: nếu quét cả .data/pg, mỗi truy vấn DB sẽ làm trang local tải lại. */
+@import "tailwindcss" source("..");
+
+@theme {
+  /* Bộ màu đen – xanh dương – hồng. Tên biến giữ từ bộ màu đầu tiên:
+     ink = đen, forest/jade/mint = xanh dương đậm/vừa/nhạt, brass/amber-soft = hồng đậm/nhạt, clay = đỏ báo lỗi. */
+  --color-paper: #f6f7fb;
+  --color-paper-soft: #ffffff;
+  --color-paper-deep: #e8ebf5;
+  --color-line: #d5daea;
+  --color-ink: #0a0a12;
+  --color-ink-soft: #464b60;
+  --color-ink-faint: #666c84;
+  --color-forest: #1a44d9;
+  --color-jade: #2f66f5;
+  --color-mint: #cfd9ff;
+  --color-brass: #d01879;
+  --color-amber-soft: #ffc2e0;
+  --color-clay: #c62828;
+
+  --font-display: var(--font-be-vietnam), "Be Vietnam Pro", system-ui, sans-serif;
+  --font-body: var(--font-be-vietnam), "Be Vietnam Pro", system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(10 10 18 / 0.06), 0 12px 30px -18px rgb(10 10 18 / 0.28);
+  --shadow-lift: 0 2px 6px rgb(10 10 18 / 0.08), 0 28px 50px -24px rgb(10 10 18 / 0.38);
+}
+
+:root {
+  color-scheme: light;
+  /* dải chuyển màu nhận diện: xanh dương → hồng */
+  --grad-brand: linear-gradient(115deg, var(--color-forest) 0%, var(--color-jade) 45%, var(--color-brass) 100%);
+  --grad-brand-soft: linear-gradient(115deg, rgb(26 68 217 / 0.1), rgb(47 102 245 / 0.12) 45%, rgb(208 24 121 / 0.14));
+  --grad-line: linear-gradient(90deg, var(--color-forest), var(--color-jade) 48%, var(--color-brass));
+  /* banner lớn: đậm hơn grad-brand để chữ nhạt dễ đọc */
+  --grad-deep: linear-gradient(115deg, #0f2a9c 0%, #1a3fd0 50%, #8f0f55 100%);
+  --grad-dark: linear-gradient(140deg, #07070d 0%, #0d1538 58%, #3a0b2c 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-forest);
+  color: var(--color-paper-soft);
+}
+
+/* ---------- gradient helpers ---------- */
+.grad-brand {
+  background-image: var(--grad-brand);
+}
+.grad-deep {
+  background-image: var(--grad-deep);
+}
+.grad-dark {
+  background-image: var(--grad-dark);
+}
+.grad-soft {
+  background-image: var(--grad-brand-soft);
+}
+.grad-line {
+  background-image: var(--grad-line);
+}
+.text-grad {
+  background-image: var(--grad-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.btn-grad {
+  background-image: var(--grad-brand);
+  background-size: 160% 100%;
+  transition: background-position 0.5s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-grad:hover {
+  background-position: 100% 0;
+  box-shadow: 0 16px 34px -18px rgb(26 68 217 / 0.75);
+}
+.edge-grad {
+  position: relative;
+}
+.edge-grad::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  height: 3px;
+  background: var(--grad-line);
+}
+.ring-grad {
+  position: relative;
+}
+.ring-grad::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--grad-line);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* ---------- texture & backdrops ---------- */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.42;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.28'/%3E%3C/svg%3E");
+}
+
+.rule-grid {
+  background-image:
+    linear-gradient(to right, rgb(10 10 18 / 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(10 10 18 / 0.055) 1px, transparent 1px);
+  background-size: 68px 68px;
+}
+
+.dot-grid {
+  background-image: radial-gradient(rgb(207 217 255 / 0.35) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.hairline {
+  border-color: color-mix(in srgb, var(--color-line) 80%, transparent);
+}
+
+/* ---------- typography ---------- */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+/* nằm trong layer để class màu như text-amber-soft ghi đè được */
+@layer components {
+  .eyebrow {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-ink-faint);
+  }
+}
+
+.balanced {
+  text-wrap: balance;
+}
+
+/* ---------- reveal ---------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+[data-reveal="in"] {
+  opacity: 1;
+  transform: none;
+}
+
+.mask-line {
+  display: block;
+  overflow: hidden;
+  /* chừa chỗ cho dấu nặng và chân chữ tiếng Việt, không đổi khoảng cách dòng */
+  padding-bottom: 0.18em;
+  margin-bottom: -0.18em;
+}
+.mask-line > span {
+  display: block;
+  transform: translateY(110%);
+  animation: mask-rise 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+@keyframes mask-rise {
+  to {
+    transform: translateY(0);
+  }
+}
+
+.marquee-track {
+  display: inline-flex;
+  min-width: 200%;
+  animation: marquee 42s linear infinite;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.kenburns {
+  animation: kenburns 22s ease-in-out infinite alternate;
+}
+@keyframes kenburns {
+  from {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(1.5%, -2%, 0);
+  }
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+.float-soft {
+  animation: float-soft 7s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.72);
+  }
+}
+.pulse-dot {
+  animation: pulse-dot 1.9s ease-in-out infinite;
+}
+
+@keyframes bar-grow {
+  from {
+    transform: scaleY(0.05);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+.bar-grow {
+  transform-origin: bottom;
+  animation: bar-grow 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.underline-sweep {
+  background-image: var(--grad-line);
+  background-repeat: no-repeat;
+  background-size: 0% 2px;
+  background-position: 0 100%;
+  transition: background-size 0.4s ease;
+}
+.underline-sweep:hover {
+  background-size: 100% 2px;
+}
+
+.link-arrow svg {
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.link-arrow:hover svg {
+  transform: translateX(5px);
+}
+
+.card-tilt {
+  transition:
+    transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.42s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+.card-tilt:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lift);
+}
+
+/* ---------- article typography ---------- */
+.prose-hr h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.55rem;
+  line-height: 1.25;
+  margin: 2.2rem 0 0.9rem;
+  color: var(--color-ink);
+  scroll-margin-top: 6rem;
+}
+.prose-hr h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin: 1.7rem 0 0.7rem;
+  scroll-margin-top: 6rem;
+}
+/* cỡ chữ đọc bài: 17px */
+.prose-hr {
+  font-size: 1.0625rem;
+}
+.prose-hr p {
+  margin: 0 0 1.05rem;
+  color: #2b2f42;
+  line-height: 1.78;
+}
+.prose-hr ul,
+.prose-hr ol {
+  margin: 0 0 1.2rem;
+  padding-left: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #2b2f42;
+}
+.prose-hr ul {
+  list-style: none;
+  padding-left: 0;
+}
+.prose-hr ul li {
+  position: relative;
+  padding-left: 1.5rem;
+  line-height: 1.7;
+}
+.prose-hr ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--grad-line);
+  transform: rotate(45deg);
+}
+.prose-hr ol {
+  list-style: decimal;
+}
+.prose-hr ol li {
+  padding-left: 0.35rem;
+  line-height: 1.7;
+}
+.prose-hr strong {
+  color: var(--color-ink);
+  font-weight: 650;
+}
+.prose-hr blockquote {
+  margin: 1.6rem 0;
+  padding: 1.1rem 1.3rem;
+  border-left: 3px solid var(--color-brass);
+  background: var(--color-paper-soft);
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  line-height: 1.55;
+  color: var(--color-forest);
+}
+.prose-hr table {
+  width: 100%;
+  margin: 1.4rem 0 1.6rem;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  background: var(--color-paper-soft);
+}
+.prose-hr th {
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  background: var(--grad-dark);
+  color: var(--color-paper-soft);
+  font-weight: 600;
+}
+.prose-hr td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--color-line);
+  color: #2b2f42;
+}
+.prose-hr tbody tr:hover td {
+  background: #eef2ff;
+}
+.prose-hr a {
+  color: var(--color-forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.prose-hr hr {
+  border: 0;
+  border-top: 1px solid var(--color-line);
+  margin: 2rem 0;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .mask-line > span {
+    transform: none !important;
+  }
+  .marquee-track {
+    animation: none !important;
+  }
+}
