@@ -6,7 +6,7 @@ rand() { head -c 48 /dev/urandom | base64 | tr -dc 'A-Za-z0-9' | cut -c1-24; }
 
 if [ ! -f .env ]; then
   umask 077
-  PORT=${WEB_PORT:-8097}
+  PORT=${WEB_PORT:-8110}
   printf 'POSTGRES_PASSWORD=%s\nADMIN_PASSWORD=%s\nWEB_PORT=%s\n' "$(rand)" "$(rand)" "$PORT" > .env
   echo "Đã tạo .env, mật khẩu trang quản trị ở dòng ADMIN_PASSWORD."
 fi

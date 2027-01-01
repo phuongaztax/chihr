@@ -11,10 +11,10 @@ vps true || { echo "Không kết nối được VPS."; exit 1; }
 [ "${1:-}" = --khong-build ] || docker build -f deploy/Dockerfile -t chihr-web:latest .
 
 echo "== Kiểm tra VPS"
-# Cần khoảng 1,5 GB ổ đĩa trống; cổng 8097 phải trống hoặc đang thuộc web này.
+# Cần khoảng 1,5 GB ổ đĩa trống; cổng 8110 phải trống hoặc đang thuộc web này.
 vps 'set -e
   free=$(df -Pm / | awk "NR==2{print \$4}"); [ "$free" -gt 1500 ] || { echo "Ổ đĩa chỉ còn ${free} MB"; exit 1; }
-  if ss -tlnH | grep -q ":8097 " && ! docker ps --format "{{.Names}}" | grep -qx chihr-web; then echo "Cổng 8097 đang được web khác dùng"; exit 1; fi
+  if ss -tlnH | grep -q ":8110 " && ! docker ps --format "{{.Names}}" | grep -qx chihr-web; then echo "Cổng 8110 đang được web khác dùng"; exit 1; fi
   mkdir -p /opt/chihr'
 
 echo "== Chép lên VPS"

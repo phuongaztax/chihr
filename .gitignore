@@ -12,3 +12,6 @@ next-env.d.ts
 
 # Địa chỉ VPS và khóa SSH, chỉ để trên máy
 deploy/vps.local
+
+# Mật khẩu trang quản trị, chỉ để trên máy
+*.local.md

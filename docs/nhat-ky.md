@@ -2,6 +2,7 @@
 
 | Ngày | Mã | Thay đổi |
 |---|---|---|
+| 2027-01-01 | YC-009 | Xong: https://chihr.vn chạy trên VPS |
 | 2027-01-01 | YC-009 | Đưa mã lên GitHub, thêm bộ cài VPS (đã chạy thử trên máy); chờ VPS hoạt động lại |
 | 2027-01-01 | YC-009 | Thêm: đưa web lên mạng |
 | 2027-01-01 | YC-008 | Xong: gỡ dịch vụ cho thuê lại lao động, còn 7 nhóm dịch vụ |

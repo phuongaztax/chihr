@@ -54,7 +54,7 @@
 - Ghi chú: Không viết nội dung nói Chị HR cho thuê lại, phái cử hay cung ứng lao động.
 
 ## YC-009: Đưa web lên mạng
-- Trạng thái: Đang làm
+- Trạng thái: Xong
 - Phạm vi: GitHub, VPS, tên miền `chihr.vn`
 - Mô tả: Đưa mã nguồn lên GitHub và chạy web thật trên VPS.
 - Hoàn thành khi: `https://chihr.vn` mở được, form và trang quản trị hoạt động.

@@ -3,7 +3,7 @@
 | Thành phần | Giá trị |
 |---|---|
 | Thư mục trên VPS | `/opt/chihr` |
-| Web | container `chihr-web`, cổng `127.0.0.1:8097`, khoảng 55 MB RAM |
+| Web | container `chihr-web`, cổng `127.0.0.1:8110`, khoảng 55 MB RAM |
 | Cơ sở dữ liệu | container `chihr-db` (PostgreSQL 17), dữ liệu ở volume `chihr-pgdata`, khoảng 40 MB RAM |
 | Mật khẩu | `/opt/chihr/.env`, tự sinh lần cài đầu |
 | HTTPS | Caddy dùng chung ở `/opt/caddy` |
