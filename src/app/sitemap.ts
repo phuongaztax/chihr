@@ -40,6 +40,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly" as const,
       priority: 0.5,
     })),
+    { url: `${BASE}/van-ban-luat`, changeFrequency: "weekly", priority: 0.7 },
     { url: `${BASE}/tai-nguyen`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE}/ve-chung-toi`, changeFrequency: "yearly", priority: 0.5 },
     { url: `${BASE}/lien-he`, changeFrequency: "yearly", priority: 0.6 },

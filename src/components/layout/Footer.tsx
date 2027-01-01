@@ -14,6 +14,7 @@ const SERVICE_LINKS = [
 
 const RESOURCE_LINKS = [
   { href: "/blog", label: "Blog nhân sự" },
+  { href: "/van-ban-luat", label: "Văn bản luật (tải PDF)" },
   { href: "/blog/chu-de/luat-lao-dong", label: "Chuyên đề luật lao động" },
   { href: "/blog/chu-de/tien-luong-bao-hiem", label: "Tiền lương – bảo hiểm" },
   { href: "/cong-cu/tinh-luong", label: "Máy tính lương & thuế TNCN" },

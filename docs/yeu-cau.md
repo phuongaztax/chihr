@@ -80,3 +80,16 @@
 - Mô tả: Dùng logo mới: hình tròn xanh có dấu tích hồng và ngôi sao trắng, chữ "Chị HR" xanh đậm.
 - Hoàn thành khi: Đầu trang, chân trang, trang quản trị, biểu tượng trên tab, ảnh tác giả blog và ảnh chia sẻ đều dùng logo mới.
 - Ghi chú: Trên nền tối chữ "Chị HR" đổi sang trắng. Logo cũ lưu ở `tools/logo-cu/`.
+
+## YC-013: Sửa lỗi 12 bài blog, có trích dẫn văn bản luật
+- Trạng thái: Xong
+- Phạm vi: `/blog`, các chỗ sai tương tự ở trang dịch vụ, máy tính lương, file tải về
+- Mô tả: Sửa 43 lỗi đã thống kê ngày 2027-01-01. Nội dung nói về luật phải dẫn điều khoản và tên văn bản. Bỏ số liệu không có nguồn.
+- Hoàn thành khi: Không còn lỗi nào trong bản thống kê; mỗi bài có quy định pháp luật đều có phần căn cứ pháp lý kèm đường dẫn.
+- Ghi chú: Số liệu giới thiệu của Chị HR (358 doanh nghiệp, tỷ lệ hài lòng…) không đổi, cần chủ web xác nhận.
+
+## YC-014: Menu "Văn bản luật"
+- Trạng thái: Xong
+- Phạm vi: Menu, chân trang, trang mới `/van-ban-luat`
+- Mô tả: Trang tập hợp các văn bản luật được trích dẫn, lấy từ nguồn uy tín, có link tải.
+- Hoàn thành khi: Mở được từ menu; mỗi văn bản có số hiệu, ngày hiệu lực, link nguồn và link tải dùng được.

@@ -48,9 +48,9 @@ const tools: {
     href: "/tai-nguyen",
     icon: "doc",
     title: "Thư viện mẫu biểu HR",
-    desc: "Mẫu hợp đồng lao động, quyết định tuyển dụng, biên bản vi phạm, kế hoạch onboarding 30-60-90 và bảng theo dõi phép năm.",
+    desc: "Mẫu hợp đồng lao động, biên bản vi phạm, kế hoạch onboarding 30-60-90 và bảng theo dõi phép năm.",
     tag: "Tải miễn phí",
-    points: ["Định dạng Word/Excel", "Cập nhật theo luật mới", "Kèm hướng dẫn điền"],
+    points: ["Mở và sửa được ngay", "Cập nhật theo luật mới", "Kèm hướng dẫn điền"],
   },
 ];
 

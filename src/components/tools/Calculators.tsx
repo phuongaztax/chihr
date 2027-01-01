@@ -12,10 +12,10 @@ import {
 import { Icon } from "@/components/ui/Icon";
 
 const REGIONS = [
-  { key: 1, label: "Vùng I", note: "Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Cần Thơ…" },
-  { key: 2, label: "Vùng II", note: "Thành phố trực thuộc tỉnh, thị xã, huyện giáp ranh" },
-  { key: 3, label: "Vùng III", note: "Địa bàn cấp huyện còn lại có đô thị loại IV" },
-  { key: 4, label: "Vùng IV", note: "Địa bàn cấp huyện còn lại" },
+  { key: 1, label: "Vùng I", note: "Tra theo xã, phường tại Phụ lục Nghị định 399/2026" },
+  { key: 2, label: "Vùng II", note: "Tra theo xã, phường tại Phụ lục Nghị định 399/2026" },
+  { key: 3, label: "Vùng III", note: "Tra theo xã, phường tại Phụ lục Nghị định 399/2026" },
+  { key: 4, label: "Vùng IV", note: "Tra theo xã, phường tại Phụ lục Nghị định 399/2026" },
 ] as const;
 
 const PRESETS = [
@@ -231,7 +231,7 @@ export function SalaryCalculator() {
               {[
                 ["Bảo hiểm bắt buộc (10,5%)", -r.employeeInsurance, `BHXH 8% · BHYT 1,5% · BHTN 1%`],
                 ["Thuế TNCN tạm nộp", -r.pit, `Thu nhập tính thuế ${VND(r.taxableIncome)}đ`],
-                ["Chi phí doanh nghiệp gánh thêm", r.employerInsurance, "BHXH 17,5% · BHYT 3% · BHTN 1%"],
+                ["Chi phí doanh nghiệp gánh thêm", r.employerInsurance, year === 2027 ? "BHXH 17,3% · BHYT 3% · BHTN 1% (từ 01/02/2027)" : "BHXH 17,5% · BHYT 3% · BHTN 1%"],
                 ["Tổng chi phí lao động/tháng", r.totalEmployerCost, "Gross + phụ cấp + bảo hiểm DN"],
               ].map(([label, value, sub]) => (
                 <div key={label as string} className="flex items-start justify-between gap-4 border-b border-paper-soft/10 pb-2.5">
@@ -273,6 +273,9 @@ export function SalaryCalculator() {
             (bản thân {VND(BENEFIT_SELF)}đ, người phụ thuộc {VND(BENEFIT_DEPENDENT)}đ). Trần BHXH = 20 lần
             mức tham chiếu ({VND(r.bhxhCeiling)}đ); trần BHTN = 20 lần lương tối thiểu vùng
             ({VND(r.bhtnCeiling)}đ).
+            {year === 2027
+              ? " Riêng tháng 01/2027, doanh nghiệp đóng BHXH 17,5%; từ 01/02/2027 còn 17,3% theo Nghị định 424/2026/NĐ-CP."
+              : null}
           </div>
         </div>
 
@@ -309,7 +312,7 @@ export function InsuranceCalculator() {
       title: "Trợ cấp BHXH một lần",
       value: lumpSum,
       formula: `${yearsOld} năm trước 2014 × 1,5 + ${yearsNew} năm từ 2014 × 2,0 tháng mức bình quân`,
-      note: "Áp dụng khi người lao động yêu cầu nhận một lần sau 12 tháng nghỉ việc.",
+      note: "Áp dụng khi đã đóng BHXH trước 01/7/2025, nghỉ tham gia đủ 12 tháng và đóng chưa đủ 20 năm (Điều 70 Luật BHXH 2024). Các trường hợp khác có điều kiện riêng.",
     },
     {
       title: "Trợ cấp thôi việc",
@@ -384,10 +387,10 @@ export function InsuranceCalculator() {
         <div className="rounded-3xl border border-forest/20 bg-mint/35 p-6">
           <h4 className="font-display text-lg text-ink">Mốc thời gian phải nhớ khi nghỉ việc</h4>
           <ul className="mt-3 space-y-2 text-[0.88rem] leading-relaxed text-ink-soft">
-            <li>• Trong <strong>14 ngày làm việc</strong>, doanh nghiệp phải chốt sổ và trả sổ BHXH (tối đa 30 ngày với trường hợp đặc biệt).</li>
+            <li>• Trong <strong>14 ngày làm việc</strong>, doanh nghiệp phải thanh toán các khoản và xác nhận thời gian đóng BHXH (tối đa 30 ngày với một số trường hợp tại Điều 48 Bộ luật Lao động).</li>
             <li>• Trong <strong>3 tháng</strong> kể từ ngày chấm dứt hợp đồng, người lao động nộp hồ sơ hưởng trợ cấp thất nghiệp.</li>
-            <li>• Trong <strong>5 ngày làm việc</strong> kể từ ngày nhận đủ hồ sơ, trung tâm dịch vụ việc làm thụ lý.</li>
-            <li>• Sau <strong>12 tháng</strong> không tìm được việc làm, người lao động được phép yêu cầu BHXH một lần.</li>
+            <li>• Trợ cấp được tính từ <strong>ngày làm việc thứ 11</strong> kể từ ngày nộp đủ hồ sơ.</li>
+            <li>• Hằng tháng, trong <strong>3 ngày làm việc</strong> đầu của tháng hưởng, phải thông báo việc tìm việc làm.</li>
           </ul>
         </div>
       </div>

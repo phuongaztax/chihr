@@ -9,7 +9,7 @@ import { BrandMark, Icon } from "@/components/ui/Icon";
 import { Markdown, extractToc } from "@/lib/markdown";
 import { loadContent } from "@/lib/content";
 import { bumpViews } from "@/lib/repo";
-import { formatLongDate, relativeDate, VND } from "@/lib/format";
+import { formatLongDate, VND } from "@/lib/format";
 import { serviceSeed } from "@/data/services";
 import { SITE_URL } from "@/lib/site";
 
@@ -116,8 +116,8 @@ export default async function PostPage({ params }: Props) {
         <div className="min-w-0">
           <div className="mb-9 grid gap-3 rounded-2xl border border-line bg-paper-soft p-6 sm:grid-cols-3">
             {[
-              { k: "Căn cứ", v: post.tags?.slice(0, 2).join(" · ") ?? "Văn bản hiện hành", icon: "doc" as const },
-              { k: "Áp dụng từ", v: relativeDate(post.publishedAt) === "Hôm nay" ? "Kỳ tính thuế 2026" : "Hiện hành", icon: "calendar" as const },
+              { k: "Chủ đề", v: post.tags?.slice(0, 2).join(" · ") ?? "Văn bản hiện hành", icon: "doc" as const },
+              { k: "Cập nhật", v: formatLongDate(post.updatedAt ?? post.publishedAt), icon: "calendar" as const },
               { k: "Đối tượng", v: "Doanh nghiệp 15–1.500 lao động", icon: "users" as const },
             ].map((b) => (
               <div key={b.k} className="flex items-start gap-3">

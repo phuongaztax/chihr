@@ -42,7 +42,7 @@ const fallbackPost = (p: (typeof postSeed)[number], i: number) => {
     authorNote: p.authorNote,
     tags: p.tags,
     publishedAt: new Date(p.publishedAt),
-    updatedAt: null,
+    updatedAt: p.updatedAt ? new Date(p.updatedAt) : null,
     readingMinutes: p.readingMinutes,
     featured: !!p.featured,
     pinned: !!p.pinned,

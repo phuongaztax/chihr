@@ -1,31 +1,40 @@
-# DANH MỤC HỒ SƠ LAO ĐỘNG BẮT BUỘC (92 điểm kiểm toán — rút gọn)
+# DANH MỤC HỒ SƠ LAO ĐỘNG CẦN CÓ (bản rút gọn)
+Cập nhật: 01/01/2027. BLLĐ = Bộ luật Lao động 2019. Nguồn văn bản: https://chihr.vn/van-ban-luat
 
-## A. Hồ sơ sử dụng lao động (12 điểm)
-- Báo cáo định kỳ tình hình biến động lao động; danh sách lao động theo mẫu
-- Thông báo lập bộ phận/treo biển hiệu tại địa điểm làm việc
-- Đăng ký thang lương, bảng lương với cơ quan quản lý lao động cấp huyện (doanh nghiệp ≥10 lao động)
+## A. Quản lý lao động
+- Sổ quản lý lao động, bản giấy hoặc điện tử (Điều 12 BLLĐ)
+- Khai trình việc sử dụng lao động trong 30 ngày từ ngày bắt đầu hoạt động; báo cáo thay đổi lao động định kỳ (Điều 12 BLLĐ)
+- Thang lương, bảng lương, định mức lao động: tham khảo ý kiến tổ chức đại diện người lao động, công bố công khai trước khi thực hiện; không phải đăng ký (Điều 93 BLLĐ)
 
-## B. Hợp đồng lao động (18 điểm)
-- Ký bằng văn bản trong 30 ngày từ ngày nhận việc; đúng loại hợp đồng
-- Nội dung bắt buộc Điều 21 BLĐ 2019; không thử việc quá 1 lần/1 vị trí
-- Thời gian thử việc: ≤60 ngày (công việc trình độ TC trở lên), ≤30 ngày (TC trở xuống), ≤6 ngày (khác)
-- Không đơn phương chấm dứt khi NLĐ đang nghỉ ốm, thai sản, nuôi con dưới 12 tháng
+## B. Hợp đồng lao động
+- Ký hợp đồng TRƯỚC khi nhận người lao động vào làm việc (Điều 13 BLLĐ)
+- Hai loại hợp đồng: không xác định thời hạn và xác định thời hạn đến 36 tháng (Điều 20 BLLĐ)
+- Đủ nội dung chủ yếu tại Điều 21 BLLĐ
+- Thử việc tối đa: 180 ngày (người quản lý doanh nghiệp), 60 ngày (cao đẳng trở lên), 30 ngày (trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ), 6 ngày làm việc (việc khác); chỉ một lần cho một công việc (Điều 25 BLLĐ)
+- Hợp đồng điện tử: đủ điều kiện tại Điều 6 Nghị định 337/2025/NĐ-CP
 
-## C. Thời giờ làm việc – nghỉ ngơi (14 điểm)
-- Không quá 8h/ngày, 48h/tuần; OT ≤40h/tháng và ≤200h/năm (400h với ngành ưu đãi)
-- Nghỉ phép năm 12 ngày + thâm niên 1 ngày/5 năm; nghỉ lễ tết theo Điều 112
-- Nghỉ giữa giờ tối thiểu 8h ca đêm, 30 phút liên tục làm ngày thường
+## C. Thời giờ làm việc – nghỉ ngơi
+- Làm thêm không quá 40 giờ/tháng và 200 giờ/năm; một số trường hợp đến 300 giờ/năm và phải thông báo cơ quan quản lý lao động (Điều 107 BLLĐ)
+- Nghỉ giữa giờ ít nhất 30 phút liên tục; ban đêm ít nhất 45 phút liên tục, khi làm từ 6 giờ/ngày (Điều 109 BLLĐ)
+- Nghỉ lễ, Tết (Điều 112); phép năm 12/14/16 ngày (Điều 113); thêm 1 ngày cho mỗi 5 năm làm việc (Điều 114)
 
-## D. Tiền lương & bảo hiểm (20 điểm)
-- Không thấp hơn lương tối thiểu vùng; kỳ hạn trả lương, không trả chậm quá 15 ngày
-- Đóng BHXH ≥ mức tham chiếu và ≤ 20 lần mức tham chiếu; BHTN ≤ 20 lần LTSS vùng
-- Kinh phí công đoàn 2% quỹ lương; đoàn phí 1%
+## D. Tiền lương & bảo hiểm
+- Lương không thấp hơn lương tối thiểu vùng (Nghị định 399/2026/NĐ-CP)
+- Trả lương đúng hạn. Chỉ được chậm vì bất khả kháng, không quá 30 ngày; chậm từ 15 ngày phải đền bù tiền lãi (Điều 97 BLLĐ)
+- BHXH bắt buộc: đóng trên tiền lương từ mức tham chiếu đến 20 lần mức tham chiếu (Điều 31 Luật BHXH 2024)
+- BHTN: tối đa 20 lần lương tối thiểu vùng (Điều 34 Luật Việc làm 2025)
+- Hạn đóng BHXH: ngày cuối cùng của tháng tiếp theo (Điều 34 Luật BHXH 2024)
 
-## E. Kỷ luật & chấm dứt (16 điểm)
-- Nội quy lao động bằng văn bản, đăng ký trong 90 ngày kể từ ngày ban hành
-- Thời hiệu xử lý kỷ luật: 6 tháng (vi phạm nhẹ) / 12 tháng (nghiêm trọng)
-- Không áp dụng phạt tiền, cắt lương thay cho xử lý kỷ luật
+## E. Kỷ luật & chấm dứt
+- Từ 10 lao động: nội quy lao động bằng văn bản (Điều 118); nộp hồ sơ đăng ký trong 10 ngày kể từ ngày ban hành (Điều 119 BLLĐ)
+- Thời hiệu xử lý kỷ luật: 6 tháng; 12 tháng nếu liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, kinh doanh (Điều 123 BLLĐ)
+- Cấm phạt tiền, cắt lương thay cho kỷ luật (Điều 127 BLLĐ)
+- Các trường hợp không được đơn phương chấm dứt hợp đồng (Điều 37 BLLĐ)
+- Thanh toán khi chấm dứt trong 14 ngày làm việc, trường hợp đặc biệt không quá 30 ngày (Điều 48 BLLĐ)
 
-## F. An toàn vệ sinh lao động (12 điểm)
-- Khám sức khỏe định kỳ, huấn luyện an toàn nhóm 1–6, khai báo máy móc có yêu cầu nghiêm ngặt
-- Biên bản tự điều tra tai nạn lao động; khai báo với Sở Nội vụ/LĐ-TB&XH
+## F. An toàn, vệ sinh lao động
+- Khám sức khoẻ định kỳ, huấn luyện an toàn, kiểm định máy móc có yêu cầu nghiêm ngặt
+- Khai báo, điều tra, lập biên bản tai nạn lao động
+
+## G. Dữ liệu cá nhân
+- Sự đồng ý của ứng viên; xoá thông tin khi không tuyển; thời hạn lưu dữ liệu người lao động (Điều 25 Luật số 91/2025/QH15)

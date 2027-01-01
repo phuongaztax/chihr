@@ -16,16 +16,16 @@ const resources = [
   {
     name: "Mẫu hợp đồng lao động xác định thời hạn",
     type: "Văn bản (.md)",
-    desc: "Soạn theo Điều 21 Bộ luật Lao động 2019, kèm phụ lục điều chỉnh lương và bản tiếng Anh tham khảo.",
+    desc: "Soạn theo Điều 21 Bộ luật Lao động 2019, kèm lưu ý về lương tối thiểu vùng và tuổi người lao động.",
     href: "/downloads/mau-hop-dong-lao-dong.md",
     tag: "Hồ sơ",
   },
   {
     name: "Kế hoạch onboarding 30–60–90 ngày",
     type: "Bảng tính (.csv)",
-    desc: "Danh sách việc theo mốc, bảng mục tiêu thử việc, biểu mẫu khảo sát sau 30 ngày và phiếu đánh giá tiếp nhận.",
+    desc: "Danh sách việc theo mốc, người phụ trách, hạn hoàn thành và trạng thái. Mở được bằng Excel.",
     href: "/downloads/ke-hoach-onboarding-30-60-90.csv",
-    tag: "Tuyển dụng",
+    tag: "Onboarding",
   },
   {
     name: "Checklist quyết toán thuế TNCN kỳ 2026",
@@ -37,14 +37,14 @@ const resources = [
   {
     name: "Bảng theo dõi phép năm & thâm niên",
     type: "Bảng tính (.csv)",
-    desc: "Tự động tính số ngày phép theo thâm niên, cảnh báo phép tồn trước khi chốt năm tài chính.",
+    desc: "Bảng mẫu ghi phép cơ bản, phép thâm niên, ngày đã nghỉ và ngày còn lại của từng người.",
     href: "/downloads/bang-theo-doi-phep-nam.csv",
     tag: "Phúc lợi",
   },
   {
     name: "Danh mục hồ sơ lao động bắt buộc",
     type: "Văn bản (.md)",
-    desc: "92 điểm kiểm toán tuân thủ xếp theo nhóm: hợp đồng, thời giờ làm việc, kỷ luật, bảo hiểm, an toàn.",
+    desc: "Bản rút gọn xếp theo nhóm: hợp đồng, thời giờ làm việc, tiền lương, kỷ luật, an toàn, kèm điều luật.",
     href: "/downloads/danh-muc-ho-so-lao-dong.md",
     tag: "Pháp lý",
   },
@@ -116,6 +116,12 @@ export default async function ResourcesPage() {
         <div className="grid gap-8 rounded-3xl border border-line bg-paper-deep/50 p-7 lg:grid-cols-[1fr_1.1fr] sm:p-9">
           <div>
             <SectionHeading eyebrow="Hướng dẫn nên đọc" title="Bốn bài viết đi kèm bộ mẫu biểu" />
+            <Link
+              href="/van-ban-luat"
+              className="link-arrow mt-5 inline-flex items-center gap-2 text-[0.9rem] font-semibold text-forest"
+            >
+              Xem văn bản luật và tải PDF <Icon name="arrow" size={16} />
+            </Link>
           </div>
           <ul className="grid gap-3">
             {guides.map((g) => (

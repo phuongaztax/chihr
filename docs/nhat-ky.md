@@ -2,6 +2,10 @@
 
 | Ngày | Mã | Thay đổi |
 |---|---|---|
+| 2027-01-01 | YC-014 | Xong: trang `/van-ban-luat` có 28 văn bản, link nguồn và link tải |
+| 2027-01-01 | YC-013 | Xong: sửa 12 bài blog, máy tính lương, trang dịch vụ, 5 file tải về; thêm căn cứ pháp lý |
+| 2027-01-01 | YC-014 | Thêm: menu văn bản luật có link tải từ nguồn uy tín |
+| 2027-01-01 | YC-013 | Thêm: sửa 43 lỗi trong 12 bài blog, trích dẫn văn bản luật |
 | 2027-01-01 | YC-012 | Xong: đổi logo toàn web, biểu tượng tab và ảnh chia sẻ |
 | 2027-01-01 | YC-012 | Thêm: đổi logo toàn bộ web |
 | 2027-01-01 | YC-011 | Xong: thay tuyển dụng bằng hỗ trợ quyết toán thuế TNCN, ẩn phần việc làm |

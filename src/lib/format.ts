@@ -72,6 +72,15 @@ export const MIN_WAGE_HOUR: Record<2026 | 2027, number[]> = {
   2027: [27_400, 24_400, 21_400, 19_400],
 };
 
+/**
+ * Mức doanh nghiệp đóng quỹ tai nạn lao động, bệnh nghề nghiệp (Điều 3 NĐ 424/2026/NĐ-CP):
+ * 0,3% từ 01/02/2027 đến hết 31/12/2027, ngoài khoảng đó là 0,5%. Kỳ 2027 tính theo mức 0,3%.
+ */
+export const ACCIDENT_FUND_RATE: Record<2026 | 2027, number> = { 2026: 0.005, 2027: 0.003 };
+
+/** Tổng tỷ lệ doanh nghiệp đóng: 14% hưu trí + 3% ốm đau thai sản + quỹ TNLĐ + 3% BHYT + 1% BHTN */
+export const employerRate = (year: 2026 | 2027) => 0.21 + ACCIDENT_FUND_RATE[year];
+
 export const calcPit = (taxable: number) => {
   if (taxable <= 0) return 0;
   const bracket = PIT_BRACKETS.find((b) => taxable <= b.limit)!;
@@ -107,14 +116,15 @@ export const calcPayroll = (input: PayrollInput): PayrollResult => {
   const bhxhCeiling = REFERENCE_LEVEL * 20;
   const bhtnCeiling = regionFloor * 20;
 
-  const base = Math.max(input.gross, regionFloor);
-  const bhxhBhytBase = Math.min(Math.max(input.gross + input.allowances, regionFloor), bhxhCeiling);
-  const bhtnBase = Math.min(Math.max(input.gross + input.allowances, regionFloor), bhtnCeiling);
+  // Sàn đóng BHXH là mức tham chiếu, không phải lương tối thiểu vùng (Điều 31 Luật BHXH 2024)
+  const salary = Math.max(input.gross + input.allowances, REFERENCE_LEVEL);
+  const bhxhBhytBase = Math.min(salary, bhxhCeiling);
+  const bhtnBase = Math.min(salary, bhtnCeiling);
 
   const employee =
     bhxhBhytBase * 0.08 + bhxhBhytBase * 0.015 + bhtnBase * 0.01;
   const employer =
-    bhxhBhytBase * (0.14 + 0.03 + 0.005) + bhxhBhytBase * 0.03 + bhtnBase * 0.01;
+    bhxhBhytBase * (0.14 + 0.03 + ACCIDENT_FUND_RATE[input.year ?? 2027]) + bhxhBhytBase * 0.03 + bhtnBase * 0.01;
 
   const incomeAfterInsurance = input.gross + input.allowances - employee;
   const deductions =
@@ -125,7 +135,7 @@ export const calcPayroll = (input: PayrollInput): PayrollResult => {
   const totalEmployerCost = input.gross + input.allowances + employer;
 
   return {
-    insuranceBase: base,
+    insuranceBase: bhxhBhytBase,
     employeeInsurance: Math.round(employee),
     employerInsurance: Math.round(employer),
     taxableIncome: Math.round(taxable),

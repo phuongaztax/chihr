@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Icon } from "@/components/ui/Icon";
-import { relativeDate, VND } from "@/lib/format";
+import { employerRate, relativeDate, VND } from "@/lib/format";
 
 type PostLite = { slug: string; title: string; publishedAt: string; category: { name: string } | null };
 
@@ -168,7 +168,7 @@ export default function Hero({ latest }: { latest: PostLite[] }) {
               </div>
               <div className="text-right">
                 <p className="text-[0.8rem] uppercase tracking-wider text-mint/65">Bảo hiểm + thuế</p>
-                <p className="whitespace-nowrap text-[0.95rem] font-semibold">{VND(Math.round(total * 0.215))} đ</p>
+                <p className="whitespace-nowrap text-[0.95rem] font-semibold">{VND(Math.round(total * employerRate(2027)))} đ</p>
               </div>
             </div>
           </div>

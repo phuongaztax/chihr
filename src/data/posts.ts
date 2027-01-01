@@ -40,7 +40,7 @@ export const postSeed: PostSeed[] = [
   {
     slug: "luong-toi-thieu-vung-2027-nghi-dinh-399",
     title: "Từ 01/01/2027, lương tối thiểu vùng tăng theo Nghị định 399/2026: doanh nghiệp cần làm gì?",
-    dek: "Vùng I lên 5.700.000 đồng/tháng, kéo theo ngưỡng đóng BHXH, trần BHTN và cả thang lương phải rà soát lại.",
+    dek: "Vùng I lên 5.700.000 đồng/tháng, kéo theo trần đóng bảo hiểm thất nghiệp, trần trợ cấp thất nghiệp và việc rà soát thang lương.",
     excerpt:
       "Nghị định 399/2026/NĐ-CP ban hành ngày 02/11/2026 nâng mức lương tối thiểu vùng áp dụng từ 01/01/2027. Bài viết tổng hợp mức mới, danh mục việc phòng nhân sự phải làm trước kỳ đóng đầu năm và các lỗi phổ biến khi điều chỉnh.",
     coverUrl: px(6289029, 1200, 760),
@@ -51,12 +51,13 @@ export const postSeed: PostSeed[] = [
     authorNote: "Hơn 12 năm trực tiếp vận hành bảng lương, kê khai BHXH và quyết toán thuế TNCN cho doanh nghiệp 20–3.000 lao động.",
     tags: ["lương tối thiểu vùng", "Nghị định 399/2026", "BHXH 2027"],
     publishedAt: "2026-12-30T08:30:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 7,
     featured: true,
     pinned: true,
-    content: `Ngày 02/11/2026, Chính phủ ban hành **Nghị định 399/2026/NĐ-CP** quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động, thay thế Nghị định 293/2025/NĐ-CP và áp dụng từ ngày **01/01/2027**.
+    content: `Ngày 02/11/2026, Chính phủ ban hành [Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026) quy định mức lương tối thiểu đối với người lao động làm việc theo hợp đồng lao động. Nghị định áp dụng từ ngày **01/01/2027** và thay thế Nghị định 293/2025/NĐ-CP (Điều 5).
 
-Đây là văn bản có hiệu ứng dây chuyền: không chỉ tiền lương trong hợp đồng, mà cả ngưỡng đóng bảo hiểm xã hội bắt buộc, trần đóng bảo hiểm thất nghiệp, mức trợ cấp thất nghiệp tối đa và nghĩa vụ rà soát thang lương – bảng lương của doanh nghiệp.
+Văn bản này không chỉ tác động đến tiền lương trong hợp đồng. Trần đóng bảo hiểm thất nghiệp và mức trợ cấp thất nghiệp tối đa cũng tính theo lương tối thiểu vùng. Riêng sàn và trần đóng BHXH bắt buộc tính theo mức tham chiếu, không theo lương tối thiểu vùng.
 
 ## Mức lương tối thiểu mới từ 01/01/2027
 
@@ -67,44 +68,61 @@ export const postSeed: PostSeed[] = [
 | Vùng III | 4.450.000 đ | 21.400 đ | +310.000 đ |
 | Vùng IV | 4.040.000 đ | 19.400 đ | +340.000 đ |
 
-Địa bàn áp dụng từng vùng được liệt kê tại Phụ lục ban hành kèm nghị định. Doanh nghiệp có đơn vị đóng trên nhiều tỉnh, thành cần tra cứu theo **địa bàn thực tế nơi người lao động làm việc**, không theo trụ sở chính.
+Căn cứ: khoản 1 Điều 3 Nghị định 399/2026/NĐ-CP.
 
-## Bốn việc phải hoàn thành trước kỳ đóng bảo hiểm đầu năm
+Địa bàn từng vùng được liệt kê theo **xã, phường, đặc khu** tại Phụ lục kèm nghị định. Doanh nghiệp có chi nhánh ở nhiều nơi thì chi nhánh hoạt động ở địa bàn nào áp dụng mức của địa bàn đó (điểm b khoản 3 Điều 3), không lấy theo trụ sở chính.
 
-1. **Rà soát danh sách lao động có lương thấp hơn mức mới.** Khoản 1 Điều 4 nghị định yêu cầu mức lương theo công việc hoặc chức danh của người làm đủ thời giờ, hoàn thành định mức không được thấp hơn lương tối thiểu tháng của vùng.
-2. **Điều chỉnh tiền lương làm căn cứ đóng BHXH, BHYT, BHTN.** Người lao động đang đóng ở mức sàn cũ buộc phải điều chỉnh từ tháng 01/2027, kèm hồ sơ gửi cơ quan bảo hiểm nơi đơn vị tham gia.
-3. **Cập nhật thang lương, bảng lương, nội quy lao động, thoả ước tập thể.** Với doanh nghiệp từ 10 lao động, thang lương sửa đổi phải công khai tại nơi làm việc và đăng ký với cơ quan quản lý lao động.
-4. **Tính lại chi phí dự phòng.** Tác động không chỉ là phần chênh lương mà còn 21,5% chi phí doanh nghiệp gánh trên quỹ lương đóng bảo hiểm.
+## Bốn việc cần làm đầu năm
+
+1. **Rà soát người có lương thấp hơn mức mới.** Mức lương theo công việc hoặc chức danh của người làm đủ thời giờ và hoàn thành định mức không được thấp hơn lương tối thiểu tháng (khoản 1 Điều 4). Lương theo ngày, tuần, sản phẩm phải quy đổi để so sánh (khoản 3 Điều 4).
+2. **Điều chỉnh tiền lương đóng bảo hiểm** cho những người được tăng lương, từ tháng mức lương mới có hiệu lực.
+3. **Xem lại thang lương, bảng lương.** Mọi người sử dụng lao động đều phải xây dựng thang lương, tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và công bố công khai tại nơi làm việc trước khi thực hiện ([Điều 93 Bộ luật Lao động](/van-ban-luat#bo-luat-lao-dong-2019)). Luật hiện hành **không yêu cầu đăng ký** thang lương với cơ quan nhà nước.
+4. **Tính lại chi phí.** Ngoài phần lương tăng, doanh nghiệp đóng thêm bảo hiểm bằng 21,5% tiền lương đóng trong tháng 01/2027 và **21,3% từ 01/02/2027**, vì mức đóng quỹ tai nạn lao động giảm từ 0,5% còn 0,3% ([Nghị định 424/2026/NĐ-CP](/van-ban-luat#nd-424-2026)).
+
+Nghị định cũng không cho phép lấy lý do tăng lương tối thiểu để xoá bỏ hoặc cắt giảm tiền làm thêm giờ, làm đêm và bồi dưỡng bằng hiện vật (khoản 3 Điều 5).
 
 ## Trần bảo hiểm thất nghiệp và trợ cấp thất nghiệp thay đổi
 
-Luật Việc làm 2025 (hiệu lực từ 01/01/2026) quy định mức hưởng trợ cấp thất nghiệp hằng tháng bằng **60% bình quân tiền lương 6 tháng đóng gần nhất**, tối đa không quá 5 lần mức lương tối thiểu vùng. Từ 2027, trần hưởng ở Vùng I là **28.500.000 đồng/tháng**. Trần tiền lương làm căn cứ đóng BHTN bằng 20 lần lương tối thiểu vùng, tức **114.000.000 đồng/tháng** tại Vùng I.
+Theo [Luật Việc làm 2025](/van-ban-luat#luat-viec-lam-2025):
 
-> Lưu ý: trần đóng BHXH bắt buộc không nhân theo lương tối thiểu vùng mà bằng 20 lần mức tham chiếu. Vì vậy đừng nhân đôi một con số cho cả ba loại bảo hiểm — đây là lỗi phổ biến nhất trong các file tính lương tự động.
+- Tiền lương làm căn cứ đóng bảo hiểm thất nghiệp cao nhất bằng 20 lần lương tối thiểu tháng theo vùng (khoản 2 Điều 34), tức **114.000.000 đồng/tháng** tại Vùng I.
+- Trợ cấp thất nghiệp hằng tháng bằng 60% bình quân tiền lương đóng của 6 tháng gần nhất, tối đa 5 lần lương tối thiểu vùng (khoản 1 Điều 39), tức **28.500.000 đồng/tháng** tại Vùng I.
 
-## Ba lỗi khiến doanh nghiệp bị truy thu
+> Lưu ý: trần đóng BHXH bắt buộc bằng 20 lần **mức tham chiếu** (50.600.000 đồng/tháng), không tính theo lương tối thiểu vùng. File tính lương cần hai mức trần riêng.
 
-- **Gộp phụ cấp không thường xuyên vào lương làm căn cứ đóng.** Chỉ các khoản bổ sung được thỏa thuận trả thường xuyên, ổn định mới thuộc diện chịu bảo hiểm.
-- **Kỷ luật lùi ngày.** Điều chỉnh mức đóng nhưng lập quyết định ghi ngày 31/12/2026 để "xin không truy thu". Cơ quan bảo hiểm đối chiếu dữ liệu điện tử và xử lý chậm đóng theo tháng.
-- **Bỏ sót địa bàn giáp ranh.** Một số huyện mới lên quận hoặc vùng đô thị loại I được chuyển nhóm vùng, khiến mặt bằng lương tối thiểu cao hơn phòng nhân sự vẫn áp dụng.
+## Ba lỗi dễ dẫn tới bị truy thu
 
-## Checklist nhanh cho ngày đầu năm
+- **Bỏ sót phụ cấp phải đóng.** Phụ cấp lương và khoản bổ sung ghi trong hợp đồng, trả thường xuyên và ổn định mỗi kỳ đều thuộc tiền lương đóng BHXH. Khoản thay đổi theo năng suất, chất lượng công việc thì không tính ([Điều 7 Nghị định 158/2025/NĐ-CP](/van-ban-luat#nd-158-2025)).
+- **Lùi ngày quyết định.** Ghi ngày cũ để né điều chỉnh mức đóng không làm thay đổi nghĩa vụ. Đăng ký lương đóng thấp hơn quy định là một trường hợp trốn đóng ([Điều 39 Luật BHXH 2024](/van-ban-luat#luat-bhxh-2024)).
+- **Áp nhầm vùng.** Từ khi bỏ cấp huyện, danh mục vùng ghi theo xã, phường, đặc khu. Hãy tra lại từng địa điểm làm việc theo Phụ lục thay vì dùng bảng cũ theo quận, huyện.
 
-- [ ] Xuất danh sách lao động có lương đóng dưới mức mới theo từng vùng
-- [ ] Lập quyết định điều chỉnh tiền lương làm căn cứ đóng, phát hành trước ngày 10/01
-- [ ] Gửi Mẫu D02-LT và danh sách điều chỉnh tới cơ quan BHXH
-- [ ] Cập nhật công thức trong file lương/HRIS, chạy thử một kỳ và đối chiếu
-- [ ] Thông báo tới người lao động về thay đổi, kèm ví dụ tính cụ thể
-- [ ] Rà soát đơn giá hợp đồng outsourcing, dịch vụ bảo vệ, tạp vụ – những gói tính theo lương tối thiểu
+## Checklist nhanh
 
-Nếu bạn cần một bản mô phỏng tác động ngân sách cho toàn bộ danh sách lao động, đội payroll của Chị HR cung cấp miễn phí cho doanh nghiệp dưới 100 nhân sự trong khuôn khổ chương trình đầu năm.`,
+- Lập danh sách lao động có lương dưới mức mới theo từng vùng.
+- Ký phụ lục hợp đồng hoặc quyết định điều chỉnh lương.
+- Nộp hồ sơ điều chỉnh tiền lương đóng (mẫu D02-LT) cho cơ quan BHXH.
+- Cập nhật công thức trong file lương, gồm tỷ lệ 21,3% từ tháng 02/2027, rồi chạy thử một kỳ.
+- Thông báo cho người lao động kèm ví dụ cụ thể.
+- Rà soát đơn giá các hợp đồng dịch vụ bảo vệ, tạp vụ đang tính theo lương tối thiểu.
+
+Bạn có thể tính nhanh từng mức lương bằng [công cụ tính lương và thuế TNCN](/cong-cu/tinh-luong).
+
+## Căn cứ pháp lý
+
+- [Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026): Điều 3, Điều 4, Điều 5 và Phụ lục địa bàn – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/399_2026_nd-cp_02112026_6-signed.signed.pdf)
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 93 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)
+- [Luật Việc làm (74/2025/QH15)](/van-ban-luat#luat-viec-lam-2025): Điều 34, Điều 39 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/74qh15.signed.pdf)
+- [Luật Bảo hiểm xã hội (41/2024/QH15)](/van-ban-luat#luat-bhxh-2024): Điều 31, Điều 39 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/41-2024-qh15.pdf)
+- [Nghị định 158/2025/NĐ-CP](/van-ban-luat#nd-158-2025): Điều 7 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/158-ndcp.signed.pdf)
+- [Nghị định 424/2026/NĐ-CP](/van-ban-luat#nd-424-2026): Điều 3 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf)
+- [Quyết định 366/QĐ-BHXH](/van-ban-luat#qd-366-bhxh): mẫu D02-LT – [tải PDF](https://thainguyen.baohiemxahoi.gov.vn:4545/File_Server_BHXH/documents/BHXHVN_366-QD-BHXH_2942026.pdf)`,
   },
   {
     slug: "quyet-toan-thue-tncn-2026-checklist",
     title: "Quyết toán thuế TNCN 2026: checklist 9 việc phòng nhân sự phải xong trước 31/3/2027",
     dek: "Biểu 5 bậc, giảm trừ 15,5 triệu áp cho cả năm 2026 — kể cả phần thu nhập trước 01/7/2026.",
     excerpt:
-      "Hướng dẫn quyết toán thuế thu nhập cá nhân kỳ 2026 theo Luật Thuế TNCN 2025 và Nghị quyết 110/2025/UBTVQH15: ai được quyết toán tại doanh nghiệp, xử lý trường hợp ký nhiều hợp đồng, mẫu tờ khai và hạn nộp.",
+      "Hướng dẫn quyết toán thuế thu nhập cá nhân kỳ 2026 theo Luật Thuế TNCN 2025 và Nghị định 253/2026: ai được uỷ quyền cho doanh nghiệp, khoản nào miễn thuế, mẫu tờ khai và hạn nộp, kèm điều khoản trích dẫn.",
     coverUrl: px(6693656, 1200, 760),
     coverCredit: "Tima Miroshnichenko / Pexels",
     category: "tien-luong-bao-hiem",
@@ -113,20 +131,21 @@ Nếu bạn cần một bản mô phỏng tác động ngân sách cho toàn b�
     authorNote: "Hơn 12 năm trực tiếp vận hành bảng lương, kê khai BHXH và quyết toán thuế TNCN cho doanh nghiệp 20–3.000 lao động.",
     tags: ["thuế TNCN", "quyết toán 2026", "giảm trừ gia cảnh"],
     publishedAt: "2026-12-29T09:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 8,
     featured: true,
-    content: `Luật Thuế thu nhập cá nhân 2025 (Luật số 109/2025/QH15) có hiệu lực chung từ 01/7/2026, nhưng riêng quy định về thu nhập từ tiền lương, tiền công của cá nhân cư trú áp dụng **ngay từ kỳ tính thuế năm 2026**. Nghĩa là khi quyết toán vào đầu năm 2027, toàn bộ 12 tháng của năm 2026 được tính theo biểu thuế mới.
+    content: `[Luật Thuế thu nhập cá nhân 2025 (Luật số 109/2025/QH15)](/van-ban-luat#luat-thue-tncn-2025) có hiệu lực chung từ 01/7/2026. Riêng quy định về tiền lương, tiền công của cá nhân cư trú áp dụng **từ kỳ tính thuế năm 2026** (khoản 2 Điều 29). Khi quyết toán đầu năm 2027, cả 12 tháng của năm 2026 được tính theo biểu thuế mới.
 
 ## Hai thay đổi lớn nhất
 
-**Giảm trừ gia cảnh (Nghị quyết 110/2025/UBTVQH15):**
+**Giảm trừ gia cảnh** ([Nghị quyết 110/2025/UBTVQH15](/van-ban-luat#nq-110-2025) và Điều 10 Luật Thuế TNCN 2025):
 
 | Khoản giảm trừ | Đến kỳ 2025 | Từ kỳ 2026 |
 | --- | --- | --- |
 | Bản thân người nộp thuế | 11.000.000 đ/tháng | 15.500.000 đ/tháng |
 | Mỗi người phụ thuộc | 4.400.000 đ/tháng | 6.200.000 đ/tháng |
 
-**Biểu thuế lũy tiến từng phần rút gọn từ 7 bậc còn 5 bậc:**
+**Biểu thuế lũy tiến rút gọn từ 7 bậc còn 5 bậc** (Điều 9 Luật Thuế TNCN 2025):
 
 | Bậc | Thu nhập tính thuế/tháng | Thuế suất | Tính nhanh |
 | --- | --- | --- | --- |
@@ -136,38 +155,62 @@ Nếu bạn cần một bản mô phỏng tác động ngân sách cho toàn b�
 | 4 | Trên 60 – 100 triệu | 30% | 30% × TNTT − 9,5 triệu |
 | 5 | Trên 100 triệu | 35% | 35% × TNTT − 14,5 triệu |
 
-Với người độc thân, ngưỡng lương bắt đầu phát sinh thuế xê dịch từ khoảng 12,3 triệu lên **17,3 triệu đồng/tháng**; một người có một phụ thuộc là khoảng 24,2 triệu.
+Với người không có người phụ thuộc và đóng đủ 10,5% bảo hiểm, mức lương bắt đầu phát sinh thuế tăng từ khoảng 12,3 triệu lên **17,3 triệu đồng/tháng**. Người có một người phụ thuộc là khoảng 24,2 triệu.
 
 ## Checklist 9 việc trước hạn 31/3/2027
 
-1. Rà soát danh sách **người phụ thuộc đã cấp mã số thuế** tính giảm trừ. Đăng ký chậm nhất 31/12/2026 cho người phụ thuộc khác.
-2. Xác định ai **ủy quyền quyết toán tại doanh nghiệp**: cá nhân ký hợp đồng từ 3 tháng trở lên và có mặt làm việc tại công ty đủ 183 ngày trở lại.
-3. Tách danh sách lao động **nghỉ việc giữa năm**, lao động thời vụ và trường hợp thu nhập dưới ngưỡng — những nhóm này thường tự quyết toán.
-4. Tổng hợp thu nhập chịu thuế theo **thời điểm chi trả**. Lương kỳ 12/2025 trả trong tháng 01/2026 thuộc kỳ tính thuế 2026.
-5. Kiểm tra các khoản **miễn thuế**: phần tiền lương làm thêm giờ trả cao hơn lương ngày thường, tiền ăn giữa ca trong định mức, công tác phí đúng chế độ.
-6. Lập bảng đối chiếu số thuế đã tạm khấu trừ theo biểu mới; phần tạm nộp chênh cao sẽ được **bù trừ hoặc hoàn**.
-7. Cấp **chứng từ khấu trừ thuế điện tử** cho lao động không ủy quyền quyết toán.
-8. Nộp tờ khai quyết toán mẫu 05/QTT-TNCN kèm phụ lục bảng kê 05-2/BK-QTT-TNCN qua hệ thống điện tử.
-9. Lưu hồ sơ tối thiểu 10 năm: bảng lương, bảng chấm công, quyết định thưởng, đăng ký giảm trừ.
+1. **Rà soát người phụ thuộc.** Người phụ thuộc và hồ sơ chứng minh cần đăng ký trước 31/12 của năm tính thuế. Nếu trong năm chưa tính giảm trừ thì vẫn được tính lại kể từ tháng phát sinh nghĩa vụ nuôi dưỡng (khoản 2 Điều 48 [Nghị định 253/2026/NĐ-CP](/van-ban-luat#nd-253-2026)).
+2. **Lập danh sách uỷ quyền quyết toán.** Người lao động được uỷ quyền khi chỉ có thu nhập từ một nơi, ký hợp đồng lao động **từ 3 tháng trở lên** và **đang làm việc tại đó vào thời điểm quyết toán**, kể cả khi không làm đủ 12 tháng trong năm (khoản 2 Điều 51 Nghị định 253/2026/NĐ-CP). Người có thêm thu nhập nơi khác bình quân không quá 15 triệu đồng/tháng, đã khấu trừ 10%, vẫn được uỷ quyền. Dùng mẫu 08/UQ-QTT-TNCN.
+3. **Tách nhóm phải tự quyết toán:** người đã nghỉ việc trước thời điểm quyết toán, người có nhiều nguồn thu nhập không thuộc trường hợp trên, người muốn trừ khoản chi y tế, giáo dục hoặc từ thiện (khoản 3 Điều 51). Người có số thuế phải nộp nhỏ hơn số đã nộp mà không yêu cầu hoàn hoặc bù trừ thì không phải quyết toán (khoản 1 Điều 51).
+4. **Tổng hợp thu nhập theo thời điểm chi trả** (khoản 3 Điều 8 Luật Thuế TNCN 2025). Lương tháng 12/2025 trả trong tháng 01/2026 thuộc kỳ tính thuế 2026.
+5. **Tách các khoản miễn thuế.** Tiền lương làm đêm, làm thêm giờ và tiền trả cho ngày phép không nghỉ được miễn thuế phần **đúng mức và đúng điều kiện của pháp luật lao động**; phần vượt phải tính thuế. Doanh nghiệp cần lập bảng kê thời gian làm đêm, làm thêm giờ (Điều 26 Nghị định 253/2026/NĐ-CP).
+6. **Kiểm tra tiền ăn giữa ca.** Phần chi bằng tiền vượt 1,2 triệu đồng/người/tháng tính vào thu nhập chịu thuế; tổ chức nấu ăn, mua suất ăn, phát phiếu ăn thì không tính (Điều 8 Nghị định 253/2026/NĐ-CP).
+7. **Đối chiếu số thuế đã khấu trừ** với số phải nộp cả năm theo biểu mới, xác định phần nộp thừa hoặc còn thiếu.
+8. **Cấp chứng từ khấu trừ thuế điện tử** cho người không uỷ quyền quyết toán. Người đã uỷ quyền thì không phải cấp (khoản 2 Điều 24 [Nghị định 254/2026/NĐ-CP](/van-ban-luat#nd-254-2026)).
+9. **Nộp tờ khai quyết toán** mẫu 05/QTT-TNCN kèm các bảng kê ở mục dưới, rồi lưu đủ bảng lương, bảng chấm công và hồ sơ giảm trừ.
+
+## Hồ sơ doanh nghiệp nộp
+
+| Mẫu | Dùng cho |
+| --- | --- |
+| 05/QTT-TNCN | Tờ khai quyết toán của tổ chức trả thu nhập |
+| 05-1/BK-QTT-TNCN | Người tính thuế theo biểu lũy tiến (hợp đồng từ 3 tháng) |
+| 05-2/BK-QTT-TNCN | Người tính thuế theo thuế suất toàn phần (không ký hợp đồng hoặc dưới 3 tháng, không cư trú) |
+| 05-3/BK-QTT-TNCN | Người phụ thuộc được giảm trừ |
+
+Mẫu ban hành kèm [Thông tư 89/2026/TT-BTC](/van-ban-luat#tt-89-2026-btc) (Điều 22 và Phụ lục).
+
+**Hạn nộp** theo khoản 5 Điều 10 [Nghị định 252/2026/NĐ-CP](/van-ban-luat#nd-252-2026): doanh nghiệp nộp chậm nhất **31/3/2027**; cá nhân tự quyết toán chậm nhất ngày cuối tháng 4/2027. Ngày 30/4 là ngày lễ, cá nhân nên nộp trước kỳ nghỉ.
 
 ## Tình huống hay vấp
 
-**Ký hợp đồng ở hai nơi.** Nguyên tắc giảm trừ: một cá nhân chỉ được tính giảm trừ cho bản thân tại **một nơi** trong cùng thời điểm. Nơi thứ hai khấu trừ 10% (hoặc theo biểu) mà không được trừ giảm trừ, dẫn tới cá nhân phải tự quyết toán tổng hợp.
+**Làm việc ở hai nơi.** Mỗi người phụ thuộc chỉ được tính giảm trừ một lần vào một người nộp thuế trong năm. Nơi ký hợp đồng từ 3 tháng trở lên khấu trừ theo biểu lũy tiến, kể cả khi người lao động ký như vậy ở nhiều nơi. Nơi không ký hợp đồng hoặc ký dưới 3 tháng khấu trừ 10% cho mỗi lần chi **từ 5 triệu đồng** trở lên (khoản 2 Điều 50 Nghị định 253/2026/NĐ-CP).
 
-**Điều chỉnh tăng lương tháng 12 nhưng truy lĩnh tháng 2.** Kỳ tính thuế xác định theo thời điểm chi trả thực tế, không theo kỳ công việc. File lương cần tách dòng "truy lĩnh" để không tính trùng.
+**Truy lĩnh lương sang năm sau.** Lương tháng 12/2026 trả bổ sung trong tháng 02/2027 thuộc kỳ tính thuế 2027, vì thu nhập tính theo thời điểm chi trả. File lương nên tách dòng "truy lĩnh" để không tính trùng.
 
-**Quỹ phúc lợi chi trả bằng hiện vật.** Phần vượt quá bình quân 1 tháng lương thực tế của người lao động bị tính vào thu nhập chịu thuế — cần đối chiếu quy chế chi tiêu nội bộ trước khi kê khai.
+**Chi phúc lợi.** Mức "1 tháng lương bình quân" là mức khống chế chi phí được trừ khi tính thuế **thu nhập doanh nghiệp** (Điều 10 [Nghị định 320/2025/NĐ-CP](/van-ban-luat#nd-320-2025)). Đây không phải ngưỡng miễn thuế TNCN. Khoản phúc lợi có chịu thuế TNCN hay không phải xét theo từng khoản tại Điều 8 Nghị định 253/2026/NĐ-CP.
 
-> Sai sót phổ biến nhất chúng tôi gặp khi rà soát là doanh nghiệp giữ nguyên công thức 7 bậc của năm 2025 trong file lương. Với lương 30 triệu, chênh lệch tạm khấu trừ giữa hai biểu có thể lên tới hơn 1 triệu đồng mỗi tháng cho một người.
+> Lỗi cần kiểm tra đầu tiên là file lương còn giữ công thức 7 bậc của năm 2025. Với lương 30 triệu đồng, không có người phụ thuộc và đóng đủ bảo hiểm, chênh lệch giữa hai cách tính là khoảng 992.000 đồng mỗi tháng.
 
-Nếu bạn cần đối chiếu nhanh số thuế của một mức lương cụ thể theo biểu 5 bậc, hãy dùng [công cụ tính lương và thuế TNCN](/cong-cu/tinh-luong) trên website của chúng tôi.`,
+Để đối chiếu nhanh một mức lương cụ thể, hãy dùng [công cụ tính lương và thuế TNCN](/cong-cu/tinh-luong). Nếu cần người chuẩn bị hồ sơ, xem [dịch vụ hỗ trợ quyết toán thuế TNCN](/dich-vu/quyet-toan-thue-tncn).
+
+## Căn cứ pháp lý
+
+- [Luật Thuế thu nhập cá nhân (109/2025/QH15)](/van-ban-luat#luat-thue-tncn-2025): Điều 4, Điều 8, Điều 9, Điều 10, Điều 29 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat109-2025.pdf)
+- [Nghị quyết 110/2025/UBTVQH15](/van-ban-luat#nq-110-2025): Điều 1, Điều 2 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/nq110cuaubtvqh.pdf)
+- [Nghị định 253/2026/NĐ-CP](/van-ban-luat#nd-253-2026): Điều 8, Điều 26, Điều 48, Điều 50, Điều 51 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/253m-ndcp.signed.pdf)
+- [Thông tư 87/2026/TT-BTC](/van-ban-luat#tt-87-2026-btc): hồ sơ người phụ thuộc – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/87-btc.signed.pdf)
+- [Nghị định 252/2026/NĐ-CP](/van-ban-luat#nd-252-2026): khoản 5 Điều 10 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/252-ndcp.signed.pdf)
+- [Thông tư 89/2026/TT-BTC](/van-ban-luat#tt-89-2026-btc): Điều 22 và mẫu biểu – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/89-btc.signed.pdf)
+- [Nghị định 254/2026/NĐ-CP](/van-ban-luat#nd-254-2026): Điều 24 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/254-ndcp.signed.pdf)
+- [Nghị định 320/2025/NĐ-CP](/van-ban-luat#nd-320-2025): Điều 10 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/320-ndcp.signed.pdf)`,
   },
   {
     slug: "nguong-dong-bhxh-2027",
-    title: "Ngưỡng đóng BHXH bắt buộc 2027: sàn theo vùng, trần 20 lần mức tham chiếu",
-    dek: "Luật BHXH 2024 đã thay đổi hoàn toàn cách xác định tiền lương làm căn cứ đóng. Đây là công thức và ví dụ số.",
+    title: "Ngưỡng đóng BHXH bắt buộc 2027: sàn bằng mức tham chiếu, trần 20 lần mức tham chiếu",
+    dek: "Luật BHXH 2024 tính sàn và trần theo mức tham chiếu, còn BHTN theo lương tối thiểu vùng. Đây là công thức và ví dụ số.",
     excerpt:
-      "Từ 2027, tiền lương làm căn cứ đóng BHXH bắt buộc có sàn là mức tham chiếu và trần bằng 20 lần mức tham chiếu, trong khi BHTN vẫn neo theo lương tối thiểu vùng. Bài viết phân tích ba loại bảo hiểm, ví dụ tính cho mức lương 45 triệu.",
+      "Từ 2027, tiền lương làm căn cứ đóng BHXH bắt buộc thấp nhất bằng mức tham chiếu 2.530.000 đồng và cao nhất bằng 20 lần mức này; trần BHTN tính theo lương tối thiểu vùng. Bài viết có tỷ lệ đóng mới từ 01/02/2027 và ví dụ cho mức lương 45 triệu.",
     coverUrl: px(6694570, 1200, 760),
     coverCredit: "Tima Miroshnichenko / Pexels",
     category: "tien-luong-bao-hiem",
@@ -176,59 +219,89 @@ Nếu bạn cần đối chiếu nhanh số thuế của một mức lương c�
     authorNote: "Hơn 12 năm trực tiếp vận hành bảng lương, kê khai BHXH và quyết toán thuế TNCN cho doanh nghiệp 20–3.000 lao động.",
     tags: ["BHXH 2027", "BHTN", "tỷ lệ đóng"],
     publishedAt: "2026-12-28T08:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 6,
-    content: `Ba loại bảo hiểm bắt buộc hiện nay dùng **ba căn cứ khác nhau** — đây là điểm khiến nhiều file lương sai ở khâu chốt số liệu cuối năm.
+    content: `Ba loại bảo hiểm bắt buộc hiện dùng **hai mức trần khác nhau**: BHXH và BHYT tính theo mức tham chiếu, BHTN tính theo lương tối thiểu vùng. Nhiều file lương sai vì dùng chung một con số.
 
-## Tỷ lệ đóng hiện hành
+## Tỷ lệ đóng năm 2027
 
 | Quỹ | Người lao động | Doanh nghiệp |
 | --- | --- | --- |
-| Hưu trí & tử tuất (BHXH) | 8% | 14% |
-| Ốm đau, thai sản | – | 3% |
-| Tai nạn lao động, bệnh nghề nghiệp | – | 0,5% |
+| Hưu trí và tử tuất | 8% | 14% |
+| Ốm đau và thai sản | – | 3% |
+| Tai nạn lao động, bệnh nghề nghiệp | – | 0,5% trong tháng 01; **0,3% từ 01/02/2027** |
 | Bảo hiểm y tế | 1,5% | 3% |
 | Bảo hiểm thất nghiệp | 1% | 1% |
-| **Tổng** | **10,5%** | **21,5%** |
+| **Tổng** | **10,5%** | **21,5% trong tháng 01; 21,3% từ 01/02/2027** |
+
+Mức 0,3% áp dụng đến hết 31/12/2027, từ 01/01/2028 trở lại 0,5% (khoản 1 Điều 3 [Nghị định 424/2026/NĐ-CP](/van-ban-luat#nd-424-2026)). Doanh nghiệp mới thành lập từ hợp tác xã hoặc chuyển đổi từ hộ kinh doanh, có 1–10 lao động, được áp dụng mức 0% trong 12 tháng theo điều kiện của nghị định này.
 
 ## Cách xác định tiền lương làm căn cứ
 
-- **Sàn BHXH:** theo Điều 31 Luật BHXH 2024, mức tiền lương làm căn cứ đóng không thấp hơn mức tham chiếu và **không cao hơn 20 lần mức tham chiếu**. Với mức tham chiếu 2.530.000 đồng, trần BHXH là **50.600.000 đồng/tháng**.
-- **Sàn theo vùng:** với người lao động làm công việc giản đơn nhất trong điều kiện bình thường, tiền lương đóng không thấp hơn lương tối thiểu vùng — từ 2027 lần lượt là 5.700.000 / 5.080.000 / 4.450.000 / 4.040.000 đồng.
-- **Trần BHTN:** bằng 20 lần lương tối thiểu **vùng**, tức 114.000.000 đồng/tháng tại Vùng I từ năm 2027.
-- **BHYt:** bằng 4,5% mức lương cơ sở… với khu vực doanh nghiệp, căn cứ là chính tiền lương đóng BHXH, do đó trần BHYT bám theo trần BHXH.
+- **Sàn BHXH:** bằng mức tham chiếu. **Trần BHXH:** bằng 20 lần mức tham chiếu (điểm đ khoản 1 Điều 31 [Luật BHXH 2024](/van-ban-luat#luat-bhxh-2024)). Khi lương cơ sở chưa bị bãi bỏ, mức tham chiếu bằng lương cơ sở ([Điều 5 Nghị định 158/2025/NĐ-CP](/van-ban-luat#nd-158-2025)), hiện là **2.530.000 đồng** ([Nghị định 161/2026/NĐ-CP](/van-ban-luat#nd-161-2026)). Trần vì vậy là **50.600.000 đồng/tháng**.
+- **BHYT:** bằng 4,5% tiền lương đóng BHXH bắt buộc, doanh nghiệp đóng hai phần ba, người lao động đóng một phần ba (khoản 1 Điều 6 [Nghị định 188/2025/NĐ-CP](/van-ban-luat#nd-188-2025)). Vì cùng căn cứ nên cũng dừng ở 50.600.000 đồng.
+- **Trần BHTN:** bằng 20 lần lương tối thiểu tháng theo vùng (khoản 2 Điều 34 [Luật Việc làm 2025](/van-ban-luat#luat-viec-lam-2025)), tức 114.000.000 đồng/tháng tại Vùng I từ năm 2027.
+- **Lương tối thiểu vùng vẫn có tác dụng.** Mức lương trong hợp đồng của người làm đủ thời giờ không được thấp hơn 5.700.000 / 5.080.000 / 4.450.000 / 4.040.000 đồng tuỳ vùng ([Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026)). Đây là sàn của tiền lương, không phải sàn đóng BHXH theo luật.
+
+Tiền lương đóng gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung trả thường xuyên, ổn định (điểm b khoản 1 Điều 31 Luật BHXH 2024).
 
 ## Ví dụ: lương 45 triệu, Vùng I
 
-| Khoản | Căn cứ | Tỷ lệ NLĐ | Số tiền |
+| Khoản người lao động đóng | Căn cứ | Tỷ lệ | Số tiền |
 | --- | --- | --- | --- |
-| BHXH + BHYT | 45.000.000 | 9,5% | 4.275.000 |
-| BHTN | 45.000.000 (dưới trần 114 triệu) | 1% | 450.000 |
-| **Tổng khấu trừ** | | **10,5%** | **4.725.000** |
+| BHXH và BHYT | 45.000.000 | 9,5% | 4.275.000 |
+| BHTN | 45.000.000 | 1% | 450.000 |
+| **Tổng khấu trừ** | 45.000.000 | **10,5%** | **4.725.000** |
 
-Chi phí doanh nghiệp gánh thêm: 21,5% × 45.000.000 = 9.675.000 đồng. Tổng chi phí lao động một tháng: 54.675.000 đồng, chưa kể kinh phí công đoàn 2%.
+| Doanh nghiệp đóng | Tỷ lệ | Số tiền | Tổng chi phí một tháng |
+| --- | --- | --- | --- |
+| Tháng 01/2027 | 21,5% | 9.675.000 | 54.675.000 |
+| Từ 01/02/2027 | 21,3% | 9.585.000 | 54.585.000 |
 
-Nếu cùng người lao động này có thu nhập 80 triệu, phần vượt 50,6 triệu **không phải đóng BHXH** nhưng **vẫn đóng BHTN** (vì trần BHTN Vùng I là 114 triệu). File tính lương cần hai biến căn cứ riêng, không dùng một con số chung.
+Số trên chưa gồm kinh phí công đoàn.
 
-## Ba thời điểm phải điều chỉnh trong năm
+Nếu người này có lương 80 triệu, phần vượt 50,6 triệu **không phải đóng BHXH, BHYT** nhưng **vẫn đóng BHTN**, vì trần BHTN Vùng I là 114 triệu. File tính lương cần hai ô căn cứ riêng.
 
-1. Tháng 01 khi nghị định lương tối thiểu vùng có hiệu lực.
-2. Khi doanh nghiệp tăng lương, phụ cấp thường xuyên (chậm nhất 10 ngày kể từ ngày quyết định).
-3. Khi mức tham chiếu thay đổi theo quyết định của Chính phủ.
+## Ba thời điểm cần điều chỉnh
 
-## Danh sách hồ sơ điện tử cần gửi
+1. Khi lương tối thiểu vùng thay đổi: kiểm tra mức lương trong hợp đồng và trần BHTN.
+2. Khi doanh nghiệp tăng lương hoặc phụ cấp trả thường xuyên: nộp hồ sơ điều chỉnh ngay trong tháng thay đổi.
+3. Khi mức tham chiếu hoặc tỷ lệ đóng thay đổi: cập nhật công thức, gần nhất là mốc 01/02/2027.
 
-- Tờ khai đơn vị tham gia, điều chỉnh BHXH, BHYT (Mẫu D02-LT)
-- Danh sách lao động điều chỉnh tiền lương (Mẫu D07-LT)
-- Quyết định tăng lương hoặc phụ lục hợp đồng lao động đính kèm
+## Hồ sơ cần gửi
 
-> Doanh nghiệp chậm đóng từ 30 ngày trở lên bị tính lãi 0,03%/ngày và có thể bị niêm yết danh sách chậm đóng trên cổng thông tin BHXH Việt Nam. Năm 2026, riêng các khách hàng dùng dịch vụ của chúng tôi được nhắc hạn nộp hồ sơ trước 5 ngày làm việc — giúp giảm gần như tuyệt đối tình trạng chậm chốt sổ.`,
+- **Mẫu D02-LT:** danh sách người lao động tham gia, điều chỉnh đóng BHXH, BHYT, BHTN.
+- **Mẫu TK3-TS:** tờ khai của đơn vị, dùng khi đăng ký hoặc thay đổi thông tin đơn vị.
+- Quyết định tăng lương hoặc phụ lục hợp đồng: lưu tại đơn vị để đối chiếu.
+
+Các mẫu ban hành kèm [Quyết định 366/QĐ-BHXH](/van-ban-luat#qd-366-bhxh).
+
+## Đóng chậm thì sao?
+
+Hạn đóng chậm nhất là ngày cuối cùng của tháng tiếp theo ngay sau tháng đóng (khoản 4 Điều 34 Luật BHXH 2024). Quá hạn này, doanh nghiệp phải nộp đủ số tiền chậm đóng và nộp thêm **0,03%/ngày** tính trên số tiền và số ngày chậm đóng (Điều 40). Không có khoảng "miễn" 30 ngày đầu.
+
+Nếu sau 60 ngày kể từ hạn đóng mà vẫn chưa đóng đủ và đã được đôn đốc, hành vi có thể bị xác định là trốn đóng (Điều 39 và [Nghị định 274/2025/NĐ-CP](/van-ban-luat#nd-274-2025)).
+
+> Ví dụ: chậm đóng 100 triệu đồng trong 20 ngày thì phải nộp thêm 100.000.000 × 0,03% × 20 = 600.000 đồng.
+
+## Căn cứ pháp lý
+
+- [Luật Bảo hiểm xã hội (41/2024/QH15)](/van-ban-luat#luat-bhxh-2024): Điều 31, Điều 33, Điều 34, Điều 38, Điều 39, Điều 40 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/41-2024-qh15.pdf)
+- [Nghị định 158/2025/NĐ-CP](/van-ban-luat#nd-158-2025): Điều 5, Điều 7 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/158-ndcp.signed.pdf)
+- [Nghị định 161/2026/NĐ-CP](/van-ban-luat#nd-161-2026): khoản 2 Điều 3 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/161-ndcp.signed.pdf)
+- [Nghị định 424/2026/NĐ-CP](/van-ban-luat#nd-424-2026): Điều 3 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf)
+- [Nghị định 188/2025/NĐ-CP](/van-ban-luat#nd-188-2025): Điều 4, Điều 6 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/188-ndcp.signed.pdf)
+- [Luật Việc làm (74/2025/QH15)](/van-ban-luat#luat-viec-lam-2025): Điều 33, Điều 34 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/74qh15.signed.pdf)
+- [Nghị định 274/2025/NĐ-CP](/van-ban-luat#nd-274-2025): chậm đóng, trốn đóng – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/10/274-nd.signed.pdf)
+- [Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026): Điều 3 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/399_2026_nd-cp_02112026_6-signed.signed.pdf)
+- [Quyết định 366/QĐ-BHXH](/van-ban-luat#qd-366-bhxh): mẫu D02-LT, TK3-TS – [tải PDF](https://thainguyen.baohiemxahoi.gov.vn:4545/File_Server_BHXH/documents/BHXHVN_366-QD-BHXH_2942026.pdf)`,
   },
   {
     slug: "luat-viec-lam-2025-tro-cap-that-nghiep",
-    title: "Luật Việc làm 2025: 5 điểm mới về trợ cấp thất nghiệp người lao động nên đọc trước khi nghỉ việc",
-    dek: "Mức hưởng vẫn 60% nhưng căn cứ, thời gian đóng và trách nhiệm thông báo tìm kiếm việc làm đã đổi.",
+    title: "Luật Việc làm 2025: 5 điểm về trợ cấp thất nghiệp người lao động nên đọc trước khi nghỉ việc",
+    dek: "Mức hưởng, thời gian hưởng, hạn nộp hồ sơ và nghĩa vụ thông báo tìm việc hằng tháng.",
     excerpt:
-      "Luật Việc làm 2025 hiệu lực từ 01/01/2026, sửa nhiều quy định về bảo hiểm thất nghiệp: cách tính 6 tháng đóng gần nhất, mức trần 5 lần lương tối thiểu vùng, mở rộng nhóm được hỗ trợ học nghề.",
+      "Luật Việc làm 2025 có hiệu lực từ 01/01/2026. Bài viết tóm tắt điều kiện, mức hưởng, thời gian hưởng trợ cấp thất nghiệp, mốc 3 ngày làm việc để thông báo tìm việc và việc doanh nghiệp phải làm khi lao động nghỉ.",
     coverUrl: px(5439153, 1200, 760),
     coverCredit: "Tima Miroshnichenko / Pexels",
     category: "luat-lao-dong",
@@ -237,98 +310,186 @@ Nếu cùng người lao động này có thu nhập 80 triệu, phần vượt 
     authorNote: "11 năm xử lý hồ sơ thanh tra, hoà giải và tranh chấp lao động cho doanh nghiệp tại TP.HCM.",
     tags: ["Luật Việc làm 2025", "trợ cấp thất nghiệp", "BHTN"],
     publishedAt: "2026-12-20T07:30:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 6,
-    content: `Bảo hiểm thất nghiệp là chế độ mà cả người lao động lẫn phòng nhân sự đều hiểu chậm, và thường chỉ tra cứu khi đã nghỉ việc. Luật Việc làm 2025, hiệu lực từ ngày 01/01/2026, đưa ra năm điều chỉnh đáng chú ý.
+    content: `Nhiều người chỉ tra cứu bảo hiểm thất nghiệp khi đã nghỉ việc, lúc đó có thể lỡ hạn. [Luật Việc làm 2025](/van-ban-luat#luat-viec-lam-2025) (Luật số 74/2025/QH15) có hiệu lực từ 01/01/2026. Dưới đây là năm điểm nên nắm trước.
 
-## 1. Căn cứ tính lại rõ ràng hơn
+## 1. Điều kiện hưởng
 
-Mức hưởng hằng tháng bằng **60% bình quân tiền lương tháng đóng BHTN của 6 tháng gần nhất** trước khi chấm dứt hợp đồng. Điểm mới là cách tính tháng đóng: tháng đóng không liên tục được cộng dồn, tháng lẻ được tính bằng tổng tháng chia 12 làm căn cứ thời gian hưởng.
+Theo Điều 38, người lao động cần có đủ các điều kiện chính sau:
 
-## 2. Trần hưởng tăng theo lương tối thiểu vùng
+- Chấm dứt hợp đồng đúng pháp luật. Người đơn phương nghỉ việc trái luật hoặc nghỉ khi đủ điều kiện hưởng lương hưu thì không được hưởng.
+- Đã đóng BHTN từ đủ 12 tháng trong 24 tháng trước khi nghỉ. Với hợp đồng từ 1 tháng đến dưới 12 tháng, tính trong 36 tháng trước khi nghỉ.
+- Nộp đủ hồ sơ **trong 3 tháng** kể từ ngày chấm dứt hợp đồng.
+- Trong 10 ngày làm việc từ ngày nộp đủ hồ sơ, chưa có việc làm thuộc diện đóng BHXH bắt buộc và không thuộc các trường hợp loại trừ khác.
 
-Mức hưởng tối đa bằng 5 lần mức lương tối thiểu tháng theo vùng áp dụng tại tháng cuối cùng đóng BHTN. Từ 01/01/2027, trần tương ứng: Vùng I 28,5 triệu; Vùng II 25,4 triệu; Vùng III 22,25 triệu; Vùng IV 20,2 triệu.
+## 2. Mức hưởng và mức trần
 
-## 3. Thời gian hưởng theo tháng đóng
+Mức hưởng hằng tháng bằng **60% bình quân tiền lương đóng BHTN của 6 tháng gần nhất** trước khi nghỉ, tối đa 5 lần lương tối thiểu tháng theo vùng tại tháng cuối cùng đóng BHTN (khoản 1 Điều 39).
 
-Thời gian đóng từ đủ 12 tháng đến dưới 36 tháng: hưởng 3 tháng. Cứ thêm 12 tháng đóng thì cộng thêm 1 tháng, tối đa 12 tháng. Người lao động nên kiểm tra sổ xác nhận thời gian đóng trước khi quyết định nghỉ việc, bởi giai đoạn thử việc, nghỉ không lương dài ngày thường bị tính sót.
+| Vùng | Trần trợ cấp mỗi tháng từ 01/01/2027 |
+| --- | --- |
+| Vùng I | 28.500.000 đ |
+| Vùng II | 25.400.000 đ |
+| Vùng III | 22.250.000 đ |
+| Vùng IV | 20.200.000 đ |
 
-## 4. Mở rộng nhóm hỗ trợ học nghề và tư vấn
+Mức trần tính theo lương tối thiểu tại [Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026).
 
-Mức hỗ trợ học nghề được nâng theo mặt bằng chi phí đào tạo, đồng thời cho phép hỗ trợ trực tuyến, giúp lao động ở khu công nghiệp tiếp cận khoá học mà không phải nghỉ ca.
+## 3. Thời gian hưởng theo số tháng đóng
 
-## 5. Nghĩa vụ thông báo tìm kiếm việc làm
+Đóng đủ 12 tháng đến đủ 36 tháng được hưởng 3 tháng. Sau đó, cứ đóng đủ thêm 12 tháng thì hưởng thêm 1 tháng, tối đa 12 tháng (khoản 2 Điều 39).
 
-Người đang hưởng phải thông báo hằng tháng về việc tìm kiếm việc làm theo hình thức đã đăng ký, trong 15 ngày của tháng giữa chu kỳ hưởng. Không thông báo đúng hạn là nguyên nhân phổ biến nhất dẫn tới bị tạm dừng, và nhiều trường hợp bị thu hồi cả tháng đã nhận.
+| Số tháng đã đóng | Số tháng được hưởng |
+| --- | --- |
+| 12 – 36 | 3 |
+| 48 | 4 |
+| 60 | 5 |
+| 96 | 8 |
+| 144 trở lên | 12 |
 
-## Doanh nghiệp nên làm gì khi lao động nghỉ việc
+Thời điểm bắt đầu hưởng là ngày làm việc thứ 11 kể từ ngày nộp đủ hồ sơ (khoản 3 Điều 39). Tháng lẻ chưa được tính hưởng có thể được bảo lưu theo [Nghị định 374/2025/NĐ-CP](/van-ban-luat#nd-374-2025).
 
-- Chốt sổ và **trả sổ bảo hiểm trong 14 ngày làm việc** kể từ ngày chấm dứt hợp đồng (20 ngày với trường hợp đặc biệt).
-- Gửi quyết định chấm dứt đúng mẫu, nêu rõ căn cứ pháp lý để người lao động làm hồ sơ hưởng BHTN.
-- Cấp bản quá trình đóng BHXH, BHYT, BHTN dưới dạng bản điện tử có ký số.
-- Kiểm tra nghĩa vụ trợ cấp thôi việc cho giai đoạn trước 01/01/2009 — phần này doanh nghiệp trả, không do quỹ BHTN chi.
+## 4. Hỗ trợ đào tạo, nâng cao kỹ năng nghề
 
-> Kinh nghiệm xử lý hồ sơ: khoảng 1/3 số ca bị từ chối hưởng trợ cấp thất nghiệp đến từ việc đơn vị sử dụng lao động làm thủ tục giảm muộn hơn thời điểm người lao động nghỉ việc. Nhân sự cần đồng bộ ngày nghỉ trong quyết định, ngày giảm BHXH và ngày chốt sổ.`,
+Người đang hưởng trợ cấp thất nghiệp được hỗ trợ học phí và **tiền ăn trong thời gian học**, tổng thời gian không quá 6 tháng. Người không hưởng trợ cấp vẫn có thể được hỗ trợ nếu đã đóng BHTN từ đủ 9 tháng trong 36 tháng trước khi nghỉ và đáp ứng các điều kiện khác (Điều 37).
+
+## 5. Thông báo tìm việc hằng tháng
+
+Người đang hưởng phải thông báo về việc tìm việc mỗi tháng, trực tiếp hoặc qua Cổng Dịch vụ công Quốc gia. Từ tháng thứ hai, hạn thông báo là **3 ngày làm việc kể từ ngày đầu tiên của tháng hưởng** (Điều 21 Nghị định 374/2025/NĐ-CP). Ngày cụ thể ghi trong phụ lục của quyết định hưởng.
+
+Không thông báo thì bị tạm dừng hưởng, và thời gian tạm dừng không được bảo lưu. Không thông báo 3 tháng liên tục thì bị chấm dứt hưởng (Điều 41 Luật Việc làm 2025).
+
+## Doanh nghiệp cần làm gì khi lao động nghỉ việc
+
+- **Thanh toán trong 14 ngày làm việc** kể từ ngày chấm dứt hợp đồng; một số trường hợp như thay đổi cơ cấu, chia tách, thiên tai được kéo dài nhưng không quá **30 ngày** ([Điều 48 Bộ luật Lao động](/van-ban-luat#bo-luat-lao-dong-2019)).
+- **Xác nhận thời gian đóng BHXH, BHTN** và trả lại bản chính giấy tờ đã giữ (khoản 3 Điều 48).
+- **Đóng đủ BHTN** cho người nghỉ. Nếu không đóng đủ, doanh nghiệp phải trả khoản tiền tương ứng với chế độ người lao động được hưởng (khoản 7 Điều 33 Luật Việc làm 2025).
+- **Thông báo chấm dứt hợp đồng bằng văn bản**, ghi đúng căn cứ, vì người lao động cần giấy này để nộp hồ sơ.
+- **Kiểm tra trợ cấp thôi việc** cho thời gian làm việc chưa tham gia BHTN, ví dụ giai đoạn trước 01/01/2009. Khoản này do doanh nghiệp trả (Điều 46 Bộ luật Lao động).
+
+> Hãy để ngày nghỉ trên quyết định, ngày báo giảm BHXH và ngày xác nhận thời gian đóng khớp nhau. Lệch ngày là lý do khiến hồ sơ phải làm lại.
+
+## Căn cứ pháp lý
+
+- [Luật Việc làm (74/2025/QH15)](/van-ban-luat#luat-viec-lam-2025): Điều 33, Điều 37, Điều 38, Điều 39, Điều 40, Điều 41 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/74qh15.signed.pdf)
+- [Nghị định 374/2025/NĐ-CP](/van-ban-luat#nd-374-2025): Điều 21 và quy định về bảo lưu thời gian đóng – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/374-1.signed.pdf)
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 45, Điều 46, Điều 48 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)
+- [Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026): Điều 3 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/399_2026_nd-cp_02112026_6-signed.signed.pdf)`,
   },
   {
     slug: "don-phuong-cham-dut-hop-dong-quy-trinh-5-buoc",
     title: "Đơn phương chấm dứt hợp đồng: quy trình 5 bước để không bị tòa tuyên trái luật",
-    dek: "94% số vụ doanh nghiệp thua kiện không vì lý do sai, mà vì trình tự thiếu một biên bản.",
+    dek: "Đúng lý do thôi chưa đủ. Sai thời hạn báo trước hoặc thiếu căn cứ đánh giá cũng khiến quyết định trái luật.",
     excerpt:
-      "Hướng dẫn trình tự đơn phương chấm dứt hợp đồng lao động đúng Điều 36 Bộ luật Lao động 2019: thời hạn báo trước, thành phần tham gia, mẫu biên bản và cách tính bồi thường khi bị tuyên trái luật.",
+      "Trình tự đơn phương chấm dứt hợp đồng lao động theo Điều 36 Bộ luật Lao động 2019: các lý do được phép, thời hạn báo trước theo từng loại hợp đồng, hồ sơ cần có và khoản phải trả khi chấm dứt trái luật.",
     coverUrl: px(36733320, 1200, 760),
     coverCredit: "Vitaly Gariev / Pexels",
     category: "luat-lao-dong",
     author: "Chị HR",
     authorRole: "Cố vấn pháp chế lao động",
     authorNote: "11 năm xử lý hồ sơ thanh tra, hoà giải và tranh chấp lao động cho doanh nghiệp tại TP.HCM.",
-    tags: ["sa thải", "kỷ luật lao động", "tranh chấp"],
+    tags: ["chấm dứt hợp đồng", "Bộ luật Lao động", "tranh chấp"],
     publishedAt: "2026-11-19T08:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 7,
-    content: `Điều 36 Bộ luật Lao động 2019 cho phép người sử dụng lao động đơn phương chấm dứt hợp đồng trong một số trường hợp, nhưng đi kèm hai điều kiện ngặt nghèo: **lý do phải thuộc diện luật cho phép** và **trình tự báo trước phải chính xác từng ngày**.
+    content: `[Điều 36 Bộ luật Lao động 2019](/van-ban-luat#bo-luat-lao-dong-2019) cho phép người sử dụng lao động đơn phương chấm dứt hợp đồng trong một số trường hợp. Hai điều kiện phải cùng đạt: **lý do nằm trong danh sách của luật** và **báo trước đúng thời hạn**.
 
-## Năm bước bắt buộc
+Bài này chỉ nói về đơn phương chấm dứt. Sa thải là hình thức kỷ luật, có căn cứ và trình tự riêng tại Điều 122 đến Điều 125.
 
-**Bước 1 — Xác định căn cứ.** Phổ biến nhất là: người lao động thường xuyên không hoàn thành công việc theo tiêu chí đánh giá đã công khai; nghỉ 5 ngày liên tục không lý do (12 ngày, 30 ngày với các mốc khác nhau); không đủ sức khỏe liên tục từ 12 tháng trở lên; bất khả kháng kinh tế.
+## Năm bước thực hiện
 
-**Bước 2 — Thu thập bằng chứng.** Bảng chấm công, email nhắc việc, biên bản giao chỉ tiêu, kết quả đánh giá có chữ ký người lao động. Tiêu chí "không hoàn thành công việc" chỉ có giá trị khi đã được nêu trong nội quy hoặc thỏa ước, và đã công bố.
+**Bước 1 — Xác định lý do.** Các lý do thường gặp tại khoản 1 Điều 36:
 
-**Bước 3 — Báo trước đúng hạn.** 45 ngày với hợp đồng xác định thời hạn 12–36 tháng; 30 ngày với hợp đồng dưới 12 tháng; 3 ngày làm việc với công việc đặc biệt. Sai mốc báo trước là lý do bị tuyên trái luật nhiều nhất.
+- Thường xuyên không hoàn thành công việc theo tiêu chí trong **quy chế đánh giá** của doanh nghiệp (điểm a).
+- Ốm đau, tai nạn đã điều trị liên tục mà chưa hồi phục: 12 tháng với hợp đồng không xác định thời hạn; 6 tháng với hợp đồng từ 12 đến 36 tháng; quá nửa thời hạn với hợp đồng dưới 12 tháng (điểm b).
+- Thiên tai, dịch bệnh, địch họa, di dời hoặc thu hẹp sản xuất theo yêu cầu của cơ quan nhà nước, đã tìm mọi cách khắc phục mà vẫn phải giảm chỗ làm (điểm c).
+- **Tự ý bỏ việc từ 5 ngày làm việc liên tục** trở lên không có lý do chính đáng (điểm e).
+- Cung cấp thông tin không trung thực khi ký hợp đồng, làm ảnh hưởng đến việc tuyển dụng (điểm g).
 
-**Bước 4 — Lấy ý kiến tổ chức đại diện người lao động.** Với trường hợp chấm dứt vì lý do kinh tế hoặc kỷ luật, sự tham gia của công đoàn cơ sở là điều kiện thủ tục. Thiếu biên bản lấy ý kiến, quyết định dễ bị hủy.
+Cho thôi việc do thay đổi cơ cấu hoặc lý do kinh tế đi theo Điều 42, không theo Điều 36.
 
-**Bước 5 — Ban hành quyết định và thanh toán.** Quyết định phải gửi trực tiếp cho người lao động trong thời hạn luật định, kèm chốt sổ bảo hiểm, thanh toán trợ cấp thôi việc (nếu có) và tiền lương những ngày chưa nghỉ phép.
+**Bước 2 — Chuẩn bị bằng chứng.** Với lý do không hoàn thành công việc, phải có quy chế đánh giá mức độ hoàn thành do doanh nghiệp ban hành sau khi tham khảo ý kiến tổ chức đại diện người lao động (nếu có). Kèm theo là chỉ tiêu đã giao, kết quả từng kỳ, biên bản nhắc nhở.
 
-## Nếu bị tuyên trái luật, doanh nghiệp trả những gì?
+**Bước 3 — Báo trước đúng hạn** (khoản 2 Điều 36):
 
-- Nhận người lao động trở lại làm việc theo hợp đồng đã giao kết.
-- Tiền lương, BHXH, BHYT, BHTN cho những ngày không được làm việc, cộng thêm ít nhất **2 tháng tiền lương** để bồi thường.
-- Trường hợp người lao động không muốn trở lại: thêm trợ cấp thôi việc.
-- Trường hợp doanh nghiệp không muốn nhận và người lao động đồng ý: bồi thường thêm theo mức hai bên thỏa thuận.
+| Loại hợp đồng hoặc trường hợp | Thời hạn báo trước tối thiểu |
+| --- | --- |
+| Không xác định thời hạn | 45 ngày |
+| Xác định thời hạn từ 12 đến 36 tháng | 30 ngày |
+| Dưới 12 tháng, hoặc chấm dứt do ốm đau kéo dài | 3 ngày làm việc |
+| Tự ý bỏ việc từ 5 ngày làm việc liên tục; không có mặt sau khi hết tạm hoãn hợp đồng | Không phải báo trước |
+
+Một số ngành, nghề đặc thù có thời hạn riêng theo quy định của Chính phủ.
+
+**Bước 4 — Kiểm tra trường hợp bị cấm.** Theo Điều 37, không được đơn phương chấm dứt khi người lao động:
+
+- đang ốm đau, tai nạn, điều trị theo chỉ định của cơ sở khám chữa bệnh (trừ trường hợp ốm kéo dài nêu ở Bước 1);
+- đang nghỉ hằng năm, nghỉ việc riêng hoặc nghỉ khác được doanh nghiệp đồng ý;
+- đang mang thai, nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi.
+
+**Bước 5 — Thông báo bằng văn bản và thanh toán.** Gửi thông báo chấm dứt hợp đồng (Điều 45). Trong 14 ngày làm việc, thanh toán tiền lương, tiền ngày phép chưa nghỉ, trợ cấp thôi việc nếu thuộc diện hưởng; đồng thời xác nhận thời gian đóng BHXH và trả giấy tờ (Điều 48). Người tự ý bỏ việc từ 5 ngày làm việc liên tục không được trợ cấp thôi việc (Điều 46).
+
+## Có phải lấy ý kiến công đoàn không?
+
+Điều 36 không yêu cầu lấy ý kiến công đoàn cho từng quyết định đơn phương chấm dứt. Việc tham khảo ý kiến là bắt buộc ở các khâu khác:
+
+- khi ban hành quy chế đánh giá mức độ hoàn thành công việc (điểm a khoản 1 Điều 36);
+- khi cho thôi việc vì thay đổi cơ cấu hoặc lý do kinh tế: phải trao đổi với tổ chức đại diện người lao động và báo trước 30 ngày cho UBND cấp tỉnh và người lao động (khoản 6 Điều 42);
+- khi xử lý kỷ luật, tổ chức đại diện người lao động phải được mời tham gia họp (Điều 122).
+
+## Nếu bị tuyên trái luật, doanh nghiệp phải trả gì?
+
+Theo Điều 41:
+
+- Nhận người lao động trở lại làm việc; trả tiền lương, đóng BHXH, BHYT, BHTN cho những ngày không được làm việc, cộng ít nhất **2 tháng tiền lương**.
+- Người lao động không muốn quay lại: trả thêm trợ cấp thôi việc.
+- Doanh nghiệp không muốn nhận lại và người lao động đồng ý: trả thêm trợ cấp thôi việc và một khoản bồi thường do hai bên thoả thuận, **ít nhất bằng 2 tháng tiền lương**.
+- Vi phạm thời hạn báo trước: trả thêm tiền lương cho những ngày không báo trước.
 
 ## Ba chi tiết thường bị bỏ sót
 
-- **Không sa thải lao động đang trong thời gian được bảo vệ**: nghỉ ốm, nghỉ thai sản, nuôi con dưới 12 tháng, đang điều tra tai nạn lao động, hoặc đang bị tạm giữ.
-- **Kỷ luật trùng hành vi.** Không được vừa trừ thưởng vừa sa thải cho cùng một vi phạm nếu nội quy không quy định rõ hai chế tài độc lập.
-- **Không lưu bằng chứng giao nhận quyết định.** Nên có biên bản gửi qua email có xin thông báo đọc hoặc gửi phát có theo dõi.
+- **Phạt tiền, cắt lương thay kỷ luật** bị cấm (khoản 2 Điều 127). Mỗi hành vi vi phạm cũng chỉ áp dụng một hình thức kỷ luật (khoản 2 Điều 122).
+- **Nhầm hai mốc nghỉ việc.** 5 ngày làm việc *liên tục* là căn cứ đơn phương chấm dứt (Điều 36). 5 ngày *cộng dồn* trong 30 ngày hoặc 20 ngày cộng dồn trong 365 ngày là căn cứ sa thải (khoản 4 Điều 125).
+- **Không lưu bằng chứng giao nhận.** Nên có biên bản giao, email có xác nhận hoặc gửi phát bảo đảm.
 
-> Trong danh mục 92 điểm kiểm toán tuân thủ của chúng tôi, nhóm hồ sơ chấm dứt hợp đồng chiếm tới 18 điểm và cũng là nhóm doanh nghiệp nhỏ mất điểm nhiều nhất. Rà soát lại ba mẫu biên bản gần nhất của bạn là việc nên làm trong tuần này.`,
+> Mỗi vụ việc có tình tiết riêng. Trước khi ra quyết định với trường hợp có nguy cơ tranh chấp, nên nhờ người có chuyên môn xem lại hồ sơ.
+
+## Căn cứ pháp lý
+
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 36, Điều 37, Điều 41, Điều 42, Điều 45, Điều 46, Điều 48, Điều 122, Điều 125, Điều 127 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)
+- [Nghị định 145/2020/NĐ-CP](/van-ban-luat#nd-145-2020): Điều 8, Điều 70 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/145.signed.pdf)`,
   },
   {
     slug: "onboarding-30-60-90",
-    title: "Onboarding 30–60–90 ngày: kế hoạch mẫu giảm 40% nghỉ việc sớm",
-    dek: "Ứng viên nghỉ trong 90 ngày đầu thường không phải vì lương, mà vì tuần đầu tiên quá mơ hồ.",
+    title: "Onboarding 30–60–90 ngày: kế hoạch mẫu cho nhân viên mới",
+    dek: "Tuần đầu mơ hồ khiến người mới nản. Kế hoạch theo mốc giúp hai bên biết rõ phải làm gì và khi nào.",
     excerpt:
-      "Mẫu kế hoạch chào đón nhân viên mới theo mốc 30-60-90 ngày: danh sách việc của từng bên, chỉ tiêu từng giai đoạn, biểu mẫu phản hồi và cách đo hiệu quả onboarding.",
+      "Mẫu kế hoạch chào đón nhân viên mới theo mốc 30-60-90 ngày: việc của từng bên, cách khớp với thời gian thử việc theo luật, biểu mẫu phản hồi và cách đo hiệu quả onboarding.",
     coverUrl: px(5989931, 1200, 760),
     coverCredit: "cottonbro studio / Pexels",
     category: "tuyen-dung",
     author: "Chị HR",
-    authorRole: "Chuyên gia Tuyển dụng & Onboarding",
-    authorNote: "Đã đóng hơn 1.900 vị trí; thiết kế chương trình onboarding và rubric phỏng vấn cho 40 doanh nghiệp.",
+    authorRole: "Người phụ trách bản tin Đào tạo & Onboarding",
+    authorNote: "Biên soạn quy trình tiếp nhận nhân viên mới và biểu mẫu đánh giá cho phòng nhân sự.",
     tags: ["onboarding", "giữ chân nhân tài", "thử việc"],
     publishedAt: "2026-11-26T07:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 6,
-    content: `Trong dữ liệu tuyển dụng của chúng tôi, **62% trường hợp nghỉ việc trong 6 tháng đầu** không nhắc đến lương khi phỏng vấn nghỉ việc. Họ nói: không ai hướng dẫn, không rõ tiêu chí qua thử việc, sếp bận, và đồng nghiệp thì đã quen cách làm cũ.
+    content: `Người mới nghỉ sớm không phải lúc nào cũng vì lương. Những lý do dễ gặp là không ai hướng dẫn, không rõ tiêu chí qua thử việc, hoặc quản lý quá bận. Kế hoạch 30–60–90 ngày giúp xử lý các điểm đó bằng việc cụ thể, có người chịu trách nhiệm và có mốc kiểm tra.
+
+## Khớp kế hoạch với thời gian thử việc
+
+30–60–90 ngày là mốc **hội nhập**, không phải thời gian thử việc. Theo [Điều 25 Bộ luật Lao động](/van-ban-luat#bo-luat-lao-dong-2019), thời gian thử việc tối đa là:
+
+| Công việc | Thử việc tối đa |
+| --- | --- |
+| Người quản lý doanh nghiệp | 180 ngày |
+| Cần trình độ từ cao đẳng trở lên | 60 ngày |
+| Cần trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ | 30 ngày |
+| Công việc khác | 6 ngày làm việc |
+
+Mỗi công việc chỉ được thử việc **một lần**. Khi kết thúc thử việc, doanh nghiệp phải thông báo kết quả (Điều 27), không được gia hạn thử việc quá mức trên.
 
 ## Tuần 0: trước ngày nhận việc
 
@@ -353,22 +514,36 @@ Một buổi với tổng giám đốc hoặc giám đốc (15 phút, về đị
 - Nhận phản hồi từ 2 đồng nghiệp liên quan (peer feedback 3 câu hỏi).
 - Trưởng bộ phận ghi nhận tiến bộ bằng văn bản, chỉ rõ khoảng cách còn lại.
 
-## Mốc 90 ngày: quyết định tiếp nhận
+## Khi hết thử việc: thông báo kết quả
 
-- Bảng đối chiếu mục tiêu thử việc và kết quả thực tế.
-- Họp quyết định: tiếp nhận / gia hạn / kết thúc, kèm lý do bằng số liệu.
-- Nếu tiếp nhận: chốt mục tiêu quý tiếp theo và lộ trình phát triển 6 tháng.
+- Đối chiếu mục tiêu thử việc và kết quả thực tế trước ngày kết thúc thử việc.
+- Họp quyết định **đạt hoặc không đạt**, kèm lý do bằng số liệu, và thông báo cho người lao động.
+- Đạt thì thực hiện tiếp hợp đồng đã ký, hoặc ký hợp đồng lao động nếu trước đó ký hợp đồng thử việc riêng. Không đạt thì chấm dứt.
+
+Với vị trí thử việc 60 ngày, việc này rơi vào mốc 60 ngày. Với vị trí thử việc 30 ngày, phải làm ngay ở mốc 30 ngày.
+
+## Mốc 90 ngày: nhìn lại sau khi tiếp nhận
+
+- Họp 1-1 về ba tháng đầu: việc đã làm tốt, việc cần hỗ trợ thêm.
+- Chốt mục tiêu quý tiếp theo và lộ trình phát triển 6 tháng.
+- Khảo sát lại trải nghiệm onboarding để sửa quy trình cho người sau.
 
 ## Đo lường onboarding bằng 4 chỉ số
 
-| Chỉ số | Cách lấy | Ngưỡng tốt |
+| Chỉ số | Cách lấy | Mục tiêu gợi ý |
 | --- | --- | --- |
 | Tỷ lệ qua thử việc | Hồ sơ nhân sự | > 90% |
 | Điểm rõ ràng vai trò tuần 2 | Khảo sát 5 câu | > 4,2/5 |
 | Nghỉ việc trong 6 tháng | Báo cáo biến động | < 8% |
 | Thời gian đạt năng suất kỳ vọng | Đánh giá 90 ngày | < 120 ngày |
 
-> Mẫu kế hoạch onboarding 30–60–90 (file Word + Excel theo dõi + biểu mẫu khảo sát) có trong thư viện tài nguyên của chúng tôi, miễn phí cho doanh nghiệp đăng ký nhận bản tin.`,
+Các mục tiêu trên là mức tham khảo để bắt đầu. Hãy đo số liệu của công ty bạn trong hai quý rồi đặt lại cho phù hợp.
+
+> Bảng theo dõi onboarding 30–60–90 (mở được bằng Excel) có trong [thư viện mẫu biểu](/tai-nguyen), tải miễn phí.
+
+## Căn cứ pháp lý
+
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 24, Điều 25, Điều 27 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)`,
   },
   {
     slug: "phong-van-hanh-vi-bo-12-cau",
@@ -380,10 +555,11 @@ Một buổi với tổng giám đốc hoặc giám đốc (15 phút, về đị
     coverCredit: "Vitaly Gariev / Pexels",
     category: "tuyen-dung",
     author: "Chị HR",
-    authorRole: "Chuyên gia Tuyển dụng & Onboarding",
-    authorNote: "Đã đóng hơn 1.900 vị trí; thiết kế chương trình onboarding và rubric phỏng vấn cho 40 doanh nghiệp.",
+    authorRole: "Người phụ trách bản tin Đào tạo & Onboarding",
+    authorNote: "Biên soạn quy trình tiếp nhận nhân viên mới và biểu mẫu đánh giá cho phòng nhân sự.",
     tags: ["phỏng vấn", "STAR", "đánh giá năng lực"],
     publishedAt: "2026-12-03T08:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 5,
     content: `Ứng viên ngày nay chuẩn bị rất tốt. Họ thuộc công thức STAR và có thể kể một câu chuyện mạch lạc về "tình huống tôi đã cải thiện doanh số". Việc của người phỏng vấn là tìm lớp chi tiết mà một trải nghiệm thật luôn có, còn câu chuyện bịa thì không.
 
@@ -417,16 +593,35 @@ Một buổi với tổng giám đốc hoặc giám đốc (15 phút, về đị
 - Phản hồi nào bạn ban đầu không đồng ý, sau này thấy đúng?
 - Kỹ năng nào bạn tự học trong 6 tháng qua, học bằng cách nào?
 
+**Trung thực & giữ cam kết**
+- Kể một lần bạn phải báo tin xấu cho quản lý hoặc khách hàng. Bạn nói gì, vào lúc nào?
+- Một cam kết bạn đã không giữ được: bạn xử lý hậu quả ra sao?
+
 ## Bảng chấm điểm thống nhất
 
-Chấm mỗi câu theo 4 mức (1 – chưa có bằng chứng, 2 – tình huống giả định, 3 – có thật, còn thiếu chi tiết, 4 – có thật, đủ chi tiết, kết quả đo được). Điều kiện để vòng sau: tổng điểm nhóm năng lực cốt lõi ≥ 12 và không có câu nào điểm 1.
+| Điểm | Ý nghĩa |
+| --- | --- |
+| 1 | Chưa có bằng chứng |
+| 2 | Chỉ nêu tình huống giả định |
+| 3 | Chuyện có thật nhưng còn thiếu chi tiết |
+| 4 | Chuyện có thật, đủ chi tiết, kết quả đo được |
 
-> Thiên kiến lớn nhất trong phỏng vấn không phải ứng viên "nói hay", mà là hai người hỏi chấm cùng câu trả lời theo hai tiêu chí khác nhau. Hãy thống nhất rubric trước khi mở hồ sơ đầu tiên trong ngày.`,
+Mỗi nhóm năng lực có 2 câu nên tối đa **8 điểm**. Trước khi phỏng vấn, chọn 2–3 nhóm cốt lõi cho vị trí. Ứng viên vào vòng sau khi mỗi nhóm cốt lõi đạt **từ 6 điểm** và không có câu nào bị 1 điểm.
+
+## Lưu ý về thông tin của ứng viên
+
+Chỉ hỏi và thu thập thông tin phục vụ việc tuyển dụng, có sự đồng ý của ứng viên. Nếu không tuyển, phải xoá thông tin đã cung cấp, trừ khi hai bên có thoả thuận khác ([khoản 1 Điều 25 Luật Bảo vệ dữ liệu cá nhân](/van-ban-luat#luat-bao-ve-du-lieu-ca-nhan)).
+
+> Thiên kiến lớn nhất trong phỏng vấn không phải ứng viên "nói hay", mà là hai người hỏi chấm cùng câu trả lời theo hai tiêu chí khác nhau. Hãy thống nhất rubric trước khi mở hồ sơ đầu tiên trong ngày.
+
+## Căn cứ pháp lý
+
+- [Luật Bảo vệ dữ liệu cá nhân (91/2025/QH15)](/van-ban-luat#luat-bao-ve-du-lieu-ca-nhan): khoản 1 Điều 25 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91qh.signed.pdf)`,
   },
   {
     slug: "thang-luong-3p",
-    title: "Thang lương 3P cho doanh nghiệp Việt: công thức thiết kế và ví dụ số thật",
-    dek: "Trả theo vị trí, theo năng lực và theo hiệu suất — nhưng bắt đầu từ đâu khi quỹ lương đã vượt 40% doanh thu?",
+    title: "Thang lương 3P cho doanh nghiệp Việt: công thức thiết kế và ví dụ bằng số",
+    dek: "Trả theo vị trí, theo năng lực và theo hiệu suất, nhưng bắt đầu từ đâu khi quỹ lương đã căng?",
     excerpt:
       "Hướng dẫn xây dựng hệ thống lương 3P: đánh giá giá trị công việc, khảo sát thị trường, thiết kế dải lương, tỷ lệ cố định – biến phí theo khối và cách truyền thông để tránh sốc lương.",
     coverUrl: px(3861957, 1200, 760),
@@ -437,8 +632,9 @@ Chấm mỗi câu theo 4 mức (1 – chưa có bằng chứng, 2 – tình hu�
     authorNote: "Thiết kế 126 hệ thống thang lương – khung năng lực – KPI cho doanh nghiệp Việt và doanh nghiệp FDI.",
     tags: ["C&B", "thang lương", "quỹ lương"],
     publishedAt: "2026-11-05T08:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 8,
-    content: `3P là viết tắt của **Position** (trả theo giá trị công việc), **Person** (trả theo năng lực người giữ vị trí) và **Performance** (trả theo kết quả). Mô hình này không mới, nhưng thất bại ở doanh nghiệp Việt thường do làm ngược: bắt đầu từ con số lương mong muốn rồi cắt ghép cho khớp.
+    content: `3P là viết tắt của **Position** (trả theo giá trị công việc), **Person** (trả theo năng lực người giữ vị trí) và **Performance** (trả theo kết quả). Lỗi nên tránh nhất là làm ngược: bắt đầu từ con số lương mong muốn rồi cắt ghép cho khớp.
 
 ## Bước 1 — Đo giá trị công việc
 
@@ -451,7 +647,7 @@ Chấm điểm từng vị trí theo bốn nhóm yếu tố, thang 1000:
 | Nỗ lực | 15% | Thể lực, trí lực, áp lực thời gian |
 | Điều kiện làm việc | 15% | Môi trường, rủi ro, đi lại |
 
-Kết quả là một **bậc công việc** (job grade) cho từng chức danh, độc lập với tên gọi. Nhân viên kinh doanh bậc 3 có thể ngang chuyên viên phân tích bậc 4.
+Kết quả là một **bậc công việc** (job grade) cho từng chức danh, độc lập với tên gọi. Hai chức danh khác tên, ví dụ nhân viên kinh doanh và chuyên viên phân tích, có thể cùng một bậc nếu tổng điểm tương đương.
 
 ## Bước 2 — Neo giá thị trường
 
@@ -459,9 +655,27 @@ Chọn phân vị mục tiêu: 50P cho khối vận hành, 65–75P cho khối k
 
 ## Bước 3 — Thiết kế dải lương
 
-Công thức phổ biến: **min = 0,8 × midpoint; max = 1,25 × midpoint**; khoảng cách giữa hai bậc liền kề 12–18%; overlap 40–50%. Với doanh nghiệp dưới 100 người, nên giới hạn 8–10 bậc để dễ quản lý.
+Một công thức dễ dùng: **min = 0,8 × midpoint; max = 1,25 × midpoint**, trong đó midpoint là mức lương giữa dải. Ba con số độ rộng dải, khoảng cách giữa hai bậc và độ chồng lấn phụ thuộc nhau, không chọn tuỳ ý cả ba. Với độ rộng trên:
+
+- Muốn hai dải liền kề chồng lấn khoảng 40–50%, khoảng cách midpoint phải vào khoảng **28–33%**.
+- Nếu chỉ để khoảng cách 12–18%, hai dải chồng lấn tới khoảng 68–79%, lên bậc gần như không thấy khác biệt.
+
+Độ chồng lấn ở đây tính bằng phần trùng nhau chia cho độ rộng của dải thấp hơn.
+
+**Ví dụ minh hoạ**, midpoint bậc 1 là 10 triệu đồng, mỗi bậc cách nhau 30%:
+
+| Bậc | Min | Midpoint | Max | Chồng lấn với bậc kế trên |
+| --- | --- | --- | --- | --- |
+| 1 | 8,00 triệu | 10,00 triệu | 12,50 triệu | 47% |
+| 2 | 10,40 triệu | 13,00 triệu | 16,25 triệu | 47% |
+| 3 | 13,52 triệu | 16,90 triệu | 21,13 triệu | 47% |
+| 4 | 17,58 triệu | 21,97 triệu | 27,46 triệu | – |
+
+Kiểm tra lại mức min thấp nhất với lương tối thiểu vùng ([Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026)). Doanh nghiệp dưới 100 người nên giữ số bậc vừa phải để dễ quản lý.
 
 ## Bước 4 — Chia tỷ lệ cố định và biến phí
+
+Tỷ lệ gợi ý để bắt đầu thảo luận, cần chỉnh theo ngành và cách bán hàng của công ty:
 
 | Khối | Lương cứng | Thưởng hiệu suất | Hoa hồng |
 | --- | --- | --- | --- |
@@ -474,11 +688,22 @@ Công thức phổ biến: **min = 0,8 × midpoint; max = 1,25 × midpoint**; kh
 
 Đây là bước quyết định thành bại. Với người đang nhận lương **trên dải mới**: đóng băng tăng lương cho tới khi thị trường bắt kịp, hoặc chuyển phần vượt sang phụ cấp có thời hạn. Với người **dưới dải**: lên lịch điều chỉnh theo hai đợt, ưu tiên vị trí rủi ro nghỉ việc cao.
 
+Mức lương và phụ cấp đã ghi trong hợp đồng chỉ được đổi khi **hai bên thoả thuận** bằng phụ lục hoặc hợp đồng mới, báo trước ít nhất 3 ngày làm việc ([Điều 33 Bộ luật Lao động](/van-ban-luat#bo-luat-lao-dong-2019)). Doanh nghiệp không tự chuyển một phần lương sang phụ cấp được.
+
+## Bước 6 — Tham khảo ý kiến và công bố
+
+Trước khi áp dụng, doanh nghiệp phải tham khảo ý kiến tổ chức đại diện người lao động (nếu có) và **công bố công khai thang lương, bảng lương tại nơi làm việc** (Điều 93 Bộ luật Lao động). Không phải đăng ký với cơ quan nhà nước.
+
 ## Truyền thông như thế nào
 
-Không công bố lương từng người, nhưng công khai **nguyên tắc**: vì sao có dải, làm gì để lên bậc, chu kỳ xét lương khi nào, dữ liệu nào dùng để tham chiếu. Sau khi dự án hoàn tất, tỷ lệ nhân viên nói "hiểu cách mình được trả lương" tăng từ trung bình 34% lên 85%.
+Không công bố lương từng người, nhưng công khai **nguyên tắc**: vì sao có dải, làm gì để lên bậc, chu kỳ xét lương khi nào, dữ liệu nào dùng để tham chiếu. Có thể khảo sát một câu trước và sau dự án: "Bạn có hiểu cách mình được trả lương không?" để biết việc truyền thông có hiệu quả hay chưa.
 
-> Sai lầm tốn kém nhất: thiết kế thang lương theo tên chức danh trên hợp đồng cũ mà không rà soát nội dung công việc thực tế. Trước khi ngồi vào bảng tính, hãy dành hai tuần phỏng vấn mẫu 15 người — đó là khoản đầu tư rẻ nhất của cả dự án.`,
+> Sai lầm tốn kém nhất: thiết kế thang lương theo tên chức danh trên hợp đồng cũ mà không rà soát nội dung công việc thực tế. Trước khi ngồi vào bảng tính, hãy dành hai tuần phỏng vấn mẫu 15 người — đó là khoản đầu tư rẻ nhất của cả dự án.
+
+## Căn cứ pháp lý
+
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 33, Điều 90, Điều 93, Điều 104 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)
+- [Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026): Điều 3, Điều 4 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/399_2026_nd-cp_02112026_6-signed.signed.pdf)`,
   },
   {
     slug: "hris-hay-excel",
@@ -494,6 +719,7 @@ Không công bố lương từng người, nhưng công khai **nguyên tắc**: 
     authorNote: "Triển khai HRIS, hợp đồng điện tử và số hoá hơn 410.000 trang hồ sơ lao động.",
     tags: ["HRIS", "chuyển đổi số", "hồ sơ nhân sự"],
     publishedAt: "2026-11-12T08:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 6,
     content: `Câu hỏi "khi nào nên mua phần mềm nhân sự" thường được trả lời bằng quy mô. Thực tế, quy mô chỉ là triệu chứng. Chúng tôi dùng ba phép thử đơn giản hơn.
 
@@ -507,33 +733,49 @@ Không công bố lương từng người, nhưng công khai **nguyên tắc**: 
 
 ## Chi phí ẩn của Excel
 
-Hạng mục | Ước tính cho 60 nhân sự
+| Hạng mục | Cách tự đo trong công ty bạn |
 | --- | --- |
-| Thời gian nhập liệu trùng | 6–9 giờ/tuần |
-| Rủi ro sai công thức, truy thu | 10–40 triệu/năm |
-| Mất dữ liệu khi nghỉ việc | Khó định lượng |
-| Chậm báo cáo cho lãnh đạo | 2–3 ngày mỗi kỳ |
+| Nhập liệu trùng | Số giờ mỗi tuần dành cho việc chép cùng dữ liệu sang file khác |
+| Sai công thức, truy thu | Số tiền phải điều chỉnh lương, bảo hiểm, thuế trong 12 tháng qua |
+| Mất dữ liệu khi có người nghỉ | Số ngày để người mới dựng lại file và cách tính |
+| Chậm báo cáo cho lãnh đạo | Số ngày từ lúc hỏi đến lúc có số liệu |
 
-So với chi phí HRIS trung bình 1,2–2 triệu đồng/tháng cho dưới 100 người dùng, điểm hoà vốn thường tới trong quý đầu tiên.
+Cách so sánh đơn giản: lấy số giờ tiết kiệm mỗi tháng nhân với chi phí một giờ làm việc của phòng nhân sự, cộng khoản phải điều chỉnh do sai sót, rồi đặt cạnh báo giá phần mềm. Nếu phần tiết kiệm lớn hơn phí tháng, đã đến lúc chuyển.
 
 ## Lộ trình 30 ngày thực tế
 
-1. **Ngày 1–5:** chuẩn hoá danh mục — phòng ban, chức danh, loại hợp đồng, loại nghỉ phép, kiểu phụ cấp. Đây là bước 90% dự án thất bại vì làm tắt.
+1. **Ngày 1–5:** chuẩn hoá danh mục — phòng ban, chức danh, loại hợp đồng, loại nghỉ phép, kiểu phụ cấp. Đừng làm tắt bước này, vì mọi báo cáo sau đó đều dựa vào danh mục.
 2. **Ngày 6–15:** nhập dữ liệu nền và số hoá hồ sơ; đối chiếu chéo giữa bản cứng và bản số.
 3. **Ngày 16–25:** bật chấm công và nghỉ phép trước, payroll giữ nguyên kênh cũ. Người dùng làm quen với thao tác duyệt trên điện thoại.
 4. **Ngày 26–30:** chuyển payroll, chạy song song kỳ cuối cùng, xuất báo cáo quản trị.
 
 ## Chỉ mua những gì bạn sẽ dùng
 
-Có giá trị sớm: hồ sơ nhân viên, chấm công – nghỉ phép, hợp đồng & nhắc hạn, phiếu lương điện tử, báo cáo tuân thủ.
-Mua sau: tuyển dụng ATS, đánh giá hiệu suất, đào tạo e-learning, phúc lợi linh hoạt. Đừng trả tiền cho module mà phòng nhân sự của bạn còn chưa có quy trình để vận hành.
+- **Có giá trị sớm:** hồ sơ nhân viên, chấm công – nghỉ phép, hợp đồng & nhắc hạn, phiếu lương điện tử, báo cáo tuân thủ.
+- **Mua sau:** tuyển dụng ATS, đánh giá hiệu suất, đào tạo e-learning, phúc lợi linh hoạt.
 
-> Một lưu ý về pháp lý: khi dữ liệu nhân sự nằm trên hệ thống, doanh nghiệp trở thành bên kiểm soát dữ liệu cá nhân theo Nghị định 13/2023/NĐ-CP. Cần bổ sung văn bản đồng ý xử lý dữ liệu trong hồ sơ tuyển dụng và phân quyền theo nguyên tắc tối thiểu.`,
+Đừng trả tiền cho module mà phòng nhân sự của bạn còn chưa có quy trình để vận hành.
+
+## Dữ liệu nhân sự là dữ liệu cá nhân
+
+Từ 01/01/2026, việc này theo [Luật Bảo vệ dữ liệu cá nhân (Luật số 91/2025/QH15)](/van-ban-luat#luat-bao-ve-du-lieu-ca-nhan) và [Nghị định 356/2025/NĐ-CP](/van-ban-luat#nd-356-2025). Nghị định 13/2023/NĐ-CP đã hết hiệu lực. Điều 25 của Luật nêu các việc phòng nhân sự phải làm:
+
+- Chỉ yêu cầu ứng viên cung cấp thông tin phục vụ tuyển dụng, và phải có sự đồng ý của họ.
+- Xoá thông tin ứng viên nếu không tuyển, trừ khi có thoả thuận khác.
+- Lưu dữ liệu người lao động đúng thời hạn theo luật hoặc theo thoả thuận.
+- Xoá dữ liệu khi chấm dứt hợp đồng, trừ khi có thoả thuận hoặc pháp luật quy định khác.
+
+> Khi chọn phần mềm, hãy hỏi hai câu: có phân quyền theo từng nhóm dữ liệu không, và có xoá được hồ sơ của một người khi cần không?
+
+## Căn cứ pháp lý
+
+- [Luật Bảo vệ dữ liệu cá nhân (91/2025/QH15)](/van-ban-luat#luat-bao-ve-du-lieu-ca-nhan): Điều 9, Điều 25 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91qh.signed.pdf)
+- [Nghị định 356/2025/NĐ-CP](/van-ban-luat#nd-356-2025): Điều 42 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/356-nd.signed.pdf)`,
   },
   {
     slug: "giu-chan-nhan-su-mua-tet",
     title: "Giữ chân nhân sự trước và sau Tết: 8 biện pháp chi phí thấp, đo được kết quả",
-    dek: "Quý I luôn là cao điểm nghỉ việc. Phần lớn quyết định nhảy việc được ấp ủ từ tháng 11.",
+    dek: "Sau khi nhận thưởng Tết là lúc nhiều người cân nhắc đổi việc. Muốn giữ người, nên bắt đầu từ quý IV.",
     excerpt:
       "Kế hoạch giữ người cho mùa cao điểm: timeline hành động theo tuần, cách dùng thưởng Tết như công cụ gắn kết, chương trình linh hoạt và kịch bản phỏng vấn giữ chân.",
     coverUrl: px(4344860, 1200, 760),
@@ -544,22 +786,26 @@ Mua sau: tuyển dụng ATS, đánh giá hiệu suất, đào tạo e-learning, 
     authorNote: "Phụ trách chương trình giữ chân nhân tài và truyền thông chính sách cho khối bán lẻ, sản xuất.",
     tags: ["giữ chân nhân tài", "thưởng Tết", "nghỉ việc"],
     publishedAt: "2026-12-08T07:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 5,
-    content: `Trong dữ liệu biến động nhân sự của 358 doanh nghiệp chúng tôi theo dõi, **38% số đơn xin nghỉ nộp trong tháng 1 và tháng 2**, và hơn nửa trong số đó đã âm thầm cập nhật hồ sơ tuyển dụng từ tháng 11 năm trước. Muốn giảm nghỉ việc quý I, bạn phải hành động từ quý IV.
+    content: `Quyết định nghỉ việc sau Tết thường được cân nhắc từ nhiều tuần trước đó. Muốn giảm nghỉ việc quý I, doanh nghiệp nên hành động từ quý IV. Để biết công ty mình có cao điểm này hay không, hãy đếm số đơn xin nghỉ theo từng tháng trong hai năm gần nhất.
 
 ## Timeline khuyến nghị
 
 - **Tháng 11:** rà soát nhóm rủi ro cao (top performer, vị trí khan hiếm, người có lương dưới dải).
 - **Tháng 12:** công bố nguyên tắc thưởng Tết, tổ chức gặp 1-1 với 20% nhân sự quan trọng.
-- **Tháng 1:** chi thưởng đúng hạn, tổ chức tân niên, mở đăng ký ca trực lễ.
+- **Trước Tết** (mùng 1 Tết Đinh Mùi là 06/02/2027): chi thưởng đúng hạn, tổ chức tất niên, chốt danh sách ca trực.
+- **Ngay sau kỳ nghỉ:** gặp mặt tân niên, theo dõi ai quay lại đúng hạn.
 - **Tháng 2–3:** phỏng vấn nghỉ việc chuyên sâu, điều chỉnh ngay những điểm được nêu nhiều nhất.
+
+Thời điểm Tết đổi theo từng năm, hãy dời các mốc trên theo lịch nghỉ thực tế.
 
 ## Tám biện pháp chi phí thấp
 
-1. **Công thức thưởng Tết minh bạch.** Lương tháng 13 không phải quy định pháp luật; nếu không có quy chế, nhân viên tự suy diễn và so sánh. Hãy công bố công thức, không công bố con số từng người.
+1. **Công thức thưởng Tết minh bạch.** Luật không bắt buộc có lương tháng 13. Thưởng theo kết quả kinh doanh và mức độ hoàn thành công việc; quy chế thưởng do doanh nghiệp quyết định và phải **công bố công khai** sau khi tham khảo ý kiến tổ chức đại diện người lao động, nếu có ([Điều 104 Bộ luật Lao động](/van-ban-luat#bo-luat-lao-dong-2019)). Hãy công bố công thức, không công bố con số từng người.
 2. **Tạm ứng trước Tết.** Cho phép ứng 50% thưởng. Dòng tiền cá nhân là lý do thật phía sau nhiều quyết định nghỉ.
 3. **Nghỉ phép linh hoạt tuần cận Tết.** Đổi lại bằng cam kết trực sau Tết — chi phí gần bằng 0, tác động rất lớn.
-4. **Tăng ca có chọn lọc.** Công khai biểu giá OT và hạn mức đăng ký để tránh kiệt sức nhóm ở lại.
+4. **Tăng ca có chọn lọc.** Công khai mức trả: ít nhất 150% ngày thường, 200% ngày nghỉ hằng tuần, 300% ngày lễ, Tết (Điều 98), chưa kể tiền lương ngày lễ với người hưởng lương ngày. Tổng giờ làm thêm không quá 40 giờ/tháng và 200 giờ/năm, một số trường hợp được đến 300 giờ/năm (Điều 107).
 5. **Quà tặng theo nhu cầu.** Khảo sát nhanh 3 lựa chọn thay vì mua chung một loại hộp quà.
 6. **Lộ trình lên chức rõ ràng.** Một quyết định nâng bậc có giá trị giữ chân gấp nhiều lần cùng khoản tiền trả thành phụ cấp không tên.
 7. **Buddy cho người mới.** Đặc biệt với lao động nhập cư, mối quan hệ xã hội là yếu tố giữ việc mạnh nhất.
@@ -572,14 +818,18 @@ Mua sau: tuyển dụng ATS, đánh giá hiệu suất, đào tạo e-learning, 
 
 Khi chỉ số thứ hai giảm ở một ca sản xuất cụ thể, vấn đề thường thuộc về tổ trưởng chứ không thuộc về chính sách công ty.
 
-> Mẫu bảng tính quỹ thưởng Tết và kịch bản 1-1 giữ chân nhân sự có sẵn trong thư viện tài nguyên. Doanh nghiệp dùng gói HR-as-a-Service được chúng tôi chạy mô phỏng tác động ngân sách miễn phí mỗi cuối năm.`,
+> Bắt đầu buổi 1-1 bằng ba câu: điều gì khiến bạn muốn ở lại, điều gì khiến bạn nghĩ đến việc rời đi, và tôi có thể thay đổi điều gì trong tháng này? Doanh nghiệp dùng gói HR-as-a-Service được chúng tôi chạy mô phỏng tác động ngân sách miễn phí mỗi cuối năm.
+
+## Căn cứ pháp lý
+
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 98, Điều 104, Điều 107, Điều 112 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)`,
   },
   {
     slug: "hop-dong-lao-dong-dien-tu",
-    title: "Hợp đồng lao động điện tử: giá trị pháp lý và bộ hồ sơ cần lưu",
-    dek: "Ký bằng OTP hay chữ ký số? Mỗi loại phù hợp một nhóm lao động khác nhau.",
+    title: "Hợp đồng lao động điện tử từ 2027: điều kiện để có giá trị và hồ sơ cần lưu",
+    dek: "Từ 01/01/2027, ký chỉ bằng mã OTP không còn đủ. Cần chữ ký số, dấu thời gian và nhà cung cấp eContract đủ điều kiện.",
     excerpt:
-      "Hướng dẫn phát hành hợp đồng lao động điện tử: căn cứ pháp lý, yêu cầu về toàn văn và dấu thời gian, cách lưu trữ để dùng khi thanh tra, và quy trình ký cho lao động thời vụ.",
+      "Hướng dẫn ký hợp đồng lao động điện tử theo Nghị định 337/2025 và Nghị quyết 44/2026: điều kiện của hai bên, vai trò nhà cung cấp eContract, mã ID của hợp đồng, xử lý hợp đồng ký trước đó và hồ sơ cần lưu.",
     coverUrl: px(18848927, 1200, 760),
     coverCredit: "Resume Genius / Pexels",
     category: "cong-nghe-hr",
@@ -588,42 +838,71 @@ Khi chỉ số thứ hai giảm ở một ca sản xuất cụ thể, vấn đ�
     authorNote: "Triển khai HRIS, hợp đồng điện tử và số hoá hơn 410.000 trang hồ sơ lao động.",
     tags: ["hợp đồng điện tử", "chữ ký số", "hồ sơ nhân sự"],
     publishedAt: "2026-10-22T08:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 5,
-    content: `Bộ luật Lao động 2019 công nhận hợp đồng lao động được giao kết dưới dạng **dữ liệu điện tử theo quy định pháp luật về giao dịch điện tử**, có giá trị như hợp đồng bằng văn bản. Trên thực tế, doanh nghiệp đã ký hợp đồng điện tử với lao động từ xa, cộng tác viên, và cả lao động thời vụ số lượng lớn.
+    content: `[Điều 14 Bộ luật Lao động 2019](/van-ban-luat#bo-luat-lao-dong-2019) công nhận hợp đồng lao động giao kết bằng phương tiện điện tử có giá trị như hợp đồng bằng văn bản. Cách ký được quy định cụ thể tại [Nghị định 337/2025/NĐ-CP](/van-ban-luat#nd-337-2025).
 
-## Ba điều kiện để hợp đồng điện tử an toàn khi thanh tra
+Theo [Nghị quyết 44/2026/NQ-CP](/van-ban-luat#nq-44-2026), **từ ngày 01/01/2027** mọi hợp đồng lao động điện tử ký mới phải đáp ứng đủ điều kiện và phương thức tại Điều 6 Nghị định 337/2025/NĐ-CP. Giai đoạn chuyển tiếp cho các nhà cung cấp chưa kết nối đã hết vào 31/12/2026.
 
-1. **Toàn văn hợp đồng** phải là dữ liệu điện tử đầy đủ nội dung theo Điều 21 Bộ luật Lao động, không phải bản tóm tắt kèm file rời.
-2. **Dấu thời gian và tính toàn vẹn**: giao thức ký lưu lại hash tài liệu, thời điểm ký, thiết bị/IP. Bản PDF tải về sau đó phải kiểm tra được chữ ký còn hiệu lực.
-3. **Xác thực chủ thể**: chữ ký số công cộng cho quản lý; với lao động phổ thông, định danh bằng số điện thoại OTP (đã đối chiếu CCCD khi tiếp nhận) là phương án khả thi và tiết kiệm hơn.
+Doanh nghiệp không bắt buộc phải ký điện tử. Hợp đồng giấy vẫn có giá trị.
 
-## So sánh hai phương thức
+## Bốn điều kiện để hợp đồng có giá trị
 
-| Tiêu chí | Chữ ký số công cộng | Ký qua OTP/định danh |
+1. **Ký qua hệ thống eContract đủ điều kiện.** Nhà cung cấp phải có giấy phép kinh doanh dịch vụ tin cậy, loại dịch vụ chứng thực thông điệp dữ liệu (khoản 3 Điều 6). Bộ Nội vụ công bố danh sách nhà cung cấp đang kết nối ([Điều 21 Thông tư 08/2026/TT-BNV](/van-ban-luat#tt-08-2026-bnv)).
+2. **Xác thực đúng người ký** bằng giấy tờ tuỳ thân hoặc tài khoản định danh điện tử mức độ 2 (khoản 2 Điều 6).
+3. **Hai bên đều có chữ ký số và dấu thời gian** (điểm c khoản 2 Điều 6). Người lao động cũng cần chữ ký số.
+4. **Hợp đồng được gắn mã ID.** Trong 24 giờ từ khi bên cuối cùng ký, nhà cung cấp phải gửi hợp đồng về Nền tảng hợp đồng lao động điện tử để gắn ID (khoản 4 Điều 6).
+
+Hợp đồng có hiệu lực từ thời điểm bên sau cùng ký số, có dấu thời gian và chứng thực của nhà cung cấp, trừ khi hai bên thoả thuận khác (Điều 7).
+
+## Ký bằng OTP có được không?
+
+Mã OTP chỉ xác nhận người đang giữ số điện thoại. Mã này không thay được chữ ký số và dấu thời gian mà Điều 6 yêu cầu.
+
+| Tiêu chí | Chữ ký số qua eContract | Chỉ xác nhận bằng OTP |
 | --- | --- | --- |
-| Chi phí/văn bản | Có phí token hoặc licence | Thấp, tính theo gói ký |
-| Phù hợp với | Ban giám đốc, quản lý, nhân sự chủ chốt | Lao động phổ thông, thời vụ, cộng tác viên |
-| Giá trị chứng cứ | Rất cao | Cao khi có dữ liệu định danh kèm theo |
-| Tốc độ triển khai | Cần phát hành chứng thư | Gần như tức thời |
+| Đáp ứng Điều 6 Nghị định 337/2025 | Có, nếu đủ bốn điều kiện trên | Không |
+| Được gắn mã ID | Có | Không |
+| Nên dùng cho | Hợp đồng, phụ lục hợp đồng lao động | Xác nhận đã đọc thông báo nội bộ |
+
+Với lao động thời vụ chưa có chữ ký số, phương án đơn giản nhất là **ký hợp đồng giấy** rồi số hoá để quản lý.
+
+## Hợp đồng điện tử đã ký trước đây
+
+- **Ký trước 01/01/2026** và còn hiệu lực: tiếp tục thực hiện đến hết thời hạn hợp đồng (Điều 29 Nghị định 337/2025/NĐ-CP).
+- **Ký từ 01/7/2026 đến 31/12/2026** qua nhà cung cấp đang chờ kết nối: có giá trị như hợp đồng giấy đến hết thời hạn hợp đồng (Điều 1 Nghị quyết 44/2026/NQ-CP).
+- **Muốn chuyển hợp đồng giấy sang điện tử:** người có thẩm quyền của doanh nghiệp ký số xác nhận, và bản chuyển đổi phải được gắn ID (Điều 8 Nghị định 337/2025/NĐ-CP).
 
 ## Bộ hồ sơ cần lưu cho mỗi lao động
 
-- Bản hợp đồng điện tử gốc kèm log ký
-- Văn bản đồng ý xử lý dữ liệu cá nhân
-- Thỏa thuận thử việc, phụ lục điều chỉnh lương, quyết định nâng bậc
-- Biên bản bàn giao tài sản, cam kết bảo mật (NDA) nếu có
-- Thông báo chấm dứt và biên bản chốt sổ
+- Hợp đồng điện tử gốc kèm chữ ký số, dấu thời gian, chứng thực của nhà cung cấp và mã ID
+- Phụ lục hợp đồng, thông báo tạm hoãn, thông báo chấm dứt. Các văn bản này dùng cùng mã ID với hợp đồng (Điều 6 Thông tư 08/2026/TT-BNV)
+- Thông tin về việc xử lý dữ liệu cá nhân của người lao động theo [Luật Bảo vệ dữ liệu cá nhân](/van-ban-luat#luat-bao-ve-du-lieu-ca-nhan)
+- Biên bản bàn giao tài sản, cam kết bảo mật nếu có
 
-## Quy trình ký cho 200 lao động thời vụ trong một buổi
+## Quy trình ký gọn cho nhiều lao động
 
-Chuẩn hoá nội dung hợp động một lần → nhập danh sách (họ tên, CCCD, SĐT, bậc lương, ca làm) → gửi link ký qua SMS → tại hiện trường, tổ trưởng hỗ trợ ký bằng OTP → hệ thống tự động đóng dấu thời gian và lưu vào hồ sơ số của từng người → xuất file tổng hợp cho bộ phận bảo hiểm.
+1. Chuẩn hoá mẫu hợp đồng đủ nội dung theo Điều 21 Bộ luật Lao động.
+2. Kiểm tra nhà cung cấp eContract có trong danh sách Bộ Nội vụ công bố.
+3. Thu thập thông tin định danh và hướng dẫn người lao động đăng ký chữ ký số trước ngày ký.
+4. Gửi hợp đồng, các bên ký số, hệ thống gắn dấu thời gian và chứng thực.
+5. Kiểm tra mã ID đã về, rồi lưu bản gốc điện tử vào hồ sơ từng người.
 
-> Điểm hay bị bỏ sót: doanh nghiệp lưu bản PDF nhưng **không lưu chứng thư xác thực kèm theo**. Khi cần trình bày trước cơ quan quản lý, chỉ có file PDF mà thiếu log ký thì giá trị chứng cứ giảm đáng kể. Hãy yêu cầu nhà cung cấp cho phép xuất toàn bộ gói chứng từ, không chỉ bản ký.`,
+> File PDF tải về không đủ để chứng minh việc ký. Hãy yêu cầu nhà cung cấp cho xuất cả gói gồm chữ ký số, dấu thời gian, chứng thực và mã ID.
+
+## Căn cứ pháp lý
+
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 14, Điều 21 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)
+- [Nghị định 337/2025/NĐ-CP](/van-ban-luat#nd-337-2025): Điều 6, Điều 7, Điều 8, Điều 28, Điều 29 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/337-cp.signed.pdf)
+- [Nghị quyết 44/2026/NQ-CP](/van-ban-luat#nq-44-2026): Điều 1 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/44_2026_nq-cp_30102026_1-signed.signed.pdf)
+- [Thông tư 08/2026/TT-BNV](/van-ban-luat#tt-08-2026-bnv): Điều 6, Điều 21 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/08-bnv.pdf)
+- [Luật Giao dịch điện tử (20/2023/QH15)](/van-ban-luat#luat-giao-dich-dien-tu): chữ ký số, dịch vụ tin cậy – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/8/luat20-2023-qh15..pdf)
+- [Luật Bảo vệ dữ liệu cá nhân (91/2025/QH15)](/van-ban-luat#luat-bao-ve-du-lieu-ca-nhan): Điều 25 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91qh.signed.pdf)`,
   },
   {
     slug: "nghi-phep-nam-chua-dung",
     title: "Nghỉ phép năm chưa dùng: cho cộng dồn, chi trả hay bắt nghỉ?",
-    dek: "Ba lựa chọn, mỗi lựa chọn một hệ quả pháp lý và chi phí khác nhau. Đây là cách 358 doanh nghiệp đang chọn.",
+    dek: "Khi người lao động thôi việc, doanh nghiệp phải trả tiền ngày phép chưa nghỉ. Khi còn làm việc thì có ba cách xử lý.",
     excerpt:
       "Quy định về nghỉ phép năm theo Điều 113–114 Bộ luật Lao động, xử lý ngày phép chưa nghỉ cuối năm, cách thiết kế chính sách phép hợp lý và bảng theo dõi phép tự động.",
     coverUrl: px(7845062, 1200, 760),
@@ -634,31 +913,51 @@ Chuẩn hoá nội dung hợp động một lần → nhập danh sách (họ t�
     authorNote: "Thiết kế 126 hệ thống thang lương – khung năng lực – KPI cho doanh nghiệp Việt và doanh nghiệp FDI.",
     tags: ["nghỉ phép năm", "phúc lợi", "quy chế nội bộ"],
     publishedAt: "2026-10-15T08:00:00+07:00",
+    updatedAt: "2027-01-01T16:00:00+07:00",
     readingMinutes: 5,
-    content: `Người lao động làm đủ 12 tháng được 12 ngày phép năm, cộng thêm ngày nghỉ theo thâm niên (cứ 5 năm làm việc thì nghỉ thêm 1 ngày). Khi doanh nghiệp không cho phép chuyển sang năm sau, về bản chất, bạn đang mua lại ngày nghỉ của nhân viên bằng tiền lương.
+    content: `Người làm đủ 12 tháng được nghỉ phép năm hưởng nguyên lương **12 ngày** trong điều kiện bình thường, **14 ngày** với lao động chưa thành niên, lao động là người khuyết tật hoặc nghề nặng nhọc, độc hại, nguy hiểm, và **16 ngày** với nghề đặc biệt nặng nhọc, độc hại, nguy hiểm ([khoản 1 Điều 113 Bộ luật Lao động](/van-ban-luat#bo-luat-lao-dong-2019)). Cứ đủ 5 năm làm cho một nơi thì được thêm 1 ngày (Điều 114). Người làm chưa đủ 12 tháng được tính theo tỷ lệ số tháng làm việc.
 
-## Ba cách xử lý ngày phép tồn
+## Khi nào bắt buộc trả tiền ngày phép?
+
+**Khi thôi việc hoặc mất việc làm.** Người chưa nghỉ hoặc chưa nghỉ hết phép năm phải được thanh toán tiền lương cho những ngày chưa nghỉ (khoản 3 Điều 113). Quy chế công ty không được bỏ quyền này. Tiền lương để tính là lương theo hợp đồng của tháng liền kề trước tháng thôi việc (khoản 3 Điều 67 [Nghị định 145/2020/NĐ-CP](/van-ban-luat#nd-145-2020)).
+
+**Khi vẫn đang làm việc.** Luật không buộc trả tiền cho ngày phép còn dư cuối năm. Doanh nghiệp xử lý theo hợp đồng, thoả ước hoặc quy chế. Nhưng doanh nghiệp có trách nhiệm quy định lịch nghỉ sau khi tham khảo ý kiến người lao động và phải báo trước cho họ biết. Hai bên cũng có thể thoả thuận nghỉ nhiều lần hoặc **gộp tối đa 3 năm một lần** (khoản 4 Điều 113).
+
+## Ba cách xử lý ngày phép tồn khi còn làm việc
 
 | Cách | Ưu điểm | Nhược điểm | Chi phí |
 | --- | --- | --- | --- |
-| Chi trả ngày chưa nghỉ | Đúng tinh thần bảo vệ người lao động, giảm khiếu nại | Phát sinh chi phí, cần dự phòng | 100% lương ngày phép |
-| Cộng dồn có hạn mức (tối đa 5–10 ngày) | Linh hoạt, nhân viên chủ động | Cần theo dõi chặt, dễ vượt hạn mức | Chỉ khi sử dụng |
-| Bắt nghỉ trước thời điểm chốt | Giữ chi phí, tốt cho sức khỏe đội ngũ | Khó với sản xuất theo mùa vụ | Không |
+| Chi trả ngày chưa nghỉ | Rõ ràng, ít khiếu nại | Phát sinh chi phí, cần dự phòng | Theo mức ghi trong quy chế |
+| Chuyển sang năm sau | Linh hoạt, người lao động chủ động | Phải theo dõi chặt | Lương ngày phép khi nghỉ |
+| Xếp lịch nghỉ trước khi hết năm | Người lao động được nghỉ thật | Khó với sản xuất theo mùa vụ | Lương ngày phép khi nghỉ |
 
-Điểm cần lưu ý: pháp luật hiện hành **không bắt buộc** doanh nghiệp trả tiền cho ngày phép chưa nghỉ, trừ khi thoả ước lao động tập thể hoặc quy chế công ty có cam kết. Nhưng cũng chính vì vậy, đây là khoản phúc lợi tạo cảm giác được tôn trọng mạnh nhất so với chi phí bỏ ra.
+## Lưu ý về thuế
 
-## Thiết kế chính sách phép cho rõ ràng
+Tiền trả cho ngày phép không nghỉ được miễn thuế TNCN khi đúng điều kiện và mức tại khoản 3 Điều 113 Bộ luật Lao động, tức trường hợp thôi việc, mất việc làm. Phần vượt mức quy định phải tính vào thu nhập chịu thuế (Điều 26 [Nghị định 253/2026/NĐ-CP](/van-ban-luat#nd-253-2026)). Nếu chi trả phép tồn cho người vẫn đang làm việc, hãy kiểm tra nghĩa vụ thuế trước khi chi.
 
-- Ghi rõ trong quy chế: hạn mức cộng dồn, thời điểm chốt, trường hợp người lao động đơn phương nghỉ việc thì xử lý ngày đã nghỉ vượt quota ra sao.
-- Phân biệt phép năm, phép thâm niên, nghỉ không lương và nghỉ việc riêng có hưởng lương.
-- Cho phép đăng ký trước tối thiểu 5 ngày làm việc, nhưng có cơ chế linh hoạt cho phép khẩn cấp (người thân ốm, tang gia).
-- Trưởng bộ phận thấy được **tỷ lệ sử dụng phép** của team như một chỉ số sức khỏe tổ chức.
+## Viết chính sách phép cho rõ ràng
 
-## Tính chi phí thật
+- Ghi hạn mức chuyển sang năm sau, thời điểm chốt và cách xử lý ngày đã nghỉ vượt số phép.
+- Ghi rõ việc thanh toán ngày phép chưa nghỉ khi thôi việc.
+- Phân biệt phép năm, phép thâm niên, nghỉ việc riêng có lương và nghỉ không lương.
+- Quy định thời gian đăng ký trước, kèm cách xử lý trường hợp khẩn cấp.
+- Cho trưởng bộ phận xem tỷ lệ sử dụng phép của nhóm để xếp lịch sớm.
 
-Một công ty 100 nhân sự, lương bình quân 12 triệu, tỷ lệ phép tồn cuối năm trung bình 2,4 ngày. Nếu chi trả toàn bộ, chi phí khoảng **115 triệu đồng/năm**. Nếu giới hạn cộng dồn 6 ngày và khuyến khích nghỉ trong năm qua chương trình "ngày nghỉ thứ Sáu của quý", chi phí thực tế thường giảm còn khoảng 40%.
+## Cách ước tính chi phí
 
-> Khuyên thật lòng: nếu bạn làm trong ngành dịch vụ, hãy công khai chính sách phép ngay trong tin tuyển dụng. Số ứng viên chất lượng tăng lên nhiều hơn khoản chi phí bạn phải gánh.`,
+Ví dụ công ty 100 người, lương bình quân 12 triệu đồng, trung bình còn 2,4 ngày phép mỗi người, tháng có 25 ngày công:
+
+100 × 2,4 × (12.000.000 ÷ 25) = **115.200.000 đồng**.
+
+Thay số của công ty bạn vào công thức trên để biết cần dự phòng bao nhiêu. Bảng theo dõi phép có sẵn trong [thư viện mẫu biểu](/tai-nguyen).
+
+> Nên chốt số phép còn lại với từng người vào đầu quý IV. Lúc đó vẫn đủ thời gian xếp lịch nghỉ.
+
+## Căn cứ pháp lý
+
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 113, Điều 114 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)
+- [Nghị định 145/2020/NĐ-CP](/van-ban-luat#nd-145-2020): Điều 66, Điều 67 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/145.signed.pdf)
+- [Nghị định 253/2026/NĐ-CP](/van-ban-luat#nd-253-2026): Điều 26 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/253m-ndcp.signed.pdf)`,
   },
 ];
 

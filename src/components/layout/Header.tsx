@@ -14,6 +14,7 @@ const NAV = [
   { href: "/bang-gia", label: "Bảng giá" },
   { href: "/cong-cu/tinh-luong", label: "Công cụ" },
   { href: "/blog", label: "Blog nhân sự" },
+  { href: "/van-ban-luat", label: "Văn bản luật" },
   { href: "/ve-chung-toi", label: "Về chúng tôi" },
 ];
 
@@ -135,9 +136,8 @@ export default function Header({
           <Link href="/" className="flex items-center gap-3.5 py-3" aria-label="Chị HR — Trang chủ">
             <Logo />
             <span className="hidden h-8 w-px bg-line xl:block" aria-hidden="true" />
-            <span className="hidden leading-tight xl:block">
-              <span className="block text-[0.84rem] font-semibold text-ink">Dịch vụ nhân sự</span>
-              <span className="eyebrow block text-[0.8rem]">Bảng tin nhân sự mới nhất</span>
+            <span className="hidden whitespace-nowrap text-[0.84rem] font-semibold text-ink xl:block">
+              Dịch vụ nhân sự
             </span>
           </Link>
 
@@ -151,7 +151,7 @@ export default function Header({
                 <Link
                   href={item.href}
                   onFocus={() => item.mega && setMega(true)}
-                  className={`flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[0.9rem] font-medium transition-colors ${
+                  className={`flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-2 text-[0.9rem] xl:px-3.5 font-medium transition-colors ${
                     pathname.startsWith(item.href)
                       ? "bg-forest/10 text-forest"
                       : "text-ink-soft hover:bg-forest/8 hover:text-ink"
@@ -173,7 +173,7 @@ export default function Header({
           <div className="flex items-center gap-3">
             <Link
               href="/lien-he"
-              className="hidden rounded-full grad-brand px-5 py-2.5 text-[0.88rem] font-semibold text-paper-soft shadow-card transition-all hover:-translate-y-0.5 hover:bg-ink sm:inline-flex"
+              className="hidden whitespace-nowrap rounded-full grad-brand px-5 py-2.5 text-[0.88rem] font-semibold text-paper-soft shadow-card transition-all hover:-translate-y-0.5 hover:bg-ink sm:inline-flex"
             >
               Đặt lịch tư vấn
             </Link>

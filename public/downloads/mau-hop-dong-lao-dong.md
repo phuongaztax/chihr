@@ -20,4 +20,4 @@ Mẫu tham khảo theo Điều 21 Bộ luật Lao động 2019 — Chị HR
 > (Vùng I 5.700.000đ, II 5.080.000đ, III 4.450.000đ, IV 4.040.000đ từ 01/01/2027
 > theo Nghị định 399/2026/NĐ-CP).
 
-*02 bên ký trực tiếp, mỗi bên giữ 01 bản. Người lao động dưới 18 tuổi phải có người đại diện theo pháp luật ký cùng.*
+*02 bên ký trực tiếp, mỗi bên giữ 01 bản. Người từ đủ 15 đến dưới 18 tuổi tự ký khi có đồng ý bằng văn bản của người đại diện theo pháp luật; người dưới 15 tuổi cần người đại diện theo pháp luật cùng ký (Điều 18 Bộ luật Lao động).*

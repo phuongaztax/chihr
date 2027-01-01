@@ -52,7 +52,7 @@ export const serviceSeed: ServiceSeed[] = [
     deliverables: [
       { title: "Bảng lương tổng hợp", detail: "File chi tiết từng nhân sự: lương, phụ cấp, OT, khấu trừ, thực nhận, mã chi phí theo phòng ban." },
       { title: "Phiếu lương điện tử", detail: "Gửi tự động qua email/Zalo cho từng người lao động, có link tra cứu lịch sử 12 tháng." },
-      { title: "Bộ tờ khai BHXH", detail: "D02-TS, danh sách tăng giảm, điều chỉnh mức đóng theo ngưỡng lương tối thiểu vùng." },
+      { title: "Bộ tờ khai BHXH", detail: "Mẫu D02-LT, TK3-TS, danh sách tăng giảm và điều chỉnh tiền lương đóng." },
       { title: "Tờ khai thuế TNCN", detail: "Mẫu 05/KK-TNCN tạm tính tháng/quý, chứng từ khấu trừ thuế điện tử." },
       { title: "Báo cáo chi phí nhân sự", detail: "Dashboard quỹ lương theo phòng ban, biến động nhân sự, tỷ lệ nghỉ việc, OT/ tháng." },
       { title: "Hồ sơ quyết toán cuối năm", detail: "Bảng quyết toán TNCN, danh sách hoàn thuế, dữ liệu in chứng từ lưu nội bộ." },
@@ -67,7 +67,7 @@ export const serviceSeed: ServiceSeed[] = [
       { q: "Nếu tính sai lương, trách nhiệm thuộc về ai?", a: "Hợp đồng ghi rõ: sai sót do Chị HR khiến doanh nghiệp bị phạt hoặc truy thu, chúng tôi bồi thường 100% khoản phạt và lãi chậm nộp, tối đa 12 tháng phí dịch vụ." },
       { q: "Chúng tôi đã có phần mềm HR, có dùng chung được không?", a: "Được. Chúng tôi có connector cho Base, Anphabe, 1Office, HRM nội bộ và cả định dạng Excel tuỳ chỉnh. Nếu không có API, đội triển khai sẽ nhận file theo mẫu hướng dẫn." },
       { q: "Dữ liệu lương được bảo mật thế nào?", a: "Dữ liệu lưu trên máy chủ mã hoá AES-256 tại Việt Nam, nhân sự tiếp cận phải ký cam kết bảo mật, phân quyền theo từng khách hàng và có nhật ký truy cập." },
-      { q: "Có làm thêm giờ, thưởng lễ, trợ cấp thôi việc không?", a: "Có. OT ngày thường/xử phạt nghỉ lễ được tính theo Bộ luật Lao động; thưởng Tết và trợ cấp thôi việc được tách kỳ và hạch toán dự phòng trước 2 tháng." },
+      { q: "Có làm thêm giờ, thưởng lễ, trợ cấp thôi việc không?", a: "Có. Làm thêm ngày thường trả ít nhất 150%, ngày nghỉ hằng tuần 200%, ngày lễ, Tết 300% theo Điều 98 Bộ luật Lao động; thưởng Tết và trợ cấp thôi việc được tách kỳ và hạch toán dự phòng trước 2 tháng." },
     ],
     metrics: [
       { label: "Bảng lương xử lý mỗi tháng", value: "382+" },
@@ -140,13 +140,13 @@ export const serviceSeed: ServiceSeed[] = [
     hero: px(36733329, 1400, 900),
     highlights: [
       "Bộ hồ sơ mẫu: hợp đồng lao động, phụ lục, quyết định, biên bản",
-      "Đăng ký nội quy lao động với Sở Nội vụ / Sở Lao động – TB&XH",
+      "Đăng ký nội quy lao động với Sở Nội vụ",
       "Tình huống giả định: đơn phương chấm dứt, truất thi đua, tai nạn lao động",
       "Đào tạo 1 buổi cho quản lý cấp trung về kỹ năng xử lý kỷ luật",
       "Đồng hành khi có thanh tra, khiếu nại hoặc khởi kiện lao động",
     ],
     intro: [
-      "Phần lớn vụ tranh chấp lao động mà doanh nghiệp thua không đến từ việc sa thải sai, mà đến từ trình tự sai: thiếu biên bản, thiếu thành phần công đoàn, thiếu thông báo trước ngày. Hồ sơ yếu nên dù người lao động vi phạm thật, toà vẫn tuyên bồi thường.",
+      "Trong tranh chấp lao động, lý do đúng vẫn chưa đủ nếu làm sai trình tự: thiếu biên bản, không mời tổ chức đại diện người lao động, báo trước không đủ ngày. Hồ sơ yếu có thể khiến doanh nghiệp phải bồi thường dù người lao động vi phạm thật.",
       "Dịch vụ tuân thủ của chúng tôi bắt đầu bằng kiểm toán 92 điểm theo danh mục thanh tra, sau đó là kế hoạch khắc phục xếp theo mức rủi ro. Bạn nhận bản đồ hồ sơ, mẫu biểu soạn sẵn và đường dây nóng hỏi – đáp khi tình huống phát sinh.",
     ],
     deliverables: [
@@ -209,9 +209,9 @@ export const serviceSeed: ServiceSeed[] = [
       { step: "Go-live & hỗ trợ", detail: "Chạy song song 1 tháng, hỗ trợ người dùng, tối ưu theo phản hồi." },
     ],
     faq: [
-      { q: "Hợp đồng lao động điện tử có giá trị như bản giấy?", a: "Có, nếu đáp ứng giao dịch điện tử: hợp đồng toàn văn, ký bằng chữ ký số hoặc định danh OTP, lưu dấu thời gian. Chúng tôi hỗ trợ phát hành và lưu trữ chứng từ." },
+      { q: "Hợp đồng lao động điện tử có giá trị như bản giấy?", a: "Có. Từ 01/01/2027, hợp đồng phải ký qua nhà cung cấp eContract đủ điều kiện, có chữ ký số, dấu thời gian của hai bên và được gắn mã ID theo Điều 6 Nghị định 337/2025/NĐ-CP. Chỉ xác nhận bằng mã OTP là chưa đủ." },
       { q: "Chi phí triển khai bao nhiêu?", a: "Từ 12 triệu đồng cho gói 200 người dùng năm đầu (gồm licence, cấu hình, đào tạo), chưa tính phí số hoá hồ sơ." },
-      { q: "Dữ liệu nằm ở đâu?", a: "Máy chủ tại Việt Nam, tuân thủ Nghị định 13/2023 về bảo vệ dữ liệu cá nhân; doanh nghiệp xuất được dữ liệu bất cứ lúc nào." },
+      { q: "Dữ liệu nằm ở đâu?", a: "Máy chủ tại Việt Nam, tuân thủ Luật Bảo vệ dữ liệu cá nhân (Luật số 91/2025/QH15); doanh nghiệp xuất được dữ liệu bất cứ lúc nào." },
     ],
     metrics: [
       { label: "Hồ sơ đã số hoá", value: "410.000" },
@@ -257,7 +257,7 @@ export const serviceSeed: ServiceSeed[] = [
       { step: "Triển khai & truyền thông", detail: "Hội nghị phổ biến, giải đáp 1-1, theo dõi sau 6 tháng." },
     ],
     faq: [
-      { q: "Doanh nghiệp nhỏ dưới 50 người có cần thang lương?", a: "Về nguyên tắc, doanh nghiệp từ 10 lao động phải lập khung – thang lương và đăng ký với cơ quan quản lý. Thực tế, làm sớm giúp bạn tránh bất công nội bộ khi tuyển nhanh." },
+      { q: "Doanh nghiệp nhỏ dưới 50 người có cần thang lương?", a: "Có. Mọi người sử dụng lao động đều phải xây dựng thang lương, bảng lương và công bố công khai tại nơi làm việc trước khi thực hiện (Điều 93 Bộ luật Lao động). Luật không yêu cầu đăng ký với cơ quan nhà nước." },
       { q: "Có khảo sát lương thị trường không?", a: "Có. Chúng tôi dùng bộ dữ liệu lương của 358 doanh nghiệp đang sử dụng dịch vụ và báo cáo quý của các nền tảng tuyển dụng." },
       { q: "KPI hay OKR?", a: "Chúng tôi tư vấn mô hình lai: OKR cho cấp công ty và khối sáng tạo, KPI cho khối vận hành – bán hàng có chỉ tiêu đo được." },
     ],
@@ -507,7 +507,7 @@ export const siteFaqs = [
   },
   {
     q: "Dữ liệu nhân sự của chúng tôi được xử lý thế nào khi chấm dứt hợp đồng?",
-    a: "Toàn bộ dữ liệu xuất bàn giao dưới định dạng chuẩn trong 10 ngày làm việc, sau đó chúng tôi xoá khỏi hệ thống và cấp biên bản xoá dữ liệu theo Nghị định 13/2023/NĐ-CP.",
+    a: "Toàn bộ dữ liệu xuất bàn giao dưới định dạng chuẩn trong 10 ngày làm việc, sau đó chúng tôi xoá khỏi hệ thống và cấp biên bản xoá dữ liệu theo Luật Bảo vệ dữ liệu cá nhân (Luật số 91/2025/QH15).",
   },
   {
     q: "Có hỗ trợ doanh nghiệp FDI và hồ sơ song ngữ không?",

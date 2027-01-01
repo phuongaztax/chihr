@@ -37,12 +37,14 @@ npx drizzle-kit push   # đồng bộ schema lên DB trong DATABASE_URL
 - `src/lib/content.ts`: nạp nội dung trang; DB lỗi hoặc rỗng thì dùng dữ liệu mẫu
 - `src/app/admin/`: trang quản trị; ô nhập và cách kiểm tra khai báo ở `src/lib/admin-fields.ts`
 - `src/data/`: dữ liệu mẫu, dùng cho cả seed và phương án dự phòng ở trên
+- `src/data/van-ban-luat.ts`: danh mục văn bản luật ở `/van-ban-luat`. Bài viết dẫn tới bằng `/van-ban-luat#<id>`, cuối bài có mục "Căn cứ pháp lý"; thêm văn bản mới thì chỉ dùng link của cơ quan nhà nước
 - `public/brand/`: logo đang dùng (SVG); ảnh gốc là `tools/logo-goc/chi-hr-logo-2027.png`, logo cũ ở `tools/logo-cu/`. Đổi biểu tượng thì sửa cả `src/app/icon.svg` và `src/app/apple-icon.png`
 
 ## Quy ước
 
 - Tên thương hiệu là "Chị HR", không dùng "Nhân Tâm HR".
 - API không trả lỗi gốc của DB cho trình duyệt; ghi log ở máy chủ và trả thông báo chung.
+- Nội dung nói về luật phải dẫn điều khoản, số hiệu văn bản; không đưa số liệu không có nguồn.
 - Nội dung hiển thị và thông báo lỗi API viết bằng tiếng Việt có dấu.
 - Mọi trang và server action trong `/admin` phải gọi `requireAdmin()` đầu tiên (trừ đăng nhập, đăng xuất).
 - Import nội bộ qua alias `@/`.

@@ -23,8 +23,9 @@ const inline = (text: string, keyPrefix: string): ReactNode[] => {
       );
     } else if (token.startsWith("[")) {
       const m = /\[([^\]]+)\]\(([^)]+)\)/.exec(token)!;
-      nodes.push (
-        <a key={key} href={m[2]} target="_blank" rel="noopener noreferrer">
+      const external = /^https?:/.test(m[2]);
+      nodes.push(
+        <a key={key} href={m[2]} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
           {m[1]}
         </a>,
       );
@@ -147,7 +148,8 @@ export function Markdown({ content }: { content: string }) {
     if (line.trim().startsWith("- ")) {
       const items: string[] = [];
       while (idx < lines.length && lines[idx].trim().startsWith("- ")) {
-        items.push(lines[idx].trim().slice(2));
+        // ô đánh dấu "- [ ]" hiện như gạch đầu dòng thường
+        items.push(lines[idx].trim().slice(2).replace(/^\[[ xX]\]\s+/, ""));
         idx += 1;
       }
       blocks.push(

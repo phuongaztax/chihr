@@ -42,7 +42,7 @@ export default async function SalaryToolPage() {
               ["Giảm trừ bản thân", "15.500.000 đ/tháng"],
               ["Người phụ thuộc", "6.200.000 đ/người"],
               ["Khấu trừ NLĐ", "10,5% (BHXH 8 · BHYT 1,5 · BHTN 1)"],
-              ["Chi phí doanh nghiệp", "21,5% + kinh phí công đoàn 2%"],
+              ["Chi phí doanh nghiệp", "21,3% từ 01/02/2027 + kinh phí công đoàn 2%"],
             ].map(([k, v]) => (
               <li key={k} className="flex items-center justify-between gap-4 rounded-xl border border-paper-soft/20 bg-ink/20 px-4 py-2.5">
                 <span className="text-mint">{k}</span>
