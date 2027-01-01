@@ -219,7 +219,7 @@ def icon():
 
 
 if __name__ == "__main__":
-    out = sys.argv[1] if len(sys.argv) > 1 else "public/brand"
+    out = sys.argv[1] if len(sys.argv) > 1 else "tools/logo-cu"
     os.makedirs(out, exist_ok=True)
     for tone in ("light", "dark"):
         name = "chi-hr-logo.svg" if tone == "light" else "chi-hr-logo-dark.svg"

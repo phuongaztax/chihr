@@ -37,7 +37,7 @@ npx drizzle-kit push   # đồng bộ schema lên DB trong DATABASE_URL
 - `src/lib/content.ts`: nạp nội dung trang; DB lỗi hoặc rỗng thì dùng dữ liệu mẫu
 - `src/app/admin/`: trang quản trị; ô nhập và cách kiểm tra khai báo ở `src/lib/admin-fields.ts`
 - `src/data/`: dữ liệu mẫu, dùng cho cả seed và phương án dự phòng ở trên
-- `public/brand/`: logo, sinh từ `tools/gen_logo.py`; bản màu gốc ở `tools/logo-goc/`
+- `public/brand/`: logo đang dùng (SVG); ảnh gốc là `tools/logo-goc/chi-hr-logo-2027.png`, logo cũ ở `tools/logo-cu/`. Đổi biểu tượng thì sửa cả `src/app/icon.svg` và `src/app/apple-icon.png`
 
 ## Quy ước
 

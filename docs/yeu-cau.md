@@ -73,3 +73,10 @@
 - Hoàn thành khi: Không trang nào còn giới thiệu dịch vụ tuyển dụng; trang dịch vụ mới hiện đúng giá; trang việc làm báo 404.
 - Ghi chú: Phần việc làm chỉ ẩn bằng `JOBS_OPEN` trong `src/lib/site.ts`, dữ liệu vẫn giữ. Web ghi rõ doanh nghiệp tự ký và nộp hồ sơ.
 - Cần làm rõ: Chị HR có chứng chỉ đại lý thuế hoặc đã đạt đánh giá năng lực nghiệp vụ thuế chưa? Nếu có thì đổi thành dịch vụ trọn gói.
+
+## YC-012: Đổi logo toàn bộ web
+- Trạng thái: Xong
+- Phạm vi: Toàn bộ website
+- Mô tả: Dùng logo mới: hình tròn xanh có dấu tích hồng và ngôi sao trắng, chữ "Chị HR" xanh đậm.
+- Hoàn thành khi: Đầu trang, chân trang, trang quản trị, biểu tượng trên tab, ảnh tác giả blog và ảnh chia sẻ đều dùng logo mới.
+- Ghi chú: Trên nền tối chữ "Chị HR" đổi sang trắng. Logo cũ lưu ở `tools/logo-cu/`.

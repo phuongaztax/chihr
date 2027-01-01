@@ -2,6 +2,8 @@
 
 | Ngày | Mã | Thay đổi |
 |---|---|---|
+| 2027-01-01 | YC-012 | Xong: đổi logo toàn web, biểu tượng tab và ảnh chia sẻ |
+| 2027-01-01 | YC-012 | Thêm: đổi logo toàn bộ web |
 | 2027-01-01 | YC-011 | Xong: thay tuyển dụng bằng hỗ trợ quyết toán thuế TNCN, ẩn phần việc làm |
 | 2027-01-01 | YC-011 | Thêm: thay dịch vụ tuyển dụng bằng hỗ trợ quyết toán thuế TNCN |
 | 2027-01-01 | YC-010 | Xong: 358 doanh nghiệp, trên 382 bảng lương mỗi tháng, kéo đầu trang chủ lên cao |

@@ -198,7 +198,7 @@ const BRAND_SRC = {
  * Logo thương hiệu Chị HR (vector, nền trong suốt).
  * - tone="light": chữ xanh trên nền sáng (header, trang nội dung)
  * - tone="dark": chữ trắng trên nền tối (footer)
- * File gốc nằm ở public/brand/, dựng lại bằng tools/gen_logo.py.
+ * File dùng trên web ở public/brand/, ảnh gốc ở tools/logo-goc/chi-hr-logo-2027.png.
  */
 export function Logo({
   className = "",
@@ -213,15 +213,15 @@ export function Logo({
     <img
       src={BRAND_SRC[tone]}
       alt={alt}
-      width={560}
-      height={284}
+      width={1630}
+      height={512}
       decoding="async"
-      className={`h-11 w-auto select-none sm:h-12 ${className}`}
+      className={`h-10 w-auto shrink-0 select-none sm:h-11 ${className}`}
     />
   );
 }
 
-/** Dấu tích vàng trên nền xanh — dùng cho favicon và avatar tác giả. */
+/** Biểu tượng tròn của logo — dùng cho favicon và avatar tác giả. */
 export function BrandMark({ className = "h-8 w-8" }: { className?: string }) {
   return (
     <img
