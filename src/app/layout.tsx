@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Chị HR — Dịch vụ nhân sự trọn gói",
     description:
-      "Payroll, tuyển dụng, bảo hiểm, tuân thủ luật lao động cho 412 doanh nghiệp. Blog nhân sự cập nhật chính sách mới nhất.",
+      "Payroll, tuyển dụng, bảo hiểm, tuân thủ luật lao động cho 358 doanh nghiệp. Blog nhân sự cập nhật chính sách mới nhất.",
     type: "website",
     locale: "vi_VN",
     siteName: "Chị HR",

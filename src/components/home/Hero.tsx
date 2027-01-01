@@ -31,14 +31,14 @@ export default function Hero({ latest }: { latest: PostLite[] }) {
         <path d="M0 700 C 360 640, 640 820, 980 600 S 1300 420, 1400 470" stroke="var(--color-brass)" strokeWidth="1.5" fill="none" />
       </svg>
 
-      <div className="relative mx-auto grid max-w-[1240px] grid-cols-1 items-center gap-14 px-5 pb-16 pt-14 sm:px-6 lg:grid-cols-[1.06fr_1fr] lg:pb-24 lg:pt-20">
+      <div className="relative mx-auto grid max-w-[1240px] grid-cols-1 items-start gap-14 px-5 pb-14 pt-8 sm:px-6 lg:grid-cols-[1.06fr_1fr] lg:pb-16 lg:pt-10">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-forest/25 bg-paper-soft px-3.5 py-1.5 text-[0.8rem] font-medium text-forest">
             <span className="pulse-dot h-2 w-2 rounded-full bg-jade" />
-            Đang vận hành 38.000 bảng lương mỗi tháng
+            Đang vận hành trên 382 bảng lương mỗi tháng
           </span>
 
-          <h1 className="font-display mt-6 balanced text-[2.2rem] leading-[1.14] tracking-tight text-ink sm:text-[3.05rem] lg:text-[2.45rem] xl:text-[3.05rem]">
+          <h1 className="font-display mt-5 balanced text-[2.2rem] leading-[1.14] tracking-tight text-ink sm:text-[3.05rem] lg:text-[2.45rem] xl:text-[3.05rem]">
             <span className="mask-line">
               <span style={{ animationDelay: "60ms" }}>Phòng nhân sự của bạn,</span>
             </span>
@@ -84,7 +84,7 @@ export default function Hero({ latest }: { latest: PostLite[] }) {
 
           <dl className="mt-11 grid max-w-lg grid-cols-3 gap-4 border-t sm:gap-6 border-line pt-7">
             {[
-              { k: "412", v: "doanh nghiệp đang dùng" },
+              { k: "358", v: "doanh nghiệp đang dùng" },
               { k: "19 ngày", v: "thời gian tuyển trung bình" },
               { k: "99,98%", v: "độ chính xác bảng lương" },
             ].map((s) => (
@@ -117,7 +117,7 @@ export default function Hero({ latest }: { latest: PostLite[] }) {
                   <Icon name="payroll" size={17} />
                 </span>
                 <div>
-                  <p className="text-[0.86rem] font-semibold">Bảng lương tháng 1 · Nhà máy Bắc Ninh</p>
+                  <p className="text-[0.86rem] font-semibold">Mẫu vận hành bảng lương</p>
                   <p className="text-[0.8rem] text-mint/60">315 lao động · 4 khối phòng ban</p>
                 </div>
               </div>

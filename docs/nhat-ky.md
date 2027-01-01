@@ -2,6 +2,8 @@
 
 | Ngày | Mã | Thay đổi |
 |---|---|---|
+| 2027-01-01 | YC-010 | Xong: 358 doanh nghiệp, trên 382 bảng lương mỗi tháng, kéo đầu trang chủ lên cao |
+| 2027-01-01 | YC-010 | Thêm: sửa số liệu và phần đầu trang chủ |
 | 2027-01-01 | YC-009 | Xong: https://chihr.vn chạy trên VPS |
 | 2027-01-01 | YC-009 | Đưa mã lên GitHub, thêm bộ cài VPS (đã chạy thử trên máy); chờ VPS hoạt động lại |
 | 2027-01-01 | YC-009 | Thêm: đưa web lên mạng |

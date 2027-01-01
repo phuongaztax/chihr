@@ -105,7 +105,7 @@ export default async function JobDetail({ params }: Props) {
           <div className="rounded-3xl border border-line bg-paper-deep/50 p-6">
             <h3 className="font-display text-[1.3rem] text-ink">Về Chị HR</h3>
             <p className="mt-3 text-[0.92rem] leading-relaxed text-ink-soft">
-              Chúng tôi vận hành dịch vụ nhân sự cho 412 doanh nghiệp từ năm 2011, với đội ngũ chuyên viên tại TP.HCM và mạng lưới cộng tác viên tại các khu chế xuất, khu công nghiệp phía Nam. Khi ứng tuyển qua Chị HR, bạn được tư vấn cả vị trí nội
+              Chúng tôi vận hành dịch vụ nhân sự cho 358 doanh nghiệp từ năm 2011, với đội ngũ chuyên viên tại TP.HCM và mạng lưới cộng tác viên tại các khu chế xuất, khu công nghiệp phía Nam. Khi ứng tuyển qua Chị HR, bạn được tư vấn cả vị trí nội
               bộ lẫn vị trí do khách hàng của chúng tôi tuyển — một lần nộp, nhiều cơ hội.
             </p>
             <Link href="/ve-chung-toi" className="link-arrow mt-4 inline-flex items-center gap-2 text-[0.9rem] font-semibold text-forest">

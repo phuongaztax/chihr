@@ -545,7 +545,7 @@ Mua sau: tuyển dụng ATS, đánh giá hiệu suất, đào tạo e-learning, 
     tags: ["giữ chân nhân tài", "thưởng Tết", "nghỉ việc"],
     publishedAt: "2026-12-08T07:00:00+07:00",
     readingMinutes: 5,
-    content: `Trong dữ liệu biến động nhân sự của 412 doanh nghiệp chúng tôi theo dõi, **38% số đơn xin nghỉ nộp trong tháng 1 và tháng 2**, và hơn nửa trong số đó đã âm thầm cập nhật hồ sơ tuyển dụng từ tháng 11 năm trước. Muốn giảm nghỉ việc quý I, bạn phải hành động từ quý IV.
+    content: `Trong dữ liệu biến động nhân sự của 358 doanh nghiệp chúng tôi theo dõi, **38% số đơn xin nghỉ nộp trong tháng 1 và tháng 2**, và hơn nửa trong số đó đã âm thầm cập nhật hồ sơ tuyển dụng từ tháng 11 năm trước. Muốn giảm nghỉ việc quý I, bạn phải hành động từ quý IV.
 
 ## Timeline khuyến nghị
 
@@ -623,7 +623,7 @@ Chuẩn hoá nội dung hợp động một lần → nhập danh sách (họ t�
   {
     slug: "nghi-phep-nam-chua-dung",
     title: "Nghỉ phép năm chưa dùng: cho cộng dồn, chi trả hay bắt nghỉ?",
-    dek: "Ba lựa chọn, mỗi lựa chọn một hệ quả pháp lý và chi phí khác nhau. Đây là cách 412 doanh nghiệp đang chọn.",
+    dek: "Ba lựa chọn, mỗi lựa chọn một hệ quả pháp lý và chi phí khác nhau. Đây là cách 358 doanh nghiệp đang chọn.",
     excerpt:
       "Quy định về nghỉ phép năm theo Điều 113–114 Bộ luật Lao động, xử lý ngày phép chưa nghỉ cuối năm, cách thiết kế chính sách phép hợp lý và bảng theo dõi phép tự động.",
     coverUrl: px(7845062, 1200, 760),

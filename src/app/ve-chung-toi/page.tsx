@@ -7,7 +7,7 @@ import { px, stats, testimonials } from "@/data/services";
 export const metadata = {
   title: "Về Chị HR",
   description:
-    "Dịch vụ nhân sự Chị HR — thành lập 2011 tại TP.HCM. Vận hành bảng lương cho 412 doanh nghiệp, tuyển dụng và tư vấn luật lao động.",
+    "Dịch vụ nhân sự Chị HR — thành lập 2011 tại TP.HCM. Vận hành bảng lương cho 358 doanh nghiệp, tuyển dụng và tư vấn luật lao động.",
 };
 
 const milestones = [
@@ -15,7 +15,7 @@ const milestones = [
   { year: "2014", title: "Mở mảng bảo hiểm – hồ sơ", detail: "Đội nghiệp vụ BHXH nhận quản lý hồ sơ cho doanh nghiệp FDI đầu tiên tại khu chế xuất." },
   { year: "2022", title: "Dịch vụ số hoá hồ sơ", detail: "Khởi công phòng scan tại TP.HCM, đã xử lý hơn 410.000 trang hồ sơ nhân sự." },
   { year: "2024", title: "Nền tảng báo cáo nhân sự", detail: "Ra mắt dashboard quỹ lương kết nối dữ liệu trực tiếp cho ban giám đốc khách hàng." },
-  { year: "2027", title: "412 doanh nghiệp, 18 tỉnh thành", detail: "Phục vụ doanh nghiệp phía Nam và khách hàng toàn quốc." },
+  { year: "2027", title: "358 doanh nghiệp, 18 tỉnh thành", detail: "Phục vụ doanh nghiệp phía Nam và khách hàng toàn quốc." },
 ];
 
 
@@ -44,7 +44,7 @@ const values = [
 
 const team = [
   { name: "Nguyễn Thị Kim Anh", role: "Giám đốc Pháp chế & Tuân thủ", bio: "9 năm trong cơ quan thuế, tư vấn quyết toán và thanh tra cho doanh nghiệp FDI.", tag: "Luật · Thuế" },
-  { name: "Lê Hoàng Nam", role: "Giám đốc Dịch vụ Payroll", bio: "Thiết kế quy trình ba lớp kiểm soát cho 38.000 bảng lương mỗi tháng.", tag: "Payroll · BHXH" },
+  { name: "Lê Hoàng Nam", role: "Giám đốc Dịch vụ Payroll", bio: "Thiết kế quy trình ba lớp kiểm soát cho trên 382 bảng lương mỗi tháng.", tag: "Payroll · BHXH" },
   { name: "Phạm Thu Trang", role: "Giám đốc Tuyển dụng", bio: "1.900 vị trí đã đóng, chuyên khối công nghệ và quản lý sản xuất.", tag: "RPO · Headhunt" },
   { name: "Vũ Đức Trung", role: "Chuyên gia C&B cấp cao", bio: "126 hệ thống thang lương – KPI đã triển khai tại Việt Nam và Campuchia.", tag: "C&B · Khung năng lực" },
   { name: "Đào Mai Linh", role: "Trưởng nhóm Chuyển đổi số", bio: "Phụ trách số hoá hồ sơ, HRIS và hợp đồng điện tử.", tag: "HRIS · Dữ liệu" },
@@ -62,7 +62,7 @@ export default function AboutPage() {
             </h1>
             <p className="mt-5 max-w-xl text-[1.02rem] leading-relaxed text-ink-soft">
               Chị HR bắt đầu từ một bảng Excel tính lương thuê cho bốn công ty thương mại ở Quận 1. Mười lăm năm sau,
-              chúng tôi vận hành toàn bộ nghiệp vụ nhân sự cho 412 doanh nghiệp — và vẫn giữ cách làm
+              chúng tôi vận hành toàn bộ nghiệp vụ nhân sự cho 358 doanh nghiệp — và vẫn giữ cách làm
               ngày đầu: nói rõ căn cứ, làm đúng hạn, chịu trách nhiệm bằng con số.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">

@@ -93,7 +93,7 @@ export default async function HomePage() {
               Tự làm hay thuê ngoài? Đây là <span className="italic text-brass">bảng thật</span>, không phải khẩu hiệu.
             </>
           }
-          lead="Số liệu tổng hợp từ 412 doanh nghiệp đã chuyển giao nghiệp vụ nhân sự cho Chị HR trong ba năm qua."
+          lead="Số liệu tổng hợp từ 358 doanh nghiệp đã chuyển giao nghiệp vụ nhân sự cho Chị HR trong ba năm qua."
         />
         <Reveal className="mt-9 overflow-x-auto rounded-3xl border border-line bg-paper-soft shadow-card">
           <div className="grid min-w-[680px] grid-cols-[1fr_1.2fr_1.2fr] gap-px bg-line text-[0.86rem] sm:text-[0.88rem]">

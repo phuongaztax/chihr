@@ -70,9 +70,9 @@ export const serviceSeed: ServiceSeed[] = [
       { q: "Có làm thêm giờ, thưởng lễ, trợ cấp thôi việc không?", a: "Có. OT ngày thường/xử phạt nghỉ lễ được tính theo Bộ luật Lao động; thưởng Tết và trợ cấp thôi việc được tách kỳ và hạch toán dự phòng trước 2 tháng." },
     ],
     metrics: [
-      { label: "Bảng lương xử lý mỗi tháng", value: "38.000+" },
+      { label: "Bảng lương xử lý mỗi tháng", value: "382+" },
       { label: "Tỷ lệ sai sót trung bình", value: "0,02%" },
-      { label: "Doanh nghiệp đang dùng", value: "412" },
+      { label: "Doanh nghiệp đang dùng", value: "358" },
     ],
     relatedTags: ["Tiền lương & Bảo hiểm"],
   },
@@ -259,7 +259,7 @@ export const serviceSeed: ServiceSeed[] = [
     ],
     faq: [
       { q: "Doanh nghiệp nhỏ dưới 50 người có cần thang lương?", a: "Về nguyên tắc, doanh nghiệp từ 10 lao động phải lập khung – thang lương và đăng ký với cơ quan quản lý. Thực tế, làm sớm giúp bạn tránh bất công nội bộ khi tuyển nhanh." },
-      { q: "Có khảo sát lương thị trường không?", a: "Có. Chúng tôi dùng bộ dữ liệu lương của 412 doanh nghiệp đang sử dụng dịch vụ và báo cáo quý của các nền tảng tuyển dụng." },
+      { q: "Có khảo sát lương thị trường không?", a: "Có. Chúng tôi dùng bộ dữ liệu lương của 358 doanh nghiệp đang sử dụng dịch vụ và báo cáo quý của các nền tảng tuyển dụng." },
       { q: "KPI hay OKR?", a: "Chúng tôi tư vấn mô hình lai: OKR cho cấp công ty và khối sáng tạo, KPI cho khối vận hành – bán hàng có chỉ tiêu đo được." },
     ],
     metrics: [
@@ -465,8 +465,8 @@ export const processSteps = [
 ];
 
 export const stats = [
-  { value: 412, suffix: "+", label: "Doanh nghiệp đang sử dụng dịch vụ", note: "Khách hàng tại 18 tỉnh thành" },
-  { value: 38000, suffix: "", label: "Bảng lương xử lý hằng tháng", note: "Độ chính xác 99,98%" },
+  { value: 358, suffix: "", label: "Doanh nghiệp đang sử dụng dịch vụ", note: "Khách hàng tại 18 tỉnh thành" },
+  { value: 382, suffix: "+", label: "Bảng lương xử lý hằng tháng", note: "Độ chính xác 99,98%" },
   { value: 240000, suffix: "", label: "Hồ sơ ứng viên đã xác minh", note: "Kho dữ liệu nội bộ 12 năm" },
   { value: 15, suffix: " năm", label: "Kinh nghiệm tư vấn nhân sự", note: "Thành lập từ năm 2011" },
 ];

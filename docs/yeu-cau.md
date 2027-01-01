@@ -59,3 +59,9 @@
 - Mô tả: Đưa mã nguồn lên GitHub và chạy web thật trên VPS.
 - Hoàn thành khi: `https://chihr.vn` mở được, form và trang quản trị hoạt động.
 - Ghi chú: Cách triển khai ở `deploy/HUONG-DAN.md`. Không xóa dữ liệu, không đụng web khác trên VPS.
+
+## YC-010: Sửa số liệu và phần đầu trang chủ
+- Trạng thái: Xong
+- Phạm vi: Toàn bộ website
+- Mô tả: Kéo tiêu đề trang chủ lên cao. Số bảng lương: trên 382 mỗi tháng. Số doanh nghiệp đang dùng: 358. Bảng "Nhà máy Bắc Ninh" đổi thành "Mẫu vận hành bảng lương".
+- Hoàn thành khi: Không trang nào còn số 412, 38.000 hoặc "Nhà máy Bắc Ninh".

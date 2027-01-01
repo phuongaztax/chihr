@@ -67,7 +67,7 @@ export default async function ToolsIndex() {
             Công cụ nhân sự <em className="text-forest not-italic">tính đúng</em> theo quy định hiện hành
           </h1>
           <p className="mt-5 max-w-2xl text-[1.02rem] leading-relaxed text-ink-soft">
-            Chúng tôi dùng chính bộ công thức đội payroll và pháp chế đang vận hành cho 412 doanh
+            Chúng tôi dùng chính bộ công thức đội payroll và pháp chế đang vận hành cho 358 doanh
             nghiệp. Số liệu đối chiếu theo nghị định mới nhất và được rà soát lại mỗi khi văn bản thay đổi.
           </p>
         </div>
