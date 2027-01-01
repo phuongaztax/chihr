@@ -2,6 +2,10 @@
 
 | Ngày | Mã | Thay đổi |
 |---|---|---|
+| 2027-01-02 | YC-017 | Xong: bài viết và mẫu hợp đồng đủ 10 nội dung, theo Thông tư 37/2026/TT-BNV |
+| 2027-01-02 | YC-016 | Xong: thêm 10 văn bản, danh mục có 38 văn bản |
+| 2027-01-02 | YC-017 | Thêm: bài blog 10 nội dung chủ yếu của hợp đồng lao động |
+| 2027-01-02 | YC-016 | Thêm: bổ sung văn bản BHXH, BHYT áp dụng từ 01/7/2026 |
 | 2027-01-01 | YC-015 | Xong: bỏ ISO 27001 ở trang dịch vụ và gói tính lương |
 | 2027-01-01 | YC-015 | Thêm: bỏ thông tin chứng chỉ ISO 27001 |
 | 2027-01-01 | YC-014 | Xong: trang `/van-ban-luat` có 28 văn bản, link nguồn và link tải |

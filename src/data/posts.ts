@@ -38,6 +38,102 @@ export type PostSeed = {
 
 export const postSeed: PostSeed[] = [
   {
+    slug: "noi-dung-hop-dong-lao-dong-tu-01-03-2027",
+    title: "10 nội dung chủ yếu của hợp đồng lao động từ 01/3/2027: điểm mới và cách ghi",
+    dek: "Danh sách 10 nội dung giữ nguyên, nhưng cách ghi giấy tờ của người lao động thay đổi. Hợp đồng đang có hiệu lực không phải ký lại.",
+    excerpt:
+      "Thông tư 37/2026/TT-BNV có hiệu lực từ 01/3/2027. Bài viết nêu cách ghi từng nội dung chủ yếu của hợp đồng lao động, việc dùng số định danh cá nhân, cách xử lý hợp đồng đã ký và hai ngày nghỉ lễ mới.",
+    coverUrl: px(5668858, 1200, 760),
+    coverCredit: "Pexels",
+    category: "luat-lao-dong",
+    author: "Chị HR",
+    authorRole: "Cố vấn pháp chế lao động",
+    authorNote: "Theo dõi văn bản mới và rà soát hồ sơ lao động cho doanh nghiệp.",
+    tags: ["hợp đồng lao động", "Thông tư 37/2026", "Bộ luật Lao động"],
+    publishedAt: "2027-01-02T08:00:00+07:00",
+    readingMinutes: 6,
+    content: `Từ ngày **01/3/2027**, [Thông tư 37/2026/TT-BNV](/van-ban-luat#tt-37-2026-bnv) sửa cách ghi một số thông tin trong hợp đồng lao động. Danh sách 10 nội dung chủ yếu tại [khoản 1 Điều 21 Bộ luật Lao động](/van-ban-luat#bo-luat-lao-dong-2019) vẫn giữ nguyên. Việc của phòng nhân sự là cập nhật mẫu hợp đồng, không phải ký lại toàn bộ.
+
+## Ba thay đổi từ 01/3/2027
+
+| Nội dung | Trước 01/3/2027 | Từ 01/3/2027 |
+| --- | --- | --- |
+| Giấy tờ của người lao động | Số thẻ Căn cước công dân, Chứng minh nhân dân hoặc hộ chiếu | **Số định danh cá nhân** hoặc số hộ chiếu |
+| Tên, địa chỉ hộ kinh doanh | Chưa quy định riêng | Ghi theo Giấy chứng nhận đăng ký hộ kinh doanh |
+| Số điện thoại, email của hai bên | Ghi nếu có | Không còn trong danh sách thông tin phải ghi |
+
+Với lao động nước ngoài, hợp đồng ghi số giấy phép lao động. Cụm "văn bản xác nhận không thuộc diện cấp giấy phép lao động" không còn trong quy định mới (khoản 3 Điều 1 Thông tư 37/2026/TT-BNV).
+
+Số điện thoại và email không bắt buộc nhưng vẫn nên ghi để liên lạc và gửi thông báo.
+
+## 10 nội dung chủ yếu và cách ghi
+
+Cách ghi dưới đây theo Điều 3 [Thông tư 10/2020/TT-BLĐTBXH](/van-ban-luat#tt-10-2020), đã cập nhật phần sửa đổi.
+
+**1. Thông tin người sử dụng lao động.** Tên và địa chỉ lấy đúng theo giấy chứng nhận đăng ký doanh nghiệp, giấy chứng nhận đăng ký đầu tư hoặc quyết định thành lập. Ghi thêm họ tên, chức danh người ký. Người ký phải là người đại diện theo pháp luật hoặc người được uỷ quyền.
+
+**2. Thông tin người lao động.** Họ tên, ngày tháng năm sinh, giới tính, nơi cư trú, số định danh cá nhân hoặc số hộ chiếu. Người chưa đủ 15 tuổi phải có thêm thông tin của người đại diện theo pháp luật.
+
+**3. Công việc và địa điểm làm việc.** Nêu rõ việc phải làm. Người thường xuyên làm ở nhiều nơi thì ghi đủ các địa điểm đó.
+
+**4. Thời hạn hợp đồng.** Hợp đồng xác định thời hạn ghi số tháng hoặc số ngày, ngày bắt đầu và ngày kết thúc, tối đa 36 tháng (Điều 20 Bộ luật Lao động). Hợp đồng không xác định thời hạn chỉ cần ngày bắt đầu.
+
+**5. Tiền lương.** Gồm mức lương theo công việc hoặc chức danh, hình thức trả lương, kỳ hạn trả lương, phụ cấp lương và các khoản bổ sung khác. Mức lương lấy theo thang lương, bảng lương của doanh nghiệp và không thấp hơn lương tối thiểu vùng ([Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026)).
+
+**6. Chế độ nâng bậc, nâng lương.** Ghi điều kiện, thời gian và mức lương sau khi nâng, hoặc dẫn chiếu tới thoả ước lao động tập thể, quy định của doanh nghiệp.
+
+**7. Thời giờ làm việc, thời giờ nghỉ ngơi.** Có thể ghi cụ thể hoặc dẫn chiếu tới nội quy lao động.
+
+**8. Trang bị bảo hộ lao động.** Liệt kê phương tiện bảo vệ cá nhân được cấp, hoặc dẫn chiếu tới quy định của doanh nghiệp và pháp luật về an toàn lao động.
+
+**9. Bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp.** Thực hiện theo quy định của pháp luật. Hai bên không được thoả thuận bỏ nghĩa vụ đóng bảo hiểm bắt buộc.
+
+**10. Đào tạo, bồi dưỡng, nâng cao trình độ.** Ghi quyền, nghĩa vụ của hai bên về thời gian và kinh phí đào tạo.
+
+## Hợp đồng đang có hiệu lực có phải ký lại không?
+
+**Không.** Hợp đồng đã ký trước 01/3/2027 và còn hiệu lực được tiếp tục thực hiện đến hết thời hạn.
+
+Nhưng khi hai bên **sửa đổi, bổ sung** hợp đồng sau ngày này, ví dụ ký phụ lục tăng lương, thì phải rà soát và sửa các thông tin cho đúng quy định mới (khoản 2 Điều 2 Thông tư 37/2026/TT-BNV). Cách làm gọn là thêm vào phụ lục một dòng cập nhật số định danh cá nhân.
+
+Phụ lục không được dùng để sửa thời hạn của hợp đồng (Điều 22 Bộ luật Lao động).
+
+## Thêm hai ngày nghỉ lễ từ 01/3/2027
+
+[Luật số 52/2026/QH16](/van-ban-luat#luat-52-2026) bổ sung hai ngày nghỉ hưởng nguyên lương vào Điều 112 Bộ luật Lao động:
+
+- **27/7:** Ngày Tổ quốc tri ân và Ngày Thương binh, liệt sĩ
+- **24/11:** Ngày Văn hoá Việt Nam
+
+Tổng số ngày nghỉ lễ, Tết trong năm tăng từ 11 lên **13 ngày**. Nếu hợp đồng hoặc nội quy của bạn liệt kê từng ngày lễ, hãy cập nhật danh sách. Cách ghi bền hơn là "nghỉ lễ, Tết theo Điều 112 Bộ luật Lao động".
+
+## Bốn lỗi dễ gặp khi soạn hợp đồng
+
+- **Gộp mọi khoản vào "phụ cấp".** Tiền ăn giữa ca, xăng xe, điện thoại, nhà ở, nuôi con nhỏ và tiền thưởng phải ghi thành **mục riêng**, tách khỏi phụ cấp lương và khoản bổ sung (khoản 5 Điều 3 Thông tư 10/2020/TT-BLĐTBXH). Ghi lẫn dễ dẫn tới tính sai tiền lương đóng BHXH.
+- **Bỏ trống ba mục nâng lương, bảo hộ lao động, đào tạo.** Đây đều là nội dung chủ yếu. Chưa có chính sách riêng thì ghi dẫn chiếu tới quy định của công ty.
+- **Ký sau khi đã đi làm.** Hợp đồng phải được giao kết trước khi nhận người lao động vào làm việc (khoản 2 Điều 13 Bộ luật Lao động).
+- **Giữ bản gốc giấy tờ của người lao động.** Doanh nghiệp không được giữ bản chính giấy tờ tuỳ thân, văn bằng, chứng chỉ (Điều 17). Chỉ lưu bản sao và thông tin cần thiết.
+
+Hợp đồng thử việc ký riêng thì gọn hơn: chỉ cần thời gian thử việc và các nội dung 1, 2, 3, 5, 7, 8 ở trên (khoản 2 Điều 24).
+
+## Việc nên làm trước 01/3/2027
+
+- Sửa mẫu hợp đồng: thay ô "Số CCCD/CMND" bằng "Số định danh cá nhân/Số hộ chiếu".
+- Lọc danh sách nhân viên còn lưu số Chứng minh nhân dân cũ và xin bổ sung số định danh cá nhân.
+- Cập nhật mẫu phụ lục, nội quy lao động và lịch nghỉ lễ.
+- Nếu ký điện tử, báo nhà cung cấp eContract đổi mẫu. Xem thêm [điều kiện của hợp đồng lao động điện tử](/blog/hop-dong-lao-dong-dien-tu).
+
+> Mẫu hợp đồng lao động đủ 10 nội dung, đã dùng ô số định danh cá nhân, có trong [thư viện mẫu biểu](/tai-nguyen), tải miễn phí.
+
+## Căn cứ pháp lý
+
+- [Bộ luật Lao động 2019 (45/2019/QH14)](/van-ban-luat#bo-luat-lao-dong-2019): Điều 13, Điều 17, Điều 18, Điều 20, Điều 21, Điều 22, Điều 24, Điều 112 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf)
+- [Thông tư 37/2026/TT-BNV](/van-ban-luat#tt-37-2026-bnv): Điều 1, Điều 2 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-bnv.signed.pdf)
+- [Thông tư 10/2020/TT-BLĐTBXH](/van-ban-luat#tt-10-2020): Điều 3 – [tải PDF](https://hdld-storage.moha.gov.vn/hop-dong-lao-dong-public/Thong-tu-so-10-2020-BLDTBXH.pdf)
+- [Luật 52/2026/QH16](/van-ban-luat#luat-52-2026): khoản 8 Điều 1 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luatso52suadoibosungmotsodieucuablld_luat.signed.pdf)
+- [Nghị định 399/2026/NĐ-CP](/van-ban-luat#nd-399-2026): Điều 3, Điều 4 – [tải PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/399_2026_nd-cp_02112026_6-signed.signed.pdf)`,
+  },
+  {
     slug: "luong-toi-thieu-vung-2027-nghi-dinh-399",
     title: "Từ 01/01/2027, lương tối thiểu vùng tăng theo Nghị định 399/2026: doanh nghiệp cần làm gì?",
     dek: "Vùng I lên 5.700.000 đồng/tháng, kéo theo trần đóng bảo hiểm thất nghiệp, trần trợ cấp thất nghiệp và việc rà soát thang lương.",

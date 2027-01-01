@@ -14,9 +14,9 @@ export const metadata = {
 
 const resources = [
   {
-    name: "Mẫu hợp đồng lao động xác định thời hạn",
+    name: "Mẫu hợp đồng lao động",
     type: "Văn bản (.md)",
-    desc: "Soạn theo Điều 21 Bộ luật Lao động 2019, kèm lưu ý về lương tối thiểu vùng và tuổi người lao động.",
+    desc: "Soạn theo Điều 21 Bộ luật Lao động 2019, đủ 10 nội dung chủ yếu, dùng số định danh cá nhân theo Thông tư 37/2026/TT-BNV.",
     href: "/downloads/mau-hop-dong-lao-dong.md",
     tag: "Hồ sơ",
   },

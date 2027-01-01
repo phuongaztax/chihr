@@ -29,7 +29,7 @@ export default async function LegalDocsPage() {
         <div className="relative mx-auto max-w-[1240px] px-5 py-16 sm:px-6">
           <p className="eyebrow text-amber-soft">Nguồn trích dẫn</p>
           <h1 className="font-display mt-3 max-w-3xl text-[2.2rem] leading-tight sm:text-[3.1rem]">
-            Văn bản luật dùng trong bài viết
+            Văn bản luật về lao động, bảo hiểm và thuế
           </h1>
           <p className="mt-4 max-w-2xl text-[1rem] leading-relaxed text-mint/85">
             {vanBanLuat.length} văn bản về lao động, bảo hiểm, thuế TNCN và dữ liệu cá nhân. Mọi liên kết
@@ -144,14 +144,14 @@ export default async function LegalDocsPage() {
           <ul className="mt-3 space-y-2">
             <li>
               Văn bản lấy từ Hệ thống văn bản của Chính phủ (vanban.chinhphu.vn), Công báo điện tử
-              (congbao.chinhphu.vn) và cổng Bảo hiểm xã hội Việt Nam.
+              (congbao.chinhphu.vn), Bộ Nội vụ và cổng Bảo hiểm xã hội Việt Nam.
             </li>
             <li>
               “Tải PDF” là bản có chữ ký số, một số là bản chụp nên không tìm chữ được. Nếu có “Bản chữ
               (Công báo)”, hãy dùng bản đó để tìm kiếm và sao chép.
             </li>
             <li>
-              Liên kết được kiểm tra lần gần nhất ngày 01/01/2027. Văn bản có thể được sửa đổi sau ngày
+              Liên kết được kiểm tra lần gần nhất ngày 02/01/2027. Văn bản có thể được sửa đổi sau ngày
               này, hãy xem trang nguồn trước khi áp dụng.
             </li>
           </ul>

@@ -99,3 +99,16 @@
 - Phạm vi: Toàn bộ website
 - Mô tả: Không giới thiệu Chị HR có chứng chỉ hoặc làm theo tiêu chuẩn ISO 27001.
 - Hoàn thành khi: Không trang nào còn nhắc ISO 27001.
+
+## YC-016: Bổ sung văn bản BHXH, BHYT áp dụng từ 01/7/2026
+- Trạng thái: Xong
+- Phạm vi: `/van-ban-luat`
+- Mô tả: Thêm các văn bản còn thiếu theo bài "Tổng hợp công văn, chính sách BHXH, BHYT nổi bật áp dụng từ 01/07/2026" của Thư viện pháp luật.
+- Hoàn thành khi: Các văn bản tìm được trên trang nhà nước đều có trong danh mục, kèm link nguồn và link tải.
+- Ghi chú: Trang Thư viện pháp luật chặn đọc tự động, danh sách lấy qua tìm kiếm nên có thể còn thiếu. Công văn 302/CSYT-CĐ và 2220/BHXH-QLT chưa tìm được bản trên trang nhà nước.
+
+## YC-017: Bài blog 10 nội dung chủ yếu của hợp đồng lao động từ 01/3/2027
+- Trạng thái: Xong
+- Phạm vi: `/blog`, mẫu hợp đồng lao động tải về
+- Mô tả: Viết bài cùng chủ đề với bài của Thư viện pháp luật, dựa trên văn bản gốc, không chép lại.
+- Hoàn thành khi: Bài hiện ở blog, có căn cứ pháp lý và link tải; mẫu hợp đồng đủ 10 nội dung.
