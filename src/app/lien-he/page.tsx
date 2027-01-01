@@ -13,7 +13,7 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Liên hệ & đặt lịch tư vấn nhân sự",
   description:
-    `Đặt lịch tư vấn miễn phí dịch vụ payroll, tuyển dụng và tư vấn luật lao động. Hotline ${PHONE}, phản hồi trong 4 giờ làm việc.`,
+    `Đặt lịch tư vấn miễn phí dịch vụ payroll, hồ sơ quyết toán thuế TNCN và tư vấn luật lao động. Hotline ${PHONE}, phản hồi trong 4 giờ làm việc.`,
 };
 
 const office = {
@@ -48,7 +48,7 @@ export default async function ContactPage() {
               Đặt lịch tư vấn — <em className="text-mint not-italic">chúng tôi gọi lại trong 2 giờ</em>
             </h1>
             <p className="mt-4 max-w-xl text-[1rem] leading-relaxed text-mint/80">
-              Kể bạn đang nghẽn ở khâu nào: bảng lương trễ, tuyển mãi không ra người, hồ sơ bảo hiểm lộn
+              Kể bạn đang nghẽn ở khâu nào: bảng lương trễ, quyết toán thuế TNCN chưa xong, hồ sơ bảo hiểm lộn
               xộn hay chuẩn bị có thanh tra. Buổi khảo sát đầu tiên miễn phí, có biên bản hiện trạng.
             </p>
           </div>
@@ -141,7 +141,7 @@ function OfficeCard({ info }: { info: typeof office }) {
 
       <div className="grid gap-px bg-line sm:grid-cols-3">
         {[
-          { k: "Gửi hồ sơ", v: EMAIL },
+          { k: "Email", v: EMAIL },
           { k: "Liên hệ nhanh", v: PHONE },
           { k: "Giờ làm việc", v: "8:00 – 17:30" },
         ].map((b) => (

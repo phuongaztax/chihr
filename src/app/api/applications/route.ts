@@ -1,9 +1,12 @@
 import { NextResponse } from "next/server";
 import { insertApplication } from "@/lib/repo";
+import { JOBS_OPEN } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
+  if (!JOBS_OPEN) return NextResponse.json({ error: "Hiện không nhận hồ sơ ứng tuyển" }, { status: 404 });
+
   let body: Record<string, string>;
   try {
     body = await request.json();

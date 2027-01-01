@@ -12,15 +12,14 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Bảng giá dịch vụ nhân sự 2027",
   description:
-    "Giá dịch vụ payroll, bảo hiểm, tuyển dụng, tư vấn luật lao động, HRIS và HR-as-a-Service. Có máy tính chi phí theo quy mô lao động.",
+    "Giá dịch vụ payroll, bảo hiểm, hồ sơ quyết toán thuế TNCN, tư vấn luật lao động, HRIS và HR-as-a-Service. Có máy tính chi phí theo quy mô lao động.",
 };
 
 const addons = [
   { name: "Xây dựng nội quy lao động + đăng ký", price: "9.500.000đ / bộ", time: "20 ngày làm việc" },
   { name: "Soạn thang lương, bảng lương", price: "12.000.000đ / dự án", time: "3 tuần" },
-  { name: "Quyết toán thuế TNCN thuê ngoài", price: "85.000đ / nhân sự", time: "5–7 ngày" },
+  { name: "Hỗ trợ quyết toán thuế TNCN", price: "từ 100.000đ / nhân sự", time: "5–7 ngày" },
   { name: "Số hoá hồ sơ nhân sự", price: "1.500.000đ / 1.000 trang", time: "theo lô" },
-  { name: "Phỏng vấn thuê (1 ứng viên)", price: "1.200.000đ / buổi", time: "trong 48 giờ" },
   { name: "Coaching HR Manager 1-1", price: "2.500.000đ / buổi 90 phút", time: "đặt lịch linh hoạt" },
   { name: "Đại diện làm việc với thanh tra", price: "Theo vụ việc", time: "phản hồi 4 giờ" },
   { name: "Dịch vụ khẩn ngoài giờ", price: "+30% đơn giá", time: "24/7" },

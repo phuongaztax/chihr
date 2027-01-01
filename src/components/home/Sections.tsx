@@ -223,7 +223,7 @@ export function StatsBand({
 }) {
   return (
     <section className="mx-auto max-w-[1240px] px-5 py-16 sm:px-6">
-      <div className="grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-3">
         {stats.map((s, i) => (
           <div key={s.label} className="group bg-paper-soft p-7 transition-colors hover:bg-mint/25">
             <p className="font-display text-[2.5rem] leading-none text-forest">

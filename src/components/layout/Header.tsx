@@ -13,14 +13,13 @@ const NAV = [
   { href: "/dich-vu", label: "Dịch vụ", mega: true },
   { href: "/bang-gia", label: "Bảng giá" },
   { href: "/cong-cu/tinh-luong", label: "Công cụ" },
-  { href: "/tuyen-dung", label: "Tuyển dụng" },
   { href: "/blog", label: "Blog nhân sự" },
   { href: "/ve-chung-toi", label: "Về chúng tôi" },
 ];
 
 const FALLBACK: NavService[] = [
   { slug: "dich-vu-payroll", title: "Tiền lương & Bảo hiểm", tagline: "Chốt bảng lương đúng hẹn, không sai sót", icon: "payroll" },
-  { slug: "dich-vu-tuyen-dung", title: "Tuyển dụng theo nhu cầu", tagline: "RPO & headhunt cấp tốc 15 ngày", icon: "recruit" },
+  { slug: "quyet-toan-thue-tncn", title: "Hỗ trợ quyết toán thuế TNCN", tagline: "Chuẩn bị đủ hồ sơ trước hạn nộp", icon: "shield" },
   { slug: "tu-van-luat-lao-dong", title: "Tư vấn tuân thủ luật lao động", tagline: "Nội quy, hợp đồng, xử lý kỷ luật", icon: "compliance" },
   { slug: "so-hoa-nhan-su", title: "Số hoá hồ sơ nhân sự", tagline: "HRIS + chữ ký số, hợp đồng điện tử", icon: "hris" },
   { slug: "thiet-ke-cb-kpi", title: "Thiết kế C&B & KPI", tagline: "Thang lương 3P, quỹ lương, đánh giá", icon: "cb" },

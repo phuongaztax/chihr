@@ -56,7 +56,7 @@ export default function Hero({ latest }: { latest: PostLite[] }) {
 
           <p className="mt-6 max-w-xl text-[1.05rem] leading-relaxed text-ink-soft">
             Chị HR cung cấp dịch vụ nhân sự trọn gói cho doanh nghiệp Việt: tính lương – bảo hiểm,
-            tuyển dụng, tư vấn tuân thủ luật lao động và số hoá hồ sơ. Kèm theo đó là
+            hồ sơ quyết toán thuế TNCN, tư vấn tuân thủ luật lao động và số hoá hồ sơ. Kèm theo đó là
             bảng tin chính sách được cập nhật mỗi ngày để phòng nhân sự không bao giờ lỡ hạn.
           </p>
 
@@ -85,7 +85,7 @@ export default function Hero({ latest }: { latest: PostLite[] }) {
           <dl className="mt-11 grid max-w-lg grid-cols-3 gap-4 border-t sm:gap-6 border-line pt-7">
             {[
               { k: "358", v: "doanh nghiệp đang dùng" },
-              { k: "19 ngày", v: "thời gian tuyển trung bình" },
+              { k: "7 nhóm", v: "dịch vụ nhân sự trọn gói" },
               { k: "99,98%", v: "độ chính xác bảng lương" },
             ].map((s) => (
               <div key={s.v}>

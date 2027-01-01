@@ -7,8 +7,7 @@ import { VND } from "@/lib/format";
 const MODULES = [
   { key: "payroll", label: "Tính lương & phiếu lương", per: 7000, base: 1_800_000 },
   { key: "bhxh", label: "Kê khai BHXH, BHYT, BHTN", per: 4500, base: 1_200_000 },
-  { key: "tax", label: "Kê khai & quyết toán thuế TNCN", per: 3000, base: 900_000 },
-  { key: "recruit", label: "Tuyển dụng (5 vị trí/năm)", per: 6000, base: 2_500_000 },
+  { key: "tax", label: "Hồ sơ thuế TNCN hằng tháng & cuối năm", per: 3000, base: 900_000 },
   { key: "legal", label: "Pháp lý & nội quy lao động", per: 2500, base: 1_500_000 },
   { key: "hris", label: "HRIS & số hoá hồ sơ", per: 2000, base: 1_000_000 },
 ];

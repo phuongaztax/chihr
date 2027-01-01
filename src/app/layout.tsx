@@ -24,11 +24,11 @@ export const metadata: Metadata = {
     template: "%s | Chị HR",
   },
   description:
-    "Dịch vụ nhân sự trọn gói cho doanh nghiệp Việt: tiền lương – bảo hiểm, tuyển dụng, tư vấn tuân thủ luật lao động. Cập nhật tin nhân sự, chính sách mới mỗi ngày.",
+    "Dịch vụ nhân sự trọn gói cho doanh nghiệp Việt: tiền lương – bảo hiểm, hồ sơ quyết toán thuế TNCN, tư vấn tuân thủ luật lao động. Cập nhật tin nhân sự, chính sách mới mỗi ngày.",
   openGraph: {
     title: "Chị HR — Dịch vụ nhân sự trọn gói",
     description:
-      "Payroll, tuyển dụng, bảo hiểm, tuân thủ luật lao động cho 358 doanh nghiệp. Blog nhân sự cập nhật chính sách mới nhất.",
+      "Payroll, bảo hiểm, hồ sơ thuế TNCN, tuân thủ luật lao động cho 358 doanh nghiệp. Blog nhân sự cập nhật chính sách mới nhất.",
     type: "website",
     locale: "vi_VN",
     siteName: "Chị HR",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   keywords: [
     "dịch vụ nhân sự",
     "dịch vụ payroll",
-    "tuyển dụng",
+    "quyết toán thuế TNCN",
     "bảo hiểm xã hội",
     "tin tức nhân sự",
     "luật lao động 2026",

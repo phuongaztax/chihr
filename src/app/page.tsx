@@ -58,7 +58,7 @@ export default async function HomePage() {
               foundingDate: "2011",
               logo: `${SITE_URL}/brand/chi-hr-logo.svg`,
               description:
-                "Dịch vụ nhân sự trọn gói: payroll, bảo hiểm, tuyển dụng, tư vấn luật lao động, HRIS.",
+                "Dịch vụ nhân sự trọn gói: payroll, bảo hiểm, hồ sơ quyết toán thuế TNCN, tư vấn luật lao động, HRIS.",
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "Thành phố Hồ Chí Minh",

@@ -5,7 +5,7 @@ import { EMAIL, EMAIL_HREF, PHONE, PHONE_HREF } from "@/lib/site";
 
 const SERVICE_LINKS = [
   { href: "/dich-vu/dich-vu-payroll", label: "Dịch vụ payroll & bảo hiểm" },
-  { href: "/dich-vu/dich-vu-tuyen-dung", label: "Tuyển dụng theo nhu cầu" },
+  { href: "/dich-vu/quyet-toan-thue-tncn", label: "Hỗ trợ quyết toán thuế TNCN" },
   { href: "/dich-vu/tu-van-luat-lao-dong", label: "Tư vấn luật lao động" },
   { href: "/dich-vu/so-hoa-nhan-su", label: "Số hoá hồ sơ nhân sự" },
   { href: "/dich-vu/thiet-ke-cb-kpi", label: "Thiết kế C&B & KPI" },
@@ -18,7 +18,6 @@ const RESOURCE_LINKS = [
   { href: "/blog/chu-de/tien-luong-bao-hiem", label: "Tiền lương – bảo hiểm" },
   { href: "/cong-cu/tinh-luong", label: "Máy tính lương & thuế TNCN" },
   { href: "/cong-cu/thoi-gian-dong-bhxh", label: "Tra thời gian đóng BHXH" },
-  { href: "/tuyen-dung", label: "Việc làm nhân sự" },
   { href: "/tai-nguyen", label: "Tải mẫu biểu HR" },
 ];
 
@@ -34,7 +33,7 @@ export default function Footer() {
             </div>
             <p className="mt-5 max-w-sm text-[0.95rem] leading-relaxed text-mint/80">
               <strong className="text-paper-soft">Dịch vụ nhân sự Chị HR</strong> — đối tác vận hành
-              nhân sự cho doanh nghiệp Việt từ năm 2011: payroll, tuyển dụng, tuân thủ pháp luật và chuyển
+              nhân sự cho doanh nghiệp Việt từ năm 2011: payroll, hồ sơ thuế TNCN, tuân thủ pháp luật và chuyển
               đổi số phòng nhân sự.
             </p>
             <div className="mt-6 grid gap-2.5 text-[0.9rem] text-mint/85">

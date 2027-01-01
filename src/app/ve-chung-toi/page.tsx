@@ -7,7 +7,7 @@ import { px, stats, testimonials } from "@/data/services";
 export const metadata = {
   title: "Về Chị HR",
   description:
-    "Dịch vụ nhân sự Chị HR — thành lập 2011 tại TP.HCM. Vận hành bảng lương cho 358 doanh nghiệp, tuyển dụng và tư vấn luật lao động.",
+    "Dịch vụ nhân sự Chị HR — thành lập 2011 tại TP.HCM. Vận hành bảng lương cho 358 doanh nghiệp, hỗ trợ quyết toán thuế TNCN và tư vấn luật lao động.",
 };
 
 const milestones = [
@@ -45,7 +45,6 @@ const values = [
 const team = [
   { name: "Nguyễn Thị Kim Anh", role: "Giám đốc Pháp chế & Tuân thủ", bio: "9 năm trong cơ quan thuế, tư vấn quyết toán và thanh tra cho doanh nghiệp FDI.", tag: "Luật · Thuế" },
   { name: "Lê Hoàng Nam", role: "Giám đốc Dịch vụ Payroll", bio: "Thiết kế quy trình ba lớp kiểm soát cho trên 382 bảng lương mỗi tháng.", tag: "Payroll · BHXH" },
-  { name: "Phạm Thu Trang", role: "Giám đốc Tuyển dụng", bio: "1.900 vị trí đã đóng, chuyên khối công nghệ và quản lý sản xuất.", tag: "RPO · Headhunt" },
   { name: "Vũ Đức Trung", role: "Chuyên gia C&B cấp cao", bio: "126 hệ thống thang lương – KPI đã triển khai tại Việt Nam và Campuchia.", tag: "C&B · Khung năng lực" },
   { name: "Đào Mai Linh", role: "Trưởng nhóm Chuyển đổi số", bio: "Phụ trách số hoá hồ sơ, HRIS và hợp đồng điện tử.", tag: "HRIS · Dữ liệu" },
 ];
@@ -90,7 +89,7 @@ export default function AboutPage() {
       <StatsBand stats={stats} />
 
       <section className="mx-auto max-w-[1240px] px-5 py-14 sm:px-6">
-        <SectionHeading eyebrow="Hành trình" title="Mười một năm, sáu bước ngoặt" />
+        <SectionHeading eyebrow="Hành trình" title="Năm cột mốc từ 2011 đến nay" />
         <ol className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {milestones.map((m, i) => (
             <Reveal as="li" key={m.year} delay={(i % 3) * 90}>
@@ -158,16 +157,6 @@ export default function AboutPage() {
               </div>
             </Reveal>
           ))}
-          <Reveal delay={160}>
-            <Link
-              href="/tuyen-dung"
-              className="flex h-full min-h-[190px] flex-col justify-center rounded-3xl border border-dashed border-forest/40 bg-mint/25 p-6 text-center transition-colors hover:bg-mint/40"
-            >
-              <Icon name="users" size={26} className="mx-auto text-forest" />
-              <p className="font-display mt-3 text-[1.25rem] text-ink">Chúng tôi đang tuyển 6 vị trí</p>
-              <p className="mt-2 text-[0.86rem] text-ink-soft">Xem tin tuyển dụng và ứng tuyển trong 2 phút.</p>
-            </Link>
-          </Reveal>
         </div>
       </section>
 

@@ -162,7 +162,7 @@ export default async function ServiceDetail({ params }: Props) {
 
           {/* faq */}
           <section className="mt-14">
-            <SectionHeading eyebrow="Giải đáp" title={`Thắc mắc về ${service.title.toLowerCase()}`} />
+            <SectionHeading eyebrow="Giải đáp" title={`Thắc mắc về ${service.title.charAt(0).toLowerCase() + service.title.slice(1)}`} />
             <div className="mt-8">
               <FaqAccordion items={service.faq ?? []} />
             </div>

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { loadContent } from "@/lib/content";
 import { categorySeed, jobsSeed } from "@/data/posts";
-import { SITE_URL } from "@/lib/site";
+import { JOBS_OPEN, SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -34,8 +34,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/cong-cu`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE}/cong-cu/tinh-luong`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE}/cong-cu/thoi-gian-dong-bhxh`, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE}/tuyen-dung`, changeFrequency: "weekly", priority: 0.7 },
-    ...jobsSeed.map((j) => ({
+    ...(JOBS_OPEN ? [{ url: `${BASE}/tuyen-dung`, changeFrequency: "weekly" as const, priority: 0.7 }] : []),
+    ...(JOBS_OPEN ? jobsSeed : []).map((j) => ({
       url: `${BASE}/tuyen-dung/${j.slug}`,
       changeFrequency: "weekly" as const,
       priority: 0.5,

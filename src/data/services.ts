@@ -29,7 +29,7 @@ export const serviceSeed: ServiceSeed[] = [
     title: "Tiền lương & Bảo hiểm (Payroll)",
     tagline: "Chốt bảng lương đúng hẹn · không sai sót · bảo mật tuyệt đối",
     excerpt:
-      "Tính lương, kê khai BHXH, quyết toán thuế TNCN theo quy định mới nhất 2027. Một bảng lương, ba chuyên viên phụ trách: payroll, bảo hiểm và thuế.",
+      "Tính lương, kê khai BHXH, chuẩn bị hồ sơ quyết toán thuế TNCN theo quy định mới nhất 2027. Một bảng lương, ba chuyên viên phụ trách: payroll, bảo hiểm và thuế.",
     icon: "payroll",
     priceFrom: 18000,
     priceUnit: "nhân sự / tháng",
@@ -77,55 +77,54 @@ export const serviceSeed: ServiceSeed[] = [
     relatedTags: ["Tiền lương & Bảo hiểm"],
   },
   {
-    slug: "dich-vu-tuyen-dung",
-    title: "Tuyển dụng theo nhu cầu (RPO & Headhunt)",
-    tagline: "Bán hồ sơ đạt yêu cầu trong 15 ngày, bảo hành ứng viên 90 ngày",
+    slug: "quyet-toan-thue-tncn",
+    title: "Hỗ trợ quyết toán thuế TNCN",
+    tagline: "Chuẩn bị đủ hồ sơ, khớp số liệu trước hạn nộp",
     excerpt:
-      "Nguồn ứng viên 240.000 hồ sơ tiếng Việt đã xác minh. Nhận đủ vị trí từ nhân viên vận hành đến quản lý cấp trung, tính phí theo giai đoạn.",
-    icon: "recruit",
-    priceFrom: 12000000,
-    priceUnit: "vị trí / gói 3 ứng viên",
+      "Rà soát thu nhập, người phụ thuộc và số thuế đã khấu trừ cả năm, chuẩn bị bộ hồ sơ quyết toán thuế TNCN để doanh nghiệp kiểm tra, ký và nộp.",
+    icon: "shield",
+    priceFrom: 100000,
+    priceUnit: "nhân sự / kỳ quyết toán",
     setupFee: 0,
-    sla: "48 giờ cho bản mô tả công việc chuẩn hoá, 15 ngày cho danh sách vòng phỏng vấn",
-    hero: px(36733328, 1400, 900),
+    sla: "5–7 ngày kể từ khi nhận đủ dữ liệu",
+    hero: px(6693656, 1400, 900),
     highlights: [
-      "Phỏng vấn sàng lọc 3 lớp: năng lực, thái độ, kiểm tra tham chiếu",
-      "Thị trường hoá JD để tăng tỷ lệ ứng viên phù hợp nộp hồ sơ",
-      "Báo cáo tiến độ hằng tuần kèm phân tích lương thị trường",
-      "Bảo hành thay thế miễn phí nếu ứng viên nghỉ trong 90 ngày",
-      "Hỗ trợ onboarding, đánh giá thử việc và quyết định tiếp nhận",
+      "Rà soát mã số thuế, người phụ thuộc và các khoản giảm trừ",
+      "Phân loại người được uỷ quyền và người phải tự quyết toán",
+      "Tính lại thuế cả năm theo biểu 5 bậc, chỉ ra số nộp thừa hoặc thiếu",
+      "Chuẩn bị tờ khai, bảng kê và dữ liệu chứng từ khấu trừ",
+      "Doanh nghiệp kiểm tra, ký và nộp hồ sơ",
     ],
     intro: [
-      "Chi phí thật của một vị trí trống không nằm ở phí tuyển dụng, mà ở doanh thu thất thoát và khối lượng công việc dồn lên đội còn lại. Trung bình một vị trí nhân viên kinh doanh để trống 60 ngày khiến doanh nghiệp SME mất khoảng 3 tháng chỉ tiêu.",
-      "Quy trình RPO của chúng tôi tách bạch ba vai: research tìm nguồn, phỏng vấn viên khai thác năng lực, và tham chiếu xác minh. Nhờ vậy tỷ lệ ứng viên qua thử việc đạt 91%, cao hơn mức 68% của quy trình tự tuyển phổ biến ở doanh nghiệp dưới 200 người.",
-      "Với vị trí quản lý cấp trung và khan hiếm, chúng tôi dùng mô hình headhunt tập trung: lập bản đồ công ty đích trong 5 ngày, tiếp cận ứng viên thụ động, thương lượng gói đề nghị và quản trị kỳ vọng cả hai phía.",
+      "Quyết toán thuế TNCN dồn vào ba tháng đầu năm, đúng lúc phòng nhân sự bận thưởng Tết và biến động lao động. Số liệu lại nằm rải rác ở bảng lương, hợp đồng và hồ sơ người phụ thuộc, nên rất dễ sót người hoặc lệch số.",
+      "Kỳ tính thuế 2026 áp dụng biểu thuế 5 bậc và mức giảm trừ mới cho cả năm: 15,5 triệu đồng/tháng cho bản thân và 6,2 triệu đồng/tháng cho mỗi người phụ thuộc. Số thuế đã tạm khấu trừ trong năm vì vậy cần được tính lại cho từng người.",
+      "Chị HR đối chiếu dữ liệu, tính lại thuế và chuẩn bị hồ sơ kèm danh sách điểm cần xử lý. Doanh nghiệp là bên duyệt số liệu, ký và nộp hồ sơ cho cơ quan thuế.",
     ],
     deliverables: [
-      { title: "Bản mô tả công việc chuẩn", detail: "JD theo khung năng lực 4 nhóm: chuyên môn, hành vi, văn hoá, chỉ tiêu công việc." },
-      { title: "Thang lương đề xuất", detail: "Số liệu khảo sát lương quý gần nhất của cùng vị trí, cùng khu vực." },
-      { title: "Danh sách ứng viên vòng 2", detail: "Tối thiểu 3 hồ sơ/1 vị trí kèm biên bản phỏng vấn và đánh giá năng lực." },
-      { title: "Báo cáo tham chiếu", detail: "Xác minh thời gian làm việc, vị trí, lý do nghỉ và đánh giá từ quản lý cũ." },
-      { title: "Kế hoạch thử việc", detail: "Bảng mục tiêu 30–60–90 ngày, bộ câu hỏi quyết định tiếp nhận." },
+      { title: "Bảng tổng hợp thu nhập cả năm", detail: "Thu nhập chịu thuế, khoản miễn thuế, bảo hiểm và giảm trừ của từng người." },
+      { title: "Bảng tính lại thuế", detail: "Số thuế phải nộp, đã khấu trừ, còn thiếu hoặc nộp thừa theo từng người." },
+      { title: "Danh sách uỷ quyền quyết toán", detail: "Ai quyết toán qua doanh nghiệp, ai phải tự quyết toán, kèm lý do." },
+      { title: "Dự thảo tờ khai và bảng kê", detail: "Dữ liệu đã điền sẵn để doanh nghiệp kiểm tra, ký và nộp." },
+      { title: "Danh sách điểm cần bổ sung", detail: "Mã số thuế sai, thiếu hồ sơ người phụ thuộc, khoản chi chưa đủ chứng từ." },
     ],
     process: [
-      { step: "Hội ý tuyển dụng", detail: "Làm việc với trưởng bộ phận để bóc tách yêu cầu thật, tránh JD chép mẫu." },
-      { step: "Tìm nguồn đa kênh", detail: "Kích hoạt kho ứng viên, đăng tuyển, tìm chủ động trên LinkedIn, cộng đồng nghề." },
-      { step: "Sàng lọc & phỏng vấn", detail: "Test năng lực theo vị trí, phỏng vấn hành vi STAR, kiểm tra tham chiếu." },
-      { step: "Phỏng vấn vòng cuối", detail: "Xếp lịch phỏng vấn với doanh nghiệp, hỗ trợ thương lượng offer." },
-      { step: "Onboarding & bảo hành", detail: "Theo sát ứng viên trong 90 ngày đầu, thay thế miễn phí nếu không đạt." },
+      { step: "Nhận dữ liệu", detail: "Bảng lương 12 tháng, danh sách lao động, hồ sơ người phụ thuộc và tờ khai đã nộp trong năm." },
+      { step: "Rà soát & phân loại", detail: "Đối chiếu số liệu, tách nhóm uỷ quyền và nhóm tự quyết toán." },
+      { step: "Tính lại & đối chiếu", detail: "Tính thuế cả năm, so với số đã khấu trừ, giải thích các khoản chênh lệch." },
+      { step: "Bàn giao hồ sơ", detail: "Doanh nghiệp kiểm tra, ký và nộp; chúng tôi giải đáp số liệu trong quá trình nộp." },
     ],
     faq: [
-      { q: "Phí tuyển dụng tính thế nào?", a: "Gói vị trí nhân viên: phí cố định theo gói 3 hồ sơ đạt. Gói quản lý: 1,5–2 tháng lương gross, thanh toán 30% khi ký hợp đồng và 70% khi ứng viên nhận việc." },
-      { q: "Bao lâu thì có ứng viên?", a: "Vị trí phổ thông: 10–15 ngày. Vị trí kỹ thuật/quản lý cấp trung: 25–35 ngày. Chúng tôi cam kết mốc thời gian ngay trong đề xuất." },
-      { q: "Chúng tôi tự đăng tin được không?", a: "Được. Gói 'Tuyển dụng dẫn đường' bao gồm JD, kênh đăng, kịch bản sàng lọc và buổi coaching cho bộ phận nhân sự nội bộ." },
-      { q: "Ứng viên nghỉ sớm thì sao?", a: "Bảo hành 90 ngày: tìm ứng viên thay thế miễn phí, hoặc giảm 50% phí nếu doanh nghiệp chọn tự tuyển." },
+      { q: "Hạn quyết toán thuế TNCN kỳ 2026 là khi nào?", a: "Với doanh nghiệp trả thu nhập, hạn thông thường là 31/3/2027. Cá nhân tự quyết toán có hạn thông thường là 30/4/2027; nếu trùng ngày nghỉ thì chuyển sang ngày làm việc kế tiếp." },
+      { q: "Ai là người ký và nộp hồ sơ?", a: "Doanh nghiệp. Chị HR chuẩn bị số liệu và dự thảo hồ sơ, doanh nghiệp kiểm tra, ký và nộp cho cơ quan thuế." },
+      { q: "Giá tính như thế nào?", a: "Từ 100.000đ cho mỗi nhân sự trong một kỳ quyết toán. Báo giá chính thức phụ thuộc số nhân sự và tình trạng dữ liệu." },
+      { q: "Cần chuẩn bị những gì?", a: "Bảng lương 12 tháng, danh sách lao động kèm mã số thuế, hồ sơ người phụ thuộc và các tờ khai thuế TNCN đã nộp trong năm." },
     ],
     metrics: [
-      { label: "Hồ sơ trong kho ứng viên", value: "240.000" },
-      { label: "Thời gian tuyển trung bình", value: "19 ngày" },
-      { label: "Ứng viên qua thử việc", value: "91%" },
+      { label: "Hạn nộp của doanh nghiệp kỳ 2026", value: "31/3/2027" },
+      { label: "Thời gian chuẩn bị hồ sơ", value: "5–7 ngày" },
+      { label: "Biểu thuế áp dụng", value: "5 bậc" },
     ],
-    relatedTags: ["Tuyển dụng"],
+    relatedTags: ["Tiền lương & Bảo hiểm"],
   },
   {
     slug: "tu-van-luat-lao-dong",
@@ -321,7 +320,7 @@ export const serviceSeed: ServiceSeed[] = [
     title: "HR-as-a-Service (Bộ phận nhân sự ảo)",
     tagline: "Một phòng nhân sự đầy đủ chức năng, chi phí bằng 1 nhân viên",
     excerpt:
-      "Trọn gói vận hành nhân sự: tuyển dụng, lương thưởng, bảo hiểm, hồ sơ, quan hệ lao động, báo cáo. Bạn giữ quyền quyết định, chúng tôi làm phần việc.",
+      "Trọn gói vận hành nhân sự: lương thưởng, bảo hiểm, hồ sơ, quan hệ lao động, báo cáo. Bạn giữ quyền quyết định, chúng tôi làm phần việc.",
     icon: "virtual",
     priceFrom: 9500000,
     priceUnit: "tháng, dưới 50 nhân sự",
@@ -329,7 +328,7 @@ export const serviceSeed: ServiceSeed[] = [
     sla: "Một đầu mối phụ trách, phản hồi yêu cầu trong 4 giờ làm việc",
     hero: px(36765734, 1400, 900),
     highlights: [
-      "Đội phụ trách 4 vai: HRBP, payroll, C&B – bảo hiểm, tuyển dụng",
+      "Đội phụ trách 3 vai: HRBP, payroll, C&B – bảo hiểm",
       "Sổ tay vận hành riêng cho doanh nghiệp của bạn",
       "Báo cáo tháng theo định dạng ban giám đốc yêu cầu",
       "Đại diện làm việc với cơ quan BHXH, lao động, thuế khi được uỷ quyền",
@@ -337,7 +336,7 @@ export const serviceSeed: ServiceSeed[] = [
     ],
     intro: [
       "Doanh nghiệp 30–150 nhân sự thường ở thế khó: thuê một HR Manager lương 25–35 triệu/tháng thì không đủ làm hết việc, còn thuê hai bạn trẻ thì thiếu chiều sâu chuyên môn và rủi ro nghỉ việc cao.",
-      "HR-as-a-Service giải quyết bằng mô hình đội nhóm: bạn trả chi phí tương đương một nhân viên toàn thời gian nhưng nhận được năng lực của bốn chuyên gia, có quy trình thay thế lẫn nhau và không đứt gãy khi một người nghỉ.",
+      "HR-as-a-Service giải quyết bằng mô hình đội nhóm: bạn trả chi phí tương đương một nhân viên toàn thời gian nhưng nhận được năng lực của cả một đội chuyên môn, có quy trình thay thế lẫn nhau và không đứt gãy khi một người nghỉ.",
     ],
     deliverables: [
       { title: "Sổ tay vận hành nhân sự", detail: "Ai làm gì, hạn nào, biểu mẫu nào, phê duyệt ở đâu." },
@@ -352,7 +351,7 @@ export const serviceSeed: ServiceSeed[] = [
       { step: "Tối ưu", detail: "Đề xuất cải tiến chính sách, tự động hoá, rà soát quỹ lương hằng quý." },
     ],
     faq: [
-      { q: "Khác gì so với dịch vụ payroll?", a: "Payroll chỉ là tính lương và bảo hiểm. HR-as-a-Service bao trùm tuyển dụng, hồ sơ, quan hệ lao động, chính sách và báo cáo quản trị." },
+      { q: "Khác gì so với dịch vụ payroll?", a: "Payroll chỉ là tính lương và bảo hiểm. HR-as-a-Service bao trùm cả hồ sơ, quan hệ lao động, chính sách và báo cáo quản trị." },
       { q: "Chúng tôi có phải bỏ bộ phận nhân sự hiện tại?", a: "Không bắt buộc. Nhiều khách hàng giữ 1 nhân sự hành chính tại chỗ và dùng chúng tôi cho phần chuyên môn." },
       { q: "Quy mô tối thiểu?", a: "Từ 15 lao động. Dưới quy mô này, gói HR-on-demand (trả lời theo giờ) phù hợp hơn về chi phí." },
     ],
@@ -393,7 +392,7 @@ export const pricingPlans = [
     features: [
       "Toàn bộ hạng mục gói Starter",
       "HRBP dự họp giao ban 2 tuần/lần",
-      "Tuyển dụng 5 vị trí/năm miễn phí",
+      "Chuẩn bị hồ sơ quyết toán thuế TNCN cuối năm",
       "Số hoá hồ sơ + HRIS bản quyền",
       "Soạn nội quy, quy chế, thang lương",
       "Đào tạo quản lý cấp trung 1 khoá/năm",
@@ -423,9 +422,8 @@ export const pricingPlans = [
 export const comparisonRows = [
   { label: "Tính lương & phiếu lương", starter: true, growth: true, enterprise: true },
   { label: "Kê khai BHXH, BHTN, BHYT", starter: true, growth: true, enterprise: true },
-  { label: "Quyết toán thuế TNCN", starter: true, growth: true, enterprise: true },
+  { label: "Hồ sơ quyết toán thuế TNCN", starter: true, growth: true, enterprise: true },
   { label: "HRBP đồng hành quản trị", starter: false, growth: true, enterprise: true },
-  { label: "Tuyển dụng định kỳ", starter: false, growth: true, enterprise: true },
   { label: "Số hoá hồ sơ & HRIS", starter: "gói cơ bản", growth: true, enterprise: true },
   { label: "Đào tạo quản lý", starter: false, growth: "1 khoá/năm", enterprise: true },
   { label: "Chuyên viên thường trú", starter: false, growth: false, enterprise: true },
@@ -467,7 +465,6 @@ export const processSteps = [
 export const stats = [
   { value: 358, suffix: "", label: "Doanh nghiệp đang sử dụng dịch vụ", note: "Khách hàng tại 18 tỉnh thành" },
   { value: 382, suffix: "+", label: "Bảng lương xử lý hằng tháng", note: "Độ chính xác 99,98%" },
-  { value: 240000, suffix: "", label: "Hồ sơ ứng viên đã xác minh", note: "Kho dữ liệu nội bộ 12 năm" },
   { value: 15, suffix: " năm", label: "Kinh nghiệm tư vấn nhân sự", note: "Thành lập từ năm 2011" },
 ];
 
@@ -478,13 +475,6 @@ export const testimonials = [
     name: "Nguyễn Thu Hà",
     role: "Giám đốc Điều hành",
     company: "Chuỗi bán hàng 140 nhân sự, TP.HCM",
-  },
-  {
-    quote:
-      "Chúng tôi cần tuyển 24 kỹ sư vận hành trong 6 tuần cho nhà máy mới. Đội RPO gửi danh sách vòng phỏng vấn ngay ngày thứ 14 và cả 4 vị trí quản lý đều nhận việc đúng tiến độ.",
-    name: "Trần Quang Vũ",
-    role: "Trưởng phòng Nhân sự",
-    company: "Nhà máy điện mặt trời, Bình Phước",
   },
   {
     quote:
@@ -499,13 +489,6 @@ export const testimonials = [
     name: "Phạm Đức Thành",
     role: "Phó Giám đốc Pháp chế",
     company: "Tập đoàn bán lẻ, Hà Nội",
-  },
-  {
-    quote:
-      "Chi phí bằng khoảng một chuyên viên lương, nhưng tôi có cả bốn người: tuyển dụng, C&B, pháp lý và HRBP. Khi cần quyết định nhân sự, tôi có người cùng bàn.",
-    name: "Đỗ Thị Hương",
-    role: "Nhà sáng lập",
-    company: "Startup công nghệ 65 nhân sự",
   },
 ];
 

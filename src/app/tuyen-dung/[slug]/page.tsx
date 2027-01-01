@@ -6,12 +6,14 @@ import { Icon } from "@/components/ui/Icon";
 import { getJobBySlug, getJobs } from "@/lib/repo";
 import { jobsSeed } from "@/data/posts";
 import { formatDate, VND } from "@/lib/format";
+import { JOBS_OPEN } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  if (!JOBS_OPEN) return { title: "Không tìm thấy trang" };
   const { slug } = await params;
   const job =
     (await getJobBySlug(slug).catch(() => null)) ?? jobsSeed.find((j) => j.slug === slug);
@@ -20,6 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function JobDetail({ params }: Props) {
+  if (!JOBS_OPEN) notFound();
   const { slug } = await params;
 
   let job: any = null;

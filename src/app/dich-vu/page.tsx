@@ -11,13 +11,13 @@ export const dynamic = "force-dynamic";
 export const metadata = {
   title: "Dịch vụ nhân sự trọn gói cho doanh nghiệp Việt",
   description:
-    "Payroll & bảo hiểm, tuyển dụng RPO, tư vấn luật lao động, số hoá hồ sơ, thiết kế C&B, đào tạo và HR-as-a-Service.",
+    "Payroll & bảo hiểm, hồ sơ quyết toán thuế TNCN, tư vấn luật lao động, số hoá hồ sơ, thiết kế C&B, đào tạo và HR-as-a-Service.",
 };
 
 const groups = [
   { name: "Vận hành hằng tháng", items: ["dich-vu-payroll", "so-hoa-nhan-su", "hr-as-a-service"], note: "Nghiệp vụ lặp lại theo kỳ, cần độ chính xác tuyệt đối." },
-  { name: "Tăng trưởng đội ngũ", items: ["dich-vu-tuyen-dung", "dao-tao-nhan-su"], note: "Bổ sung người nhanh, đúng tay nghề, đúng thời điểm." },
-  { name: "Quản trị & tuân thủ", items: ["tu-van-luat-lao-dong", "thiet-ke-cb-kpi"], note: "Giảm rủi ro pháp lý và khiến đồng tiền lương tạo động lực." },
+  { name: "Thuế & tuân thủ", items: ["quyet-toan-thue-tncn", "tu-van-luat-lao-dong"], note: "Đủ hồ sơ, đúng hạn, giảm rủi ro khi thanh tra." },
+  { name: "Phát triển đội ngũ", items: ["thiet-ke-cb-kpi", "dao-tao-nhan-su"], note: "Thang lương tạo động lực và quản lý vững tay nghề." },
 ];
 
 export default async function ServicesPage() {
@@ -36,7 +36,7 @@ export default async function ServicesPage() {
               <br className="hidden sm:block" /> không bán theo khuôn mẫu
             </h1>
             <p className="mt-5 max-w-xl text-[1.02rem] leading-relaxed text-ink-soft">
-              Bạn có thể thuê riêng nghiệp vụ lương, riêng tuyển dụng, hoặc giao toàn bộ phòng nhân sự.
+              Bạn có thể thuê riêng nghiệp vụ lương, riêng hồ sơ thuế TNCN, hoặc giao toàn bộ phòng nhân sự.
               Mỗi gói đều có tài khoản phụ trách, cam kết thời hạn và bảng đo chất lượng dịch vụ
               (SLA) gửi kèm hợp đồng.
             </p>

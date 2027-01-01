@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { JobBrowser } from "@/components/blocks/Jobs";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal, SectionHeading } from "@/components/ui/Reveal";
 import { getJobs } from "@/lib/repo";
 import { jobsSeed } from "@/data/posts";
 import { loadContent } from "@/lib/content";
+import { JOBS_OPEN } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
@@ -15,6 +17,8 @@ export const metadata = {
 };
 
 export default async function JobsPage() {
+  if (!JOBS_OPEN) notFound();
+
   let jobs: any[] = [];
   try {
     jobs = await getJobs();

@@ -65,3 +65,11 @@
 - Phạm vi: Toàn bộ website
 - Mô tả: Kéo tiêu đề trang chủ lên cao. Số bảng lương: trên 382 mỗi tháng. Số doanh nghiệp đang dùng: 358. Bảng "Nhà máy Bắc Ninh" đổi thành "Mẫu vận hành bảng lương".
 - Hoàn thành khi: Không trang nào còn số 412, 38.000 hoặc "Nhà máy Bắc Ninh".
+
+## YC-011: Thay dịch vụ tuyển dụng bằng hỗ trợ quyết toán thuế TNCN
+- Trạng thái: Xong
+- Phạm vi: Toàn bộ website
+- Mô tả: Chị HR không làm tuyển dụng. Thay bằng dịch vụ hỗ trợ quyết toán thuế TNCN, giá từ 100.000đ/nhân sự.
+- Hoàn thành khi: Không trang nào còn giới thiệu dịch vụ tuyển dụng; trang dịch vụ mới hiện đúng giá; trang việc làm báo 404.
+- Ghi chú: Phần việc làm chỉ ẩn bằng `JOBS_OPEN` trong `src/lib/site.ts`, dữ liệu vẫn giữ. Web ghi rõ doanh nghiệp tự ký và nộp hồ sơ.
+- Cần làm rõ: Chị HR có chứng chỉ đại lý thuế hoặc đã đạt đánh giá năng lực nghiệp vụ thuế chưa? Nếu có thì đổi thành dịch vụ trọn gói.
