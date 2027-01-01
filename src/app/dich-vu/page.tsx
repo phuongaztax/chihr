@@ -43,7 +43,6 @@ export default async function ServicesPage() {
             <div className="mt-7 flex flex-wrap gap-4">
               {[
                 { icon: "clock" as const, k: "4 giờ", v: "thời gian phản hồi trung bình" },
-                { icon: "shield" as const, k: "ISO 27001", v: "quy trình bảo mật dữ liệu" },
                 { icon: "check" as const, k: "99,98%", v: "độ chính xác bảng lương" },
               ].map((s) => (
                 <div key={s.k} className="flex items-center gap-3 rounded-2xl border border-line bg-paper px-4 py-3">

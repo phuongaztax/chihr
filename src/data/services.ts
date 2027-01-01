@@ -42,7 +42,7 @@ export const serviceSeed: ServiceSeed[] = [
       "Kê khai BHXH, BHYT, BHTN đúng ngưỡng lương tối thiểu vùng mới",
       "Khấu trừ thuế TNCN theo biểu 5 bậc và giảm trừ 15,5 triệu",
       "Xuất phiếu lương điện tử, file chuyển khoản chuẩn ngân hàng",
-      "Lưu trữ hồ sơ 10 năm, mã hoá theo tiêu chuẩn ISO 27001",
+      "Lưu trữ hồ sơ 10 năm",
     ],
     intro: [
       "Payroll là chuỗi nghiệp vụ dễ sai nhất của phòng nhân sự: một ô Excel công thức sai có thể kéo theo truy thu thuế, phạt chậm nộp và khiếu nại của người lao động. Đặc biệt từ kỳ tính thuế 2026, biểu thuế thu nhập cá nhân rút gọn còn 5 bậc và mức giảm trừ gia cảnh tăng lên 15,5 triệu đồng/tháng, doanh nghiệp phải cập nhật lại toàn bộ công thức tạm tính.",

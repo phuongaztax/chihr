@@ -93,3 +93,9 @@
 - Phạm vi: Menu, chân trang, trang mới `/van-ban-luat`
 - Mô tả: Trang tập hợp các văn bản luật được trích dẫn, lấy từ nguồn uy tín, có link tải.
 - Hoàn thành khi: Mở được từ menu; mỗi văn bản có số hiệu, ngày hiệu lực, link nguồn và link tải dùng được.
+
+## YC-015: Bỏ thông tin chứng chỉ ISO 27001
+- Trạng thái: Xong
+- Phạm vi: Toàn bộ website
+- Mô tả: Không giới thiệu Chị HR có chứng chỉ hoặc làm theo tiêu chuẩn ISO 27001.
+- Hoàn thành khi: Không trang nào còn nhắc ISO 27001.

@@ -2,6 +2,8 @@
 
 | Ngày | Mã | Thay đổi |
 |---|---|---|
+| 2027-01-01 | YC-015 | Xong: bỏ ISO 27001 ở trang dịch vụ và gói tính lương |
+| 2027-01-01 | YC-015 | Thêm: bỏ thông tin chứng chỉ ISO 27001 |
 | 2027-01-01 | YC-014 | Xong: trang `/van-ban-luat` có 28 văn bản, link nguồn và link tải |
 | 2027-01-01 | YC-013 | Xong: sửa 12 bài blog, máy tính lương, trang dịch vụ, 5 file tải về; thêm căn cứ pháp lý |
 | 2027-01-01 | YC-014 | Thêm: menu văn bản luật có link tải từ nguồn uy tín |
